@@ -15,11 +15,7 @@ export default function Contact() {
           </span>
         </h2>
         <p className={"home-contact_text"}>
-          {"Reserva 15 minutos o escríbenos"}
-          {" "}
-          {": respondemos en 24"}
-          {" "}
-          {"horas laborables."}
+          {"Reserva 15 minutos o escríbenos: respondemos en 24 horas laborables."}
         </p>
       </div>
       <div className={"home-contact_offers"}>
@@ -487,9 +483,7 @@ export default function Contact() {
           </div>
           <a data-referral={""} href={"#contact"} className={"home-contact_ref-btn w-inline-block"}>
             <div className={"home-button_text"}>
-              {"Quiero recomendar a alguien"}
-              {" "}
-              {"!"}
+              {"¡Quiero recomendar a alguien!"}
             </div>
             <div className={"home-button_line"}></div>
             <img src={"/assets/6af47f8520b836dfebfa92f3_icon-arrow-white.svg"} loading={"lazy"} alt={"Flecha blanca hacia la esquina superior derecha."} className={"home-button_icon"} />

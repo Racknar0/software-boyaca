@@ -4,11 +4,9 @@ export default function Reviews() {
     <section id={"temoignages"} className={"home-reviews_component"}>
       <div className={"home-container"}>
         <h2 className={"home-reviews_title"}>
-          {"Nuestros clientes te lo cuentan "}
+          {"¡Nuestros clientes te lo cuentan "}
           <span className={"home-reviews_title-em"}>
-            {"mejor que nosotros"}
-            {" "}
-            {"!"}
+            {"mejor que nosotros!"}
           </span>
         </h2>
         <div className={"home-reviews_grid"}>

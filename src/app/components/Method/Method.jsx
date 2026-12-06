@@ -6,14 +6,12 @@ export default function Method() {
         <div className={"home-method_layout"}>
           <div className={"home-method_head"}>
             <h2 className={"home-method_title"}>
-              {"Una "}
+              {"¡Una "}
               <span className={"home-method_title-em"}>
                 {"metodología"}
               </span>
               <span className={"home-method_title-line"}>
-                {"cuidada al detalle"}
-                {" "}
-                {"!"}
+                {"cuidada al detalle!"}
               </span>
             </h2>
             <p className={"home-method_lead"}>
