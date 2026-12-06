@@ -3,28 +3,28 @@ export default function LegalContent() {
   return (
     <div className={"main-wrapper"}>
       <nav className={"home-nav_component"}>
-        <a aria-label={"Askane, accueil"} href={"/"} className={"home-nav_logo-link w-inline-block"}>
+        <a aria-label={"Askane, inicio"} href={"/"} className={"home-nav_logo-link w-inline-block"}>
           <img src={"/assets/6af47f8420b836dfebfa92df_askane-logo.svg"} loading={"lazy"} alt={"askane."} className={"home-nav_logo"} />
         </a>
         <div className={"home-nav_menu"}>
           <a href={"/projets"} className={"home-nav_link"}>
-            {"Projets"}
+            {"Proyectos"}
           </a>
           <a href={"/offres"} className={"home-nav_link"}>
-            {"Offres"}
+            {"Servicios"}
           </a>
           <a href={"/#methode"} className={"home-nav_link"}>
-            {"Méthode"}
+            {"Método"}
           </a>
         </div>
         <a href={"/#contact"} className={"home-nav_button w-inline-block"}>
           <div className={"home-button_text"}>
-            {"Réserver un appel"}
+            {"Reservar una llamada"}
           </div>
           <div className={"home-button_line"}></div>
-          <img src={"/assets/6af47f8520b836dfebfa92f3_icon-arrow-white.svg"} loading={"lazy"} alt={"Flèche blanche pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+          <img src={"/assets/6af47f8520b836dfebfa92f3_icon-arrow-white.svg"} loading={"lazy"} alt={"Flecha blanca que apunta hacia la esquina superior derecha."} className={"home-button_icon"} />
         </a>
-        <a role={"button"} aria-controls={"nav-panel"} aria-expanded={"false"} aria-label={"Ouvrir le menu"} href={"#nav-panel"} className={"nav-burger"}>
+        <a role={"button"} aria-controls={"nav-panel"} aria-expanded={"false"} aria-label={"Abrir el menú"} href={"#nav-panel"} className={"nav-burger"}>
           <span className={"nav-burger_line"}></span>
           <span className={"nav-burger_line"}></span>
         </a>
@@ -33,34 +33,34 @@ export default function LegalContent() {
             <div className={"nav-panel_links"}>
               <a href={"/projets"} className={"nav-panel_link"}>
                 <span className={"nav-panel_text"}>
-                  {"Projets"}
+                  {"Proyectos"}
                 </span>
               </a>
               <a href={"/offres"} className={"nav-panel_link"}>
                 <span className={"nav-panel_text"}>
-                  {"Offres"}
+                  {"Servicios"}
                 </span>
               </a>
               <a href={"/#methode"} className={"nav-panel_link"}>
                 <span className={"nav-panel_text"}>
-                  {"Méthode"}
+                  {"Método"}
                 </span>
               </a>
               <a href={"/#contact"} className={"nav-panel_link"}>
                 <span className={"nav-panel_text"}>
-                  {"Contact"}
+                  {"Contacto"}
                 </span>
               </a>
             </div>
             <div className={"nav-panel_foot"}>
               <a href={"/#contact"} className={"nav-panel_cta"}>
-                {"Un projet en tête ? "}
+                {"¿Tienes un proyecto en mente? "}
                 <span className={"nav-panel_em"}>
-                  {"On en parle."}
+                  {"Hablemos."}
                 </span>
               </a>
               <a href={"/mentions-legales"} aria-current={"page"} className={"nav-panel_legal w--current"}>
-                {"Mentions légales"}
+                {"Aviso legal"}
               </a>
             </div>
           </div>
@@ -72,115 +72,115 @@ export default function LegalContent() {
             <div className={"legal-component"}>
               <header className={"legal-head"}>
                 <p className={"legal-kicker"}>
-                  {"Le cadre"}
+                  {"El marco"}
                 </p>
                 <h1 className={"legal-title"}>
-                  {"Mentions "}
+                  {"Aviso "}
                   <span className={"legal-title_em"}>
-                    {"légales"}
+                    {"legal"}
                   </span>
                 </h1>
                 <p className={"legal-lead"}>
-                  {"Qui édite ce site, qui l’héberge, et ce que l’on fait de vos données. Le juridique, rangé article par article."}
+                  {"Quién publica este sitio, quién lo aloja y qué hacemos con tus datos. La información legal, organizada artículo por artículo."}
                 </p>
               </header>
               <aside className={"legal-toc"}>
                 <p className={"legal-toc_label"}>
-                  {"Sommaire"}
+                  {"Índice"}
                 </p>
                 <div className={"legal-toc_list"}></div>
               </aside>
               <div className={"text-rich-text w-richtext"}>
                 <h3>
-                  {"Définitions"}
+                  {"Definiciones"}
                 </h3>
                 <p>
                   <strong>
-                    {"Client :"}
+                    {"Cliente:"}
                   </strong>
-                  {" tout professionnel ou personne physique capable au sens des articles 1123 et suivants du Code civil, ou personne morale, qui visite le Site objet des présentes conditions générales."}
+                  {" cualquier profesional o persona física con capacidad jurídica en el sentido de los artículos 1123 y siguientes del Código Civil francés, o persona jurídica, que visite el Sitio objeto de estas condiciones generales."}
                   <br />
                   <strong>
-                    {"Prestations et Services :"}
+                    {"Prestaciones y servicios:"}
                   </strong>
                   {" "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" met à disposition des Clients :"}
+                  {" pone a disposición de los Clientes:"}
                 </p>
                 <p>
                   <strong>
-                    {"Contenu :"}
+                    {"Contenido:"}
                   </strong>
-                  {" Ensemble des éléments constituants l’information présente sur le Site, notamment textes – images – vidéos."}
+                  {" conjunto de los elementos que componen la información presente en el Sitio, especialmente textos, imágenes y vídeos."}
                 </p>
                 <p>
                   <strong>
-                    {"Informations clients :"}
+                    {"Información de los clientes:"}
                   </strong>
-                  {" Ci après dénommé « Information (s) » qui correspondent à l’ensemble des données personnelles susceptibles d’être détenues par "}
+                  {" en adelante, «Información», que corresponde al conjunto de datos personales que pueda conservar "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" pour la gestion de votre compte, de la gestion de la relation client et à des fins d’analyses et de statistiques."}
+                  {" para gestionar tu cuenta y la relación con el cliente, así como con fines de análisis y estadística."}
                 </p>
                 <p>
                   <strong>
-                    {"Utilisateur :"}
+                    {"Usuario:"}
                   </strong>
-                  {" Internaute se connectant, utilisant le site susnommé."}
+                  {" internauta que se conecta al sitio mencionado y lo utiliza."}
                 </p>
                 <p>
                   <strong>
-                    {"Informations personnelles :"}
+                    {"Información personal:"}
                   </strong>
-                  {" « Les informations qui permettent, sous quelque forme que ce soit, directement ou non, l'identification des personnes physiques auxquelles elles s'appliquent » (article 4 de la loi n° 78-17 du 6 janvier 1978)."}
+                  {" «La información que permite, de cualquier forma, directa o indirectamente, identificar a las personas físicas a las que se refiere» (artículo 4 de la Ley francesa n.º 78-17, de 6 de enero de 1978)."}
                 </p>
                 <p>
-                  {"Les termes « données à caractère personnel », « personne concernée », « sous traitant » et « données sensibles » ont le sens défini par le Règlement Général sur la Protection des Données (RGPD : n° 2016-679)"}
+                  {"Los términos «datos personales», «interesado», «encargado del tratamiento» y «datos sensibles» tienen el significado definido en el Reglamento General de Protección de Datos (RGPD: n.º 2016-679)."}
                 </p>
                 <p>
                   {"‍"}
                 </p>
                 <h3>
-                  {"1. Présentation du site internet."}
+                  {"1. Presentación del sitio web."}
                 </h3>
                 <p>
-                  {"En vertu de l'article 6 de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique, il est précisé aux utilisateurs du site internet "}
+                  {"De conformidad con el artículo 6 de la Ley francesa n.º 2004-575, de 21 de junio de 2004, sobre la confianza en la economía digital, se informa a los usuarios del sitio web "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" l'identité des différents intervenants dans le cadre de sa réalisation et de son suivi:"}
+                  {" de la identidad de las distintas partes que intervienen en su realización y seguimiento:"}
                 </p>
                 <p>
                   <strong>
-                    {"Éditeur du site"}
+                    {"Editor del sitio"}
                   </strong>
-                  {" : ASKANE AGENCY, société à responsabilité limitée à associé unique au capital social de 1 000 €."}
+                  {" : ASKANE AGENCY, sociedad de responsabilidad limitada de socio único con un capital social de 1.000 €."}
                   <strong>
                     <br />
-                    {"Siège social :"}
+                    {"Domicilio social:"}
                   </strong>
                   {" Tour Eurocity, appartement 11.08, 207 avenue Willy Brandt, 59777 Lille, France."}
                   <br />
                   <strong>
-                    {"Immatriculation : "}
+                    {"Registro: "}
                   </strong>
                   {"917 393 779 RCS Lille Métropole."}
                   <br />
                   <strong>
-                    {"Numéro de TVA intracommunautaire :"}
+                    {"Número de IVA intracomunitario:"}
                   </strong>
                   {" FR58917393779."}
                   <strong>
                     <br />
-                    {"Directeur de la publication :"}
+                    {"Director de la publicación:"}
                   </strong>
                   {" Hugo Meline."}
                   <strong>
                     <br />
-                    {"Contact :"}
+                    {"Contacto:"}
                   </strong>
                   {" "}
                   <a href={"mailto:hugo@askane.agency"}>
@@ -188,7 +188,7 @@ export default function LegalContent() {
                   </a>
                   <strong>
                     <br />
-                    {"Hébergeur du site :"}
+                    {"Proveedor de alojamiento del sitio:"}
                     <br />
                     {"‍"}
                   </strong>
@@ -196,550 +196,550 @@ export default function LegalContent() {
                   <br />
                   {"398 11th Street, 2nd Floor"}
                   <br />
-                  {"San Francisco, CA 94103, États-Unis"}
+                  {"San Francisco, CA 94103, Estados Unidos"}
                   <br />
-                  {"Téléphone : +1 415 964 0555"}
+                  {"Teléfono: +1 415 964 0555"}
                 </p>
                 <p>
                   {"‍"}
                 </p>
                 <h3>
-                  {"2. Conditions générales d’utilisation du site et des services proposés."}
+                  {"2. Condiciones generales de uso del sitio y de los servicios ofrecidos."}
                 </h3>
                 <p>
-                  {"Le Site constitue une œuvre de l’esprit protégée par les dispositions du Code de la Propriété Intellectuelle et des Réglementations Internationales applicables. Le Client ne peut en aucune manière réutiliser, céder ou exploiter pour son propre compte tout ou partie des éléments ou travaux du Site."}
+                  {"El Sitio constituye una obra intelectual protegida por las disposiciones del Código de la Propiedad Intelectual francés y de la normativa internacional aplicable. El Cliente no puede reutilizar, ceder ni explotar por cuenta propia, de ninguna manera, la totalidad o parte de los elementos o trabajos del Sitio."}
                 </p>
                 <p>
-                  {"L’utilisation du site "}
+                  {"El uso del sitio "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" implique l’acceptation pleine et entière des conditions générales d’utilisation ci-après décrites. Ces conditions d’utilisation sont susceptibles d’être modifiées ou complétées à tout moment, les utilisateurs du site "}
+                  {" implica la aceptación plena y sin reservas de las condiciones generales de uso que se describen a continuación. Estas condiciones de uso pueden modificarse o completarse en cualquier momento, por lo que se invita a los usuarios del sitio "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" sont donc invités à les consulter de manière régulière."}
+                  {" a consultarlas periódicamente."}
                 </p>
                 <p>
-                  {"Ce site internet est normalement accessible à tout moment aux utilisateurs. Une interruption pour raison de maintenance technique peut être toutefois décidée par "}
+                  {"Este sitio web normalmente está disponible para los usuarios en todo momento. No obstante, "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {", qui s’efforcera alors de communiquer préalablement aux utilisateurs les dates et heures de l’intervention. Le site web "}
+                  {" puede decidir interrumpirlo por motivos de mantenimiento técnico; en ese caso, procurará comunicar previamente a los usuarios las fechas y horas de la intervención. El sitio web "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" est mis à jour régulièrement par "}
+                  {" se actualiza periódicamente por parte del responsable de "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" responsable. De la même façon, les mentions légales peuvent être modifiées à tout moment : elles s’imposent néanmoins à l’utilisateur qui est invité à s’y référer le plus souvent possible afin d’en prendre connaissance."}
+                  {". Del mismo modo, el aviso legal puede modificarse en cualquier momento y seguirá siendo vinculante para el usuario, a quien se invita a consultarlo con la mayor frecuencia posible para conocer su contenido."}
                 </p>
                 <p>
                   {"‍"}
                 </p>
                 <h3>
-                  {"3. Description des services fournis."}
+                  {"3. Descripción de los servicios ofrecidos."}
                 </h3>
                 <p>
-                  {"Le site internet "}
+                  {"El sitio web "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" a pour objet de fournir une information concernant l’ensemble des activités de la société. "}
+                  {" tiene por objeto proporcionar información sobre todas las actividades de la empresa. "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" s’efforce de fournir sur le site "}
+                  {" procura ofrecer en el sitio "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" des informations aussi précises que possible. Toutefois, il ne pourra être tenu responsable des oublis, des inexactitudes et des carences dans la mise à jour, qu’elles soient de son fait ou du fait des tiers partenaires qui lui fournissent ces informations."}
+                  {" información lo más precisa posible. Sin embargo, no se hace responsable de las omisiones, inexactitudes ni deficiencias de actualización, ya sean atribuibles a la propia empresa o a los terceros colaboradores que le facilitan dicha información."}
                 </p>
                 <p>
-                  {"Toutes les informations indiquées sur le site "}
+                  {"Toda la información que aparece en el sitio "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" sont données à titre indicatif, et sont susceptibles d’évoluer. Par ailleurs, les renseignements figurant sur le site "}
+                  {" se ofrece a título orientativo y puede evolucionar. Asimismo, la información que figura en el sitio "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" ne sont pas exhaustifs. Ils sont donnés sous réserve de modifications ayant été apportées depuis leur mise en ligne."}
+                  {" no es exhaustiva y está sujeta a las modificaciones que se hayan realizado desde su publicación."}
                 </p>
                 <p>
                   {"‍"}
                 </p>
                 <h3>
-                  {"4. Limitations contractuelles sur les données techniques."}
+                  {"4. Limitaciones contractuales relativas a los datos técnicos."}
                 </h3>
                 <p>
-                  {"Le site utilise la technologie JavaScript. Le site Internet ne pourra être tenu responsable de dommages matériels liés à l’utilisation du site. De plus, l’utilisateur du site s’engage à accéder au site en utilisant un matériel récent, ne contenant pas de virus et avec un navigateur de dernière génération mis-à-jour Le site "}
+                  {"El sitio utiliza la tecnología JavaScript. El sitio web no se hace responsable de los daños materiales derivados de su uso. Además, el usuario se compromete a acceder al sitio con un equipo reciente, libre de virus y con un navegador de última generación actualizado. El sitio "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" est hébergé chez un prestataire sur le territoire de l’Union Européenne conformément aux dispositions du Règlement Général sur la Protection des Données (RGPD : n° 2016-679)"}
+                  {" está alojado por un proveedor en el territorio de la Unión Europea, de conformidad con las disposiciones del Reglamento General de Protección de Datos (RGPD: n.º 2016-679)."}
                 </p>
                 <p>
-                  {"L’objectif est d’apporter une prestation qui assure le meilleur taux d’accessibilité. L’hébergeur assure la continuité de son service 24 Heures sur 24, tous les jours de l’année. Il se réserve néanmoins la possibilité d’interrompre le service d’hébergement pour les durées les plus courtes possibles notamment à des fins de maintenance, d’amélioration de ses infrastructures, de défaillance de ses infrastructures ou si les Prestations et Services génèrent un trafic réputé anormal."}
+                  {"El objetivo es ofrecer una prestación que garantice el mayor grado de disponibilidad posible. El proveedor de alojamiento asegura la continuidad de su servicio las 24 horas del día, todos los días del año. No obstante, se reserva la posibilidad de interrumpir el servicio de alojamiento durante el menor tiempo posible, especialmente por motivos de mantenimiento, mejora o fallo de sus infraestructuras, o si las Prestaciones y Servicios generan un tráfico considerado anormal."}
                 </p>
                 <p>
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" et l’hébergeur ne pourront être tenus responsables en cas de dysfonctionnement du réseau Internet, des lignes téléphoniques ou du matériel informatique et de téléphonie lié notamment à l’encombrement du réseau empêchant l’accès au serveur."}
+                  {" y el proveedor de alojamiento no se hacen responsables de los fallos de Internet, de las líneas telefónicas o de los equipos informáticos y de telefonía, especialmente cuando la saturación de la red impida acceder al servidor."}
                 </p>
                 <p>
                   {"‍"}
                 </p>
                 <h3>
-                  {"5. Propriété intellectuelle et contrefaçons."}
+                  {"5. Propiedad intelectual e infracciones."}
                 </h3>
                 <p>
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" est propriétaire des droits de propriété intellectuelle et détient les droits d’usage sur tous les éléments accessibles sur le site internet, notamment les textes, images, graphismes, logos, vidéos, icônes et sons. Toute reproduction, représentation, modification, publication, adaptation de tout ou partie des éléments du site, quel que soit le moyen ou le procédé utilisé, est interdite, sauf autorisation écrite préalable de : "}
+                  {" es titular de los derechos de propiedad intelectual y posee los derechos de uso de todos los elementos accesibles en el sitio web, especialmente textos, imágenes, gráficos, logotipos, vídeos, iconos y sonidos. Queda prohibida cualquier reproducción, representación, modificación, publicación o adaptación de la totalidad o parte de los elementos del sitio, cualquiera que sea el medio o procedimiento utilizado, salvo autorización previa por escrito de: "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
                   {"."}
                 </p>
                 <p>
-                  {"Toute exploitation non autorisée du site ou de l’un quelconque des éléments qu’il contient sera considérée comme constitutive d’une contrefaçon et poursuivie conformément aux dispositions des articles L.335-2 et suivants du Code de Propriété Intellectuelle."}
+                  {"Cualquier explotación no autorizada del sitio o de cualquiera de sus elementos se considerará una infracción de los derechos de propiedad intelectual y se perseguirá de conformidad con los artículos L.335-2 y siguientes del Código de la Propiedad Intelectual francés."}
                 </p>
                 <p>
                   {"‍"}
                 </p>
                 <h3>
-                  {"6. Limitations de responsabilité."}
+                  {"6. Limitaciones de responsabilidad."}
                 </h3>
                 <p>
                   {"‍"}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" agit en tant qu’éditeur du site. "}
+                  {" actúa como editor del sitio. "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" est responsable de la qualité et de la véracité du Contenu qu’il publie."}
+                  {" es responsable de la calidad y veracidad del Contenido que publica."}
                 </p>
                 <p>
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" ne pourra être tenu responsable des dommages directs et indirects causés au matériel de l’utilisateur, lors de l’accès au site internet "}
+                  {" no se hace responsable de los daños directos e indirectos causados al equipo del usuario al acceder al sitio web "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {", et résultant soit de l’utilisation d’un matériel ne répondant pas aux spécifications indiquées au point 4, soit de l’apparition d’un bug ou d’une incompatibilité."}
+                  {" y derivados del uso de un equipo que no cumpla las especificaciones indicadas en el apartado 4, o de la aparición de un error o de una incompatibilidad."}
                 </p>
                 <p>
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" ne pourra également être tenu responsable des dommages indirects (tels par exemple qu’une perte de marché ou perte d’une chance) consécutifs à l’utilisation du site "}
+                  {" tampoco se hace responsable de los daños indirectos, como la pérdida de mercado o de una oportunidad, derivados del uso del sitio "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {". Des espaces interactifs (possibilité de poser des questions dans l’espace contact) sont à la disposition des utilisateurs. "}
+                  {". Los usuarios disponen de espacios interactivos para plantear preguntas en la sección de contacto. "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" se réserve le droit de supprimer, sans mise en demeure préalable, tout contenu déposé dans cet espace qui contreviendrait à la législation applicable en France, en particulier aux dispositions relatives à la protection des données. Le cas échéant, "}
+                  {" se reserva el derecho de eliminar, sin requerimiento previo, cualquier contenido publicado en ese espacio que contravenga la legislación aplicable en Francia, especialmente las disposiciones sobre protección de datos. En su caso, "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" se réserve également la possibilité de mettre en cause la responsabilité civile et/ou pénale de l’utilisateur, notamment en cas de message à caractère raciste, injurieux, diffamant, ou pornographique, quel que soit le support utilisé (texte, photographie …)."}
+                  {" también se reserva la posibilidad de exigir responsabilidades civiles o penales al usuario, especialmente por mensajes de carácter racista, injurioso, difamatorio o pornográfico, con independencia del soporte utilizado, como texto o fotografía."}
                 </p>
                 <p>
                   {"‍"}
                 </p>
                 <h3>
-                  {"7. Gestion des données personnelles."}
+                  {"7. Gestión de los datos personales."}
                 </h3>
                 <p>
-                  {"Le Client est informé des réglementations concernant la communication marketing, la loi du 21 Juin 2014 pour la confiance dans l’Economie Numérique, la Loi Informatique et Liberté du 06 Août 2004 ainsi que du Règlement Général sur la Protection des Données (RGPD : n° 2016-679)."}
+                  {"Se informa al Cliente de la normativa sobre comunicación comercial, de la Ley francesa de 21 de junio de 2014 sobre la confianza en la economía digital, de la Ley francesa de Informática y Libertades de 6 de agosto de 2004 y del Reglamento General de Protección de Datos (RGPD: n.º 2016-679)."}
                 </p>
                 <p>
                   {"‍"}
                 </p>
                 <h4>
-                  {"7.1. Responsables de la collecte des données personnelles"}
+                  {"7.1. Responsables de la recopilación de datos personales"}
                 </h4>
                 <p>
-                  {"Pour les Données Personnelles collectées dans le cadre de la création du compte personnel de l’Utilisateur et de sa navigation sur le Site, le responsable du traitement des Données Personnelles est : Askane Agency. "}
+                  {"El responsable del tratamiento de los Datos Personales recopilados al crear la cuenta personal del Usuario y durante su navegación por el Sitio es Askane Agency. "}
                   <a href={"/"}>
                     {"https://www.askane.agency "}
                   </a>
-                  {"est représenté par MELINE Hugo,son représentant légal"}
+                  {"está representado por MELINE Hugo, su representante legal."}
                 </p>
                 <p>
-                  {"En tant que responsable du traitement des données qu’il collecte, "}
+                  {"Como responsable del tratamiento de los datos que recopila, "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" s’engage à respecter le cadre des dispositions légales en vigueur. Il lui appartient notamment au Client d’établir les finalités de ses traitements de données, de fournir à ses prospects et clients, à partir de la collecte de leurs consentements, une information complète sur le traitement de leurs données personnelles et de maintenir un registre des traitements conforme à la réalité. Chaque fois que "}
+                  {" se compromete a respetar las disposiciones legales vigentes. En particular, corresponde al Cliente definir las finalidades de sus tratamientos de datos, proporcionar a sus clientes potenciales y actuales, desde la obtención de su consentimiento, información completa sobre el tratamiento de sus datos personales y mantener un registro de los tratamientos que refleje la realidad. Siempre que "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" traite des Données Personnelles, "}
+                  {" trate Datos Personales, "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" prend toutes les mesures raisonnables pour s’assurer de l’exactitude et de la pertinence des Données Personnelles au regard des finalités pour lesquelles "}
+                  {" adoptará todas las medidas razonables para garantizar su exactitud y pertinencia en relación con las finalidades para las que "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" les traite."}
+                  {" los trata."}
                 </p>
                 <p>
                   {"‍"}
                 </p>
                 <h4>
-                  {"7.2 Finalité des données collectées"}
+                  {"7.2. Finalidad de los datos recopilados"}
                 </h4>
                 <p>
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" est susceptible de traiter tout ou partie des données :"}
+                  {" puede tratar la totalidad o parte de los siguientes datos:"}
                 </p>
                 <ul role={"list"}>
                   <li>
-                    {"pour permettre la navigation sur le Site et la gestion et la traçabilité des prestations et services commandés par l’utilisateur : données de connexion et d’utilisation du Site, facturation, historique des commandes, etc."}
+                    {"para permitir la navegación por el Sitio y la gestión y trazabilidad de las prestaciones y servicios solicitados por el usuario: datos de conexión y de uso del Sitio, facturación, historial de pedidos, etc.;"}
                   </li>
                   <li>
-                    {"pour prévenir et lutter contre la fraude informatique (spamming, hacking…) : matériel informatique utilisé pour la navigation, l’adresse IP, le mot de passe (hashé)"}
+                    {"para prevenir y combatir el fraude informático, como el envío de correo no deseado o los ataques informáticos: equipo utilizado para navegar, dirección IP y contraseña cifrada mediante una función hash;"}
                   </li>
                   <li>
-                    {"pour améliorer la navigation sur le Site : données de connexion et d’utilisation"}
+                    {"para mejorar la navegación por el Sitio: datos de conexión y de uso;"}
                   </li>
                   <li>
-                    {"pour mener des enquêtes de satisfaction facultatives sur "}
+                    {"para realizar encuestas de satisfacción voluntarias sobre "}
                     <a href={"/"}>
                       {"https://www.askane.agency"}
                     </a>
-                    {" : adresse email"}
+                    {": dirección de correo electrónico;"}
                   </li>
                   <li>
-                    {"pour mener des campagnes de communication (sms, mail) : numéro de téléphone, adresse email"}
+                    {"para realizar campañas de comunicación por SMS o correo electrónico: número de teléfono y dirección de correo electrónico."}
                   </li>
                 </ul>
                 <p>
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" ne commercialise pas vos données personnelles qui sont donc uniquement utilisées par nécessité ou à des fins statistiques et d’analyses."}
+                  {" no comercializa tus datos personales; únicamente los utiliza cuando es necesario o con fines estadísticos y de análisis."}
                 </p>
                 <p>
                   {"‍"}
                 </p>
                 <h4>
-                  {"7.3. Droit d’accès, de rectification et d’opposition"}
+                  {"7.3. Derecho de acceso, rectificación y oposición"}
                 </h4>
                 <p>
-                  {"Conformément à la réglementation européenne en vigueur, les Utilisateurs de "}
+                  {"De conformidad con la normativa europea vigente, los Usuarios de "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" disposent des droits suivants :"}
+                  {" disponen de los siguientes derechos:"}
                 </p>
                 <ul role={"list"}>
                   <li>
-                    {"droit d'accès (article 15 RGPD) et de rectification (article 16 RGPD), de mise à jour, de complétude des données des Utilisateurs droit de verrouillage ou d’effacement des données des Utilisateurs à caractère personnel (article 17 du RGPD), lorsqu’elles sont inexactes, incomplètes, équivoques, périmées, ou dont la collecte, l'utilisation, la communication ou la conservation est interdite"}
+                    {"derecho de acceso (artículo 15 del RGPD), rectificación (artículo 16 del RGPD), actualización y completado de los datos de los Usuarios; derecho al bloqueo o supresión de sus datos personales (artículo 17 del RGPD) cuando sean inexactos, incompletos, equívocos, obsoletos o cuando esté prohibida su recopilación, uso, comunicación o conservación;"}
                   </li>
                   <li>
-                    {"droit de retirer à tout moment un consentement (article 13-2c RGPD)"}
+                    {"derecho a retirar el consentimiento en cualquier momento (artículo 13.2.c del RGPD);"}
                   </li>
                   <li>
-                    {"droit à la limitation du traitement des données des Utilisateurs (article 18 RGPD)"}
+                    {"derecho a la limitación del tratamiento de los datos de los Usuarios (artículo 18 del RGPD);"}
                   </li>
                   <li>
-                    {"droit d’opposition au traitement des données des Utilisateurs (article 21 RGPD)"}
+                    {"derecho de oposición al tratamiento de los datos de los Usuarios (artículo 21 del RGPD);"}
                   </li>
                   <li>
-                    {"droit à la portabilité des données que les Utilisateurs auront fournies, lorsque ces données font l’objet de traitements automatisés fondés sur leur consentement ou sur un contrat (article 20 RGPD)"}
+                    {"derecho a la portabilidad de los datos facilitados por los Usuarios cuando sean objeto de tratamientos automatizados basados en su consentimiento o en un contrato (artículo 20 del RGPD);"}
                   </li>
                   <li>
-                    {"droit de définir le sort des données des Utilisateurs après leur mort et de choisir à qui "}
+                    {"derecho a determinar el destino de los datos de los Usuarios tras su fallecimiento y a elegir a qué tercero, previamente designado por ellos, "}
                     <a href={"/"}>
                       {"https://www.askane.agency"}
                     </a>
-                    {" devra communiquer (ou non) ses données à un tiers qu’ils aura préalablement désigné"}
+                    {" deberá o no comunicar esos datos."}
                   </li>
                 </ul>
                 <p>
-                  {"Dès que "}
+                  {"En cuanto "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" a connaissance du décès d’un Utilisateur et à défaut d’instructions de sa part, "}
+                  {" tenga conocimiento del fallecimiento de un Usuario y no disponga de instrucciones suyas, "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" s’engage à détruire ses données, sauf si leur conservation s’avère nécessaire à des fins probatoires ou pour répondre à une obligation légale."}
+                  {" se compromete a destruir sus datos, salvo que su conservación sea necesaria como prueba o para cumplir una obligación legal."}
                 </p>
                 <p>
-                  {"Si l’Utilisateur souhaite savoir comment "}
+                  {"Si el Usuario desea saber cómo "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" utilise ses Données Personnelles, demander à les rectifier ou s’oppose à leur traitement, l’Utilisateur peut contacter "}
+                  {" utiliza sus Datos Personales, solicitar su rectificación u oponerse a su tratamiento, puede ponerse en contacto con "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" par écrit à l’adresse suivante :"}
+                  {" por escrito en la siguiente dirección:"}
                 </p>
                 <p>
                   {"Askane Agency – MELINE Hugo - 207 avenue Willy Brandt - Résidence Eurocity - 59777 - Lille"}
                 </p>
                 <p>
-                  {"Dans ce cas, l’Utilisateur doit indiquer les Données Personnelles qu’il souhaiterait que "}
+                  {"En ese caso, el Usuario debe indicar los Datos Personales que desea que "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" corrige, mette à jour ou supprime, en s’identifiant précisément avec une copie d’une pièce d’identité (carte d’identité ou passeport)."}
+                  {" corrija, actualice o elimine, e identificarse de forma precisa mediante una copia de un documento de identidad, como el documento nacional de identidad o el pasaporte."}
                 </p>
                 <p>
-                  {"Les demandes de suppression de Données Personnelles seront soumises aux obligations qui sont imposées à "}
+                  {"Las solicitudes de supresión de Datos Personales estarán sujetas a las obligaciones que la ley imponga a "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" par la loi, notamment en matière de conservation ou d’archivage des documents. Enfin, les Utilisateurs de "}
+                  {", especialmente en materia de conservación o archivo de documentos. Por último, los Usuarios de "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" peuvent déposer une réclamation auprès des autorités de contrôle, et notamment de la CNIL (https://www.cnil.fr/fr/plaintes)."}
+                  {" pueden presentar una reclamación ante las autoridades de control, especialmente ante la CNIL (https://www.cnil.fr/fr/plaintes)."}
                 </p>
                 <p>
                   {"‍"}
                 </p>
                 <h4>
-                  {"7.4 Non-communication des données personnelles"}
+                  {"7.4. No comunicación de los datos personales"}
                 </h4>
                 <p>
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" s’interdit de traiter, héberger ou transférer les Informations collectées sur ses Clients vers un pays situé en dehors de l’Union européenne ou reconnu comme « non adéquat » par la Commission européenne sans en informer préalablement le client. Pour autant, "}
+                  {" se compromete a no tratar, alojar ni transferir la Información recopilada sobre sus Clientes a un país situado fuera de la Unión Europea o considerado «no adecuado» por la Comisión Europea sin informar previamente al cliente. No obstante, "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" reste libre du choix de ses sous-traitants techniques et commerciaux à la condition qu’il présentent les garanties suffisantes au regard des exigences du Règlement Général sur la Protection des Données (RGPD : n° 2016-679)."}
+                  {" conserva la libertad de elegir a sus proveedores técnicos y comerciales, siempre que ofrezcan garantías suficientes respecto de las exigencias del Reglamento General de Protección de Datos (RGPD: n.º 2016-679)."}
                 </p>
                 <p>
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" s’engage à prendre toutes les précautions nécessaires afin de préserver la sécurité des Informations et notamment qu’elles ne soient pas communiquées à des personnes non autorisées. Cependant, si un incident impactant l’intégrité ou la confidentialité des Informations du Client est portée à la connaissance de "}
+                  {" se compromete a adoptar todas las precauciones necesarias para preservar la seguridad de la Información y, en particular, para evitar su comunicación a personas no autorizadas. Sin embargo, si "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {", celle-ci devra dans les meilleurs délais informer le Client et lui communiquer les mesures de corrections prises. Par ailleurs "}
+                  {" tiene conocimiento de un incidente que afecte a la integridad o confidencialidad de la Información del Cliente, deberá informarle lo antes posible y comunicarle las medidas correctivas adoptadas. Además, "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" ne collecte aucune « données sensibles »."}
+                  {" no recopila «datos sensibles»."}
                 </p>
                 <p>
-                  {"Les Données Personnelles de l’Utilisateur peuvent être traitées par des filiales de "}
+                  {"Los Datos Personales del Usuario pueden ser tratados por filiales de "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" et des sous-traitants (prestataires de services), exclusivement afin de réaliser les finalités de la présente politique."}
+                  {" y por encargados del tratamiento, es decir, proveedores de servicios, exclusivamente para cumplir las finalidades de esta política."}
                 </p>
                 <p>
-                  {"Dans la limite de leurs attributions respectives et pour les finalités rappelées ci-dessus, les principales personnes susceptibles d’avoir accès aux données des Utilisateurs de "}
+                  {"Dentro de sus respectivas atribuciones y para las finalidades indicadas anteriormente, las principales personas que pueden acceder a los datos de los Usuarios de "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" sont principalement les agents de notre service client."}
+                  {" son los agentes de nuestro servicio de atención al cliente."}
                 </p>
                 <p>
                   {"‍"}
                 </p>
                 <h3>
-                  {"8. Notification d’incident"}
+                  {"8. Notificación de incidentes"}
                 </h3>
                 <p>
-                  {"Quels que soient les efforts fournis, aucune méthode de transmission sur Internet et aucune méthode de stockage électronique n'est complètement sûre. Nous ne pouvons en conséquence pas garantir une sécurité absolue. Si nous prenions connaissance d'une brèche de la sécurité, nous avertirions les utilisateurs concernés afin qu'ils puissent prendre les mesures appropriées. Nos procédures de notification d’incident tiennent compte de nos obligations légales, qu'elles se situent au niveau national ou européen. Nous nous engageons à informer pleinement nos clients de toutes les questions relevant de la sécurité de leur compte et à leur fournir toutes les informations nécessaires pour les aider à respecter leurs propres obligations réglementaires en matière de reporting."}
+                  {"Por muchos esfuerzos que se realicen, ningún método de transmisión por Internet ni de almacenamiento electrónico es completamente seguro. Por tanto, no podemos garantizar una seguridad absoluta. Si tuviéramos conocimiento de una brecha de seguridad, avisaríamos a los usuarios afectados para que pudieran tomar las medidas oportunas. Nuestros procedimientos de notificación de incidentes tienen en cuenta nuestras obligaciones legales, tanto nacionales como europeas. Nos comprometemos a informar plenamente a nuestros clientes sobre cualquier cuestión relacionada con la seguridad de su cuenta y a facilitarles toda la información necesaria para ayudarles a cumplir sus propias obligaciones normativas de notificación."}
                 </p>
                 <p>
-                  {"Aucune information personnelle de l'utilisateur du site "}
+                  {"Ninguna información personal del usuario del sitio "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" n'est publiée à l'insu de l'utilisateur, échangée, transférée, cédée ou vendue sur un support quelconque à des tiers. Seule l'hypothèse du rachat de "}
+                  {" se publica sin su conocimiento ni se intercambia, transfiere, cede o vende a terceros en ningún soporte. Solo la adquisición de "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" et de ses droits permettrait la transmission des dites informations à l'éventuel acquéreur qui serait à son tour tenu de la même obligation de conservation et de modification des données vis à vis de l'utilisateur du site "}
+                  {" y de sus derechos permitiría transmitir dicha información al posible comprador, que quedaría sujeto a las mismas obligaciones de conservación y modificación de los datos frente al usuario del sitio "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
                   {"."}
                 </p>
                 <h5>
-                  {"Sécurité"}
+                  {"Seguridad"}
                 </h5>
                 <p>
-                  {"Pour assurer la sécurité et la confidentialité des Données Personnelles et des Données Personnelles de Santé, "}
+                  {"Para garantizar la seguridad y confidencialidad de los Datos Personales y de los Datos Personales de Salud, "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" utilise des réseaux protégés par des dispositifs standards tels que par pare-feu, la pseudonymisation, l’encryption et mot de passe."}
+                  {" utiliza redes protegidas mediante dispositivos estándar como cortafuegos, seudonimización, cifrado y contraseñas."}
                 </p>
                 <p>
-                  {"Lors du traitement des Données Personnelles, "}
+                  {"Al tratar Datos Personales, "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {"prend toutes les mesures raisonnables visant à les protéger contre toute perte, utilisation détournée, accès non autorisé, divulgation, altération ou destruction."}
-                </p>
-                <p>
-                  {"‍"}
-                </p>
-                <h3>
-                  {"9. Liens hypertextes « cookies » et balises (“tags”) internet"}
-                </h3>
-                <p>
-                  {"Le site "}
-                  <a href={"/"}>
-                    {"https://www.askane.agency"}
-                  </a>
-                  {" contient un certain nombre de liens hypertextes vers d’autres sites, mis en place avec l’autorisation de "}
-                  <a href={"/"}>
-                    {"https://www.askane.agency"}
-                  </a>
-                  {". Cependant, "}
-                  <a href={"/"}>
-                    {"https://www.askane.agency"}
-                  </a>
-                  {" n’a pas la possibilité de vérifier le contenu des sites ainsi visités, et n’assumera en conséquence aucune responsabilité de ce fait."}
-                </p>
-                <p>
-                  {"Sauf si vous décidez de désactiver les cookies, vous acceptez que le site puisse les utiliser. Vous pouvez à tout moment désactiver ces cookies et ce gratuitement à partir des possibilités de désactivation qui vous sont offertes et rappelées ci-après, sachant que cela peut réduire ou empêcher l’accessibilité à tout ou partie des Services proposés par le site."}
-                </p>
-                <p>
-                  {"‍"}
-                </p>
-                <h4>
-                  {"9.1. « COOKIES »"}
-                </h4>
-                <p>
-                  {"Un « cookie » est un petit fichier d’information envoyé sur le navigateur de l’Utilisateur et enregistré au sein du terminal de l’Utilisateur (ex : ordinateur, smartphone), (ci-après « Cookies »). Ce fichier comprend des informations telles que le nom de domaine de l’Utilisateur, le fournisseur d’accès Internet de l’Utilisateur, le système d’exploitation de l’Utilisateur, ainsi que la date et l’heure d’accès. Les Cookies ne risquent en aucun cas d’endommager le terminal de l’Utilisateur."}
-                </p>
-                <p>
-                  <a href={"/"}>
-                    {"https://www.askane.agency"}
-                  </a>
-                  {" est susceptible de traiter les informations de l’Utilisateur concernant sa visite du Site, telles que les pages consultées, les recherches effectuées. Ces informations permettent à "}
-                  <a href={"/"}>
-                    {"https://www.askane.agency"}
-                  </a>
-                  {" d’améliorer le contenu du Site, de la navigation de l’Utilisateur."}
-                </p>
-                <p>
-                  {"Les Cookies facilitant la navigation et/ou la fourniture des services proposés par le Site, l’Utilisateur peut configurer son navigateur pour qu’il lui permette de décider s’il souhaite ou non les accepter de manière à ce que des Cookies soient enregistrés dans le terminal ou, au contraire, qu’ils soient rejetés, soit systématiquement, soit selon leur émetteur. L’Utilisateur peut également configurer son logiciel de navigation de manière à ce que l’acceptation ou le refus des Cookies lui soient proposés ponctuellement, avant qu’un Cookie soit susceptible d’être enregistré dans son terminal. "}
-                  <a href={"/"}>
-                    {"https://www.askane.agency"}
-                  </a>
-                  {" informe l’Utilisateur que, dans ce cas, il se peut que les fonctionnalités de son logiciel de navigation ne soient pas toutes disponibles."}
-                </p>
-                <p>
-                  {"Si l’Utilisateur refuse l’enregistrement de Cookies dans son terminal ou son navigateur, ou si l’Utilisateur supprime ceux qui y sont enregistrés, l’Utilisateur est informé que sa navigation et son expérience sur le Site peuvent être limitées. Cela pourrait également être le cas lorsque "}
-                  <a href={"/"}>
-                    {"https://www.askane.agency"}
-                  </a>
-                  {" ou l’un de ses prestataires ne peut pas reconnaître, à des fins de compatibilité technique, le type de navigateur utilisé par le terminal, les paramètres de langue et d’affichage ou le pays depuis lequel le terminal semble connecté à Internet."}
-                </p>
-                <p>
-                  {"Le cas échéant, "}
-                  <a href={"/"}>
-                    {"https://www.askane.agency"}
-                  </a>
-                  {" décline toute responsabilité pour les conséquences liées au fonctionnement dégradé du Site et des services éventuellement proposés par "}
-                  <a href={"/"}>
-                    {"https://www.askane.agency"}
-                  </a>
-                  {", résultant (i) du refus de Cookies par l’Utilisateur (ii) de l’impossibilité pour "}
-                  <a href={"/"}>
-                    {"https://www.askane.agency"}
-                  </a>
-                  {" d’enregistrer ou de consulter les Cookies nécessaires à leur fonctionnement du fait du choix de l’Utilisateur. Pour la gestion des Cookies et des choix de l’Utilisateur, la configuration de chaque navigateur est différente. Elle est décrite dans le menu d’aide du navigateur, qui permettra de savoir de quelle manière l’Utilisateur peut modifier ses souhaits en matière de Cookies."}
-                </p>
-                <p>
-                  {"À tout moment, l’Utilisateur peut faire le choix d’exprimer et de modifier ses souhaits en matière de Cookies. "}
-                  <a href={"/"}>
-                    {"https://www.askane.agency"}
-                  </a>
-                  {" pourra en outre faire appel aux services de prestataires externes pour l’aider à recueillir et traiter les informations décrites dans cette section."}
-                </p>
-                <p>
-                  {"Enfin, en cliquant sur les icônes dédiées aux réseaux sociaux Twitter, Facebook, Linkedin et Google Plus figurant sur le Site de "}
-                  <a href={"/"}>
-                    {"https://www.askane.agency"}
-                  </a>
-                  {" ou dans son application mobile et si l’Utilisateur a accepté le dépôt de cookies en poursuivant sa navigation sur le Site Internet ou l’application mobile de "}
-                  <a href={"/"}>
-                    {"https://www.askane.agency"}
-                  </a>
-                  {", Twitter, Facebook, Linkedin et Google Plus peuvent également déposer des cookies sur vos terminaux (ordinateur, tablette, téléphone portable)."}
-                </p>
-                <p>
-                  {"Ces types de cookies ne sont déposés sur vos terminaux qu’à condition que vous y consentiez, en continuant votre navigation sur le Site Internet ou l’application mobile de "}
-                  <a href={"/"}>
-                    {"https://www.askane.agency"}
-                  </a>
-                  {". À tout moment, l’Utilisateur peut néanmoins revenir sur son consentement à ce que "}
-                  <a href={"/"}>
-                    {"https://www.askane.agency"}
-                  </a>
-                  {" dépose ce type de cookies."}
-                </p>
-                <p>
-                  {"‍"}
-                </p>
-                <h4>
-                  {"Article 9.2. BALISES (“TAGS”) INTERNET"}
-                </h4>
-                <p>
-                  <a href={"/"}>
-                    {"https://www.askane.agency"}
-                  </a>
-                  {" peut employer occasionnellement des balises Internet (également appelées « tags », ou balises d’action, GIF à un pixel, GIF transparents, GIF invisibles et GIF un à un) et les déployer par l’intermédiaire d’un partenaire spécialiste d’analyses Web susceptible de se trouver (et donc de stocker les informations correspondantes, y compris l’adresse IP de l’Utilisateur) dans un pays étranger."}
-                </p>
-                <p>
-                  {"Ces balises sont placées à la fois dans les publicités en ligne permettant aux internautes d’accéder au Site, et sur les différentes pages de celui-ci."}
-                </p>
-                <p>
-                  {"Cette technologie permet à "}
-                  <a href={"/"}>
-                    {"https://www.askane.agency"}
-                  </a>
-                  {" d’évaluer les réponses des visiteurs face au Site et l’efficacité de ses actions (par exemple, le nombre de fois où une page est ouverte et les informations consultées), ainsi que l’utilisation de ce Site par l’Utilisateur."}
-                </p>
-                <p>
-                  {"Le prestataire externe pourra éventuellement recueillir des informations sur les visiteurs du Site et d’autres sites Internet grâce à ces balises, constituer des rapports sur l’activité du Site à l’attention de "}
-                  <a href={"/"}>
-                    {"https://www.askane.agency"}
-                  </a>
-                  {", et fournir d’autres services relatifs à l’utilisation de celui-ci et d’Internet."}
+                  {"adopta todas las medidas razonables para protegerlos de cualquier pérdida, uso indebido, acceso no autorizado, divulgación, alteración o destrucción."}
                 </p>
                 <p>
                   {"‍"}
                 </p>
                 <h3>
-                  {"10. Droit applicable et attribution de juridiction."}
+                  {"9. Enlaces, cookies y etiquetas de Internet"}
                 </h3>
                 <p>
-                  {"Tout litige en relation avec l’utilisation du site "}
+                  {"El sitio "}
                   <a href={"/"}>
                     {"https://www.askane.agency"}
                   </a>
-                  {" est soumis au droit français. En dehors des cas où la loi ne le permet pas, il est fait attribution exclusive de juridiction aux tribunaux compétents de LILLE METROPOLE"}
+                  {" contiene diversos enlaces a otros sitios, incluidos con la autorización de "}
+                  <a href={"/"}>
+                    {"https://www.askane.agency"}
+                  </a>
+                  {". Sin embargo, "}
+                  <a href={"/"}>
+                    {"https://www.askane.agency"}
+                  </a>
+                  {" no puede verificar el contenido de los sitios visitados a través de esos enlaces y, por consiguiente, no asume responsabilidad alguna al respecto."}
+                </p>
+                <p>
+                  {"Salvo que decidas desactivar las cookies, aceptas que el sitio pueda utilizarlas. Puedes desactivarlas gratuitamente en cualquier momento mediante las opciones que se ofrecen y se describen a continuación, teniendo en cuenta que esto puede reducir o impedir el acceso a la totalidad o parte de los Servicios del sitio."}
+                </p>
+                <p>
+                  {"‍"}
+                </p>
+                <h4>
+                  {"9.1. COOKIES"}
+                </h4>
+                <p>
+                  {"Una cookie es un pequeño archivo de información que se envía al navegador del Usuario y se guarda en su dispositivo, como un ordenador o un teléfono inteligente; en adelante, «Cookies». Este archivo incluye información como el nombre de dominio del Usuario, su proveedor de acceso a Internet, su sistema operativo y la fecha y hora de acceso. Las Cookies no pueden dañar el dispositivo del Usuario."}
+                </p>
+                <p>
+                  <a href={"/"}>
+                    {"https://www.askane.agency"}
+                  </a>
+                  {" puede tratar información del Usuario relacionada con su visita al Sitio, como las páginas consultadas o las búsquedas realizadas. Esta información permite a "}
+                  <a href={"/"}>
+                    {"https://www.askane.agency"}
+                  </a>
+                  {" mejorar el contenido del Sitio y la navegación del Usuario."}
+                </p>
+                <p>
+                  {"Las Cookies facilitan la navegación y la prestación de los servicios del Sitio. El Usuario puede configurar su navegador para decidir si desea aceptarlas y que se guarden en su dispositivo o, por el contrario, rechazarlas, ya sea de manera sistemática o en función de su emisor. También puede configurar el navegador para que le proponga aceptar o rechazar cada Cookie antes de que se guarde en su dispositivo. "}
+                  <a href={"/"}>
+                    {"https://www.askane.agency"}
+                  </a>
+                  {" informa al Usuario de que, en ese caso, algunas funciones de su navegador podrían no estar disponibles."}
+                </p>
+                <p>
+                  {"Si el Usuario rechaza el almacenamiento de Cookies en su dispositivo o navegador, o elimina las que ya están guardadas, se le informa de que su navegación y experiencia en el Sitio pueden verse limitadas. Esto también podría ocurrir cuando "}
+                  <a href={"/"}>
+                    {"https://www.askane.agency"}
+                  </a>
+                  {" o alguno de sus proveedores no pueda reconocer, por razones de compatibilidad técnica, el tipo de navegador del dispositivo, sus ajustes de idioma y visualización o el país desde el que parece conectarse a Internet."}
+                </p>
+                <p>
+                  {"En ese caso, "}
+                  <a href={"/"}>
+                    {"https://www.askane.agency"}
+                  </a>
+                  {" no asume responsabilidad alguna por las consecuencias derivadas del funcionamiento degradado del Sitio y de los servicios que pueda ofrecer "}
+                  <a href={"/"}>
+                    {"https://www.askane.agency"}
+                  </a>
+                  {" como resultado de (i) el rechazo de las Cookies por parte del Usuario o (ii) la imposibilidad de "}
+                  <a href={"/"}>
+                    {"https://www.askane.agency"}
+                  </a>
+                  {" guardar o consultar las Cookies necesarias para su funcionamiento debido a la elección del Usuario. La configuración para gestionar las Cookies y las preferencias del Usuario es distinta en cada navegador y se describe en su menú de ayuda, donde se explica cómo modificar dichas preferencias."}
+                </p>
+                <p>
+                  {"El Usuario puede expresar y modificar sus preferencias sobre las Cookies en cualquier momento. "}
+                  <a href={"/"}>
+                    {"https://www.askane.agency"}
+                  </a>
+                  {" también puede recurrir a proveedores externos para ayudarle a recopilar y tratar la información descrita en esta sección."}
+                </p>
+                <p>
+                  {"Por último, al pulsar los iconos de las redes sociales Twitter, Facebook, Linkedin y Google Plus que aparecen en el Sitio de "}
+                  <a href={"/"}>
+                    {"https://www.askane.agency"}
+                  </a>
+                  {" o en su aplicación móvil, y si el Usuario ha aceptado el uso de cookies al continuar navegando por el Sitio o la aplicación móvil de "}
+                  <a href={"/"}>
+                    {"https://www.askane.agency"}
+                  </a>
+                  {", Twitter, Facebook, Linkedin y Google Plus también pueden guardar cookies en sus dispositivos, como un ordenador, una tableta o un teléfono móvil."}
+                </p>
+                <p>
+                  {"Estos tipos de cookies solo se guardan en tus dispositivos si das tu consentimiento al continuar navegando por el Sitio o la aplicación móvil de "}
+                  <a href={"/"}>
+                    {"https://www.askane.agency"}
+                  </a>
+                  {". No obstante, el Usuario puede retirar en cualquier momento su consentimiento para que "}
+                  <a href={"/"}>
+                    {"https://www.askane.agency"}
+                  </a>
+                  {" guarde este tipo de cookies."}
+                </p>
+                <p>
+                  {"‍"}
+                </p>
+                <h4>
+                  {"Artículo 9.2. ETIQUETAS DE INTERNET"}
+                </h4>
+                <p>
+                  <a href={"/"}>
+                    {"https://www.askane.agency"}
+                  </a>
+                  {" puede utilizar ocasionalmente etiquetas de Internet, también denominadas etiquetas de acción, GIF de un píxel, GIF transparentes, GIF invisibles o GIF de uno por uno, y desplegarlas a través de un colaborador especializado en análisis web que podría encontrarse en un país extranjero y almacenar allí la información correspondiente, incluida la dirección IP del Usuario."}
+                </p>
+                <p>
+                  {"Estas etiquetas se colocan tanto en los anuncios en línea que permiten a los internautas acceder al Sitio como en las distintas páginas del propio Sitio."}
+                </p>
+                <p>
+                  {"Esta tecnología permite a "}
+                  <a href={"/"}>
+                    {"https://www.askane.agency"}
+                  </a>
+                  {" evaluar las respuestas de los visitantes al Sitio y la eficacia de sus acciones, como el número de veces que se abre una página y la información consultada, así como el uso del Sitio por parte del Usuario."}
+                </p>
+                <p>
+                  {"El proveedor externo podrá recopilar información sobre los visitantes del Sitio y de otros sitios web mediante estas etiquetas, elaborar informes de actividad del Sitio para "}
+                  <a href={"/"}>
+                    {"https://www.askane.agency"}
+                  </a>
+                  {" y prestar otros servicios relacionados con su uso y con Internet."}
+                </p>
+                <p>
+                  {"‍"}
+                </p>
+                <h3>
+                  {"10. Derecho aplicable y jurisdicción competente."}
+                </h3>
+                <p>
+                  {"Cualquier litigio relacionado con el uso del sitio "}
+                  <a href={"/"}>
+                    {"https://www.askane.agency"}
+                  </a>
+                  {" está sujeto al derecho francés. Salvo en los casos en que la ley no lo permita, se atribuye competencia exclusiva a los tribunales competentes de LILLE METROPOLE."}
                 </p>
                 <h3>
                   {"‍"}
@@ -756,51 +756,51 @@ export default function LegalContent() {
         <div className={"home-footer_top"}>
           <div className={"home-footer_intro"}>
             <h2 className={"home-footer_title"}>
-              {"Une idée qui traîne ?"}
+              {"¿Tienes una idea pendiente?"}
               <span className={"home-footer_title-em"}>
-                {"On la taille."}
+                {"Le damos forma."}
               </span>
             </h2>
             <p className={"home-footer_text"}>
-              {"Studio de design augmenté basé à Lille. Brand & web, UX et motion design pour les startups B2B."}
+              {"Estudio de diseño aumentado con sede en Lille. Identidad de marca, sitios web, diseño UX y animación para startups B2B."}
             </p>
             <div className={"home-footer_cta"}>
               <a href={"/#contact"} className={"home-button is-gradient w-inline-block"}>
                 <div className={"home-button_text"}>
-                  {"Réserver 15 minutes"}
+                  {"Reservar 15 minutos"}
                 </div>
                 <div className={"home-button_line"}></div>
-                <img src={"/assets/6af47f8520b836dfebfa92f3_icon-arrow-white.svg"} loading={"lazy"} alt={"Flèche blanche pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                <img src={"/assets/6af47f8520b836dfebfa92f3_icon-arrow-white.svg"} loading={"lazy"} alt={"Flecha blanca que apunta hacia la esquina superior derecha."} className={"home-button_icon"} />
               </a>
             </div>
           </div>
           <div className={"home-footer_nav"}>
             <div className={"home-footer_col"}>
               <p className={"home-footer_label"}>
-                {"Le studio"}
+                {"El estudio"}
               </p>
               <div className={"home-footer_links"}>
                 <a href={"/"} className={"home-footer_link"}>
-                  {"Accueil"}
+                  {"Inicio"}
                 </a>
                 <a href={"/projets"} className={"home-footer_link"}>
-                  {"Projets"}
+                  {"Proyectos"}
                 </a>
                 <a href={"/offres"} className={"home-footer_link"}>
-                  {"Offres et tarifs"}
+                  {"Servicios y tarifas"}
                 </a>
               </div>
             </div>
             <div className={"home-footer_col"}>
               <p className={"home-footer_label"}>
-                {"On se parle ?"}
+                {"¿Hablamos?"}
               </p>
               <div className={"home-footer_links"}>
                 <a href={"/#contact"} className={"home-footer_link"}>
-                  {"Réserver un appel"}
+                  {"Reservar una llamada"}
                 </a>
                 <a href={"/#methode"} className={"home-footer_link"}>
-                  {"La méthode"}
+                  {"El método"}
                 </a>
               </div>
             </div>
@@ -816,15 +816,15 @@ export default function LegalContent() {
             <span className={"hack-year"}>
               {"2026"}
             </span>
-            {" Askane Agency. Tous droits réservés."}
+            {" Askane Agency. Todos los derechos reservados."}
           </p>
           <div className={"home-footer_bottom-links"}>
             <a href={"/mentions-legales"} aria-current={"page"} className={"home-footer_small-link w--current"}>
-              {"Mentions légales"}
+              {"Aviso legal"}
             </a>
             <a href={"#top"} className={"home-footer_small-link w-inline-block"}>
-              {"Retour en haut"}
-              <img src={"/assets/6af47f8520b836dfebfa92f3_icon-arrow-white.svg"} loading={"lazy"} alt={"Flèche blanche pointant vers le coin supérieur droit."} className={"home-footer_top-icon"} />
+              {"Volver arriba"}
+              <img src={"/assets/6af47f8520b836dfebfa92f3_icon-arrow-white.svg"} loading={"lazy"} alt={"Flecha blanca que apunta hacia la esquina superior derecha."} className={"home-footer_top-icon"} />
             </a>
           </div>
         </div>

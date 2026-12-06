@@ -12,7 +12,7 @@ import Reviews from "./components/Reviews/Reviews";
 import Contact from "./components/Contact/Contact";
 import SiteFooter from "@/components/SiteFooter/SiteFooter";
 
-export const metadata = {"title": "Agence de design augmentée par l’IA | Askane", "description": "Du branding au site Webflow, nos designers créent votre identité visuelle et vos interfaces SaaS avec l’appui de l’IA. Découvrez nos réalisations et nos tarifs."};
+export const metadata = {"title": "Agencia de diseño con ayuda de la IA | Askane", "description": "De la identidad de marca al sitio Webflow, nuestro equipo crea tu imagen visual y tus interfaces SaaS con ayuda de la IA. Descubre nuestros proyectos y precios."};
 
 export default function Page() {
   return (

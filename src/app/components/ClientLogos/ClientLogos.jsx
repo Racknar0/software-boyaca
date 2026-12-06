@@ -5,10 +5,10 @@ export default function ClientLogos() {
       <div className={"home-container"}>
         <div className={"home-logos_header"}>
           <p className={"home-logos_label"}>
-            {"Ils nous font confiance"}
+            {"Confían en nosotros"}
           </p>
           <p className={"home-logos_caption"}>
-            {"Joko, Sifflet, Gigi, et quelques autres."}
+            {"Joko, Sifflet, Gigi y unos cuantos más."}
           </p>
         </div>
         <div className={"home-logos_list w-dyn-list"}>

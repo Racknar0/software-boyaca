@@ -6,7 +6,7 @@ import ProjectList from "./components/ProjectList/ProjectList";
 import SiteFooter from "@/components/SiteFooter/SiteFooter";
 import ProjectPreview from "./components/ProjectPreview/ProjectPreview";
 
-export const metadata = {"title": "Projets · Askane, studio de design augmenté", "description": "Branding, sites web, UX/UI et motion design : glissez dans la constellation des projets Askane et ouvrez un aperçu avant l’étude de cas."};
+export const metadata = {"title": "Proyectos · Askane, estudio de diseño potenciado", "description": "Identidad de marca, sitios web, UX/UI y animación: explora la constelación de proyectos de Askane y abre una vista previa antes de descubrir cada caso de estudio."};
 
 export default function Page() {
   return (

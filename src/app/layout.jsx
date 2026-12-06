@@ -12,7 +12,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html
-      lang="fr"
+      lang="es"
       className="w-mod-js w-mod-ix"
       data-wf-site="680a00c7aee7d8c715bdbde5"
       suppressHydrationWarning

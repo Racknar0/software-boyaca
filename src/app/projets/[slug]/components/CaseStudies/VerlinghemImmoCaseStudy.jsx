@@ -5,9 +5,9 @@ export default function VerlinghemImmoCaseStudy() {
       <section className={"pv1-hero"}>
         <div className={"home-container"}>
           <a href={"/projets"} className={"pv1-back w-inline-block"}>
-            <img src={"/assets/6af4e88827313a861ddc6130_home-icon-arrow-left.svg"} loading={"lazy"} alt={"Flèche blanche pointant vers la gauche sur un fond sombre."} className={"pv1-back_icon"} />
+            <img src={"/assets/6af4e88827313a861ddc6130_home-icon-arrow-left.svg"} loading={"lazy"} alt={"Flecha blanca que apunta a la izquierda sobre un fondo oscuro."} className={"pv1-back_icon"} />
             <div>
-              {"Tous les projets"}
+              {"Todos los proyectos"}
             </div>
           </a>
           <div className={"pv1-hero_head"}>
@@ -16,14 +16,14 @@ export default function VerlinghemImmoCaseStudy() {
             </h1>
             <div className={"pv1-hero_side"}>
               <p className={"pv1-hero_lead"}>
-                {"Réinventer les codes de l'immobilier local tout en honorant un patrimoine historique."}
+                {"Reinventar las convenciones del sector inmobiliario local respetando su patrimonio histórico."}
               </p>
               <div className={"pv1-hero_cta"}>
                 <a rel={"noopener"} target={"_blank"} href={"https://www.verlinghem-immo.fr/"} className={"home-button is-light w-inline-block"}>
                   <div className={"home-button_text"}>
-                    {"Voir le site en ligne"}
+                    {"Ver el sitio web"}
                   </div>
-                  <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                  <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra que apunta a la esquina superior derecha."} className={"home-button_icon"} />
                 </a>
               </div>
             </div>
@@ -31,7 +31,7 @@ export default function VerlinghemImmoCaseStudy() {
           <div className={"pv1-meta"}>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Client"}
+                {"Cliente"}
               </div>
               <div className={"pv1-meta_value"}>
                 {"Verlinghem Immo"}
@@ -39,7 +39,7 @@ export default function VerlinghemImmoCaseStudy() {
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Année"}
+                {"Año"}
               </div>
               <div className={"pv1-meta_value"}>
                 {"2023"}
@@ -47,34 +47,34 @@ export default function VerlinghemImmoCaseStudy() {
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Pays"}
+                {"País"}
               </div>
               <div className={"pv1-meta_value"}>
-                {"France"}
+                {"Francia"}
               </div>
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Industrie"}
+                {"Industria"}
               </div>
               <div className={"pv1-meta_value"}>
-                {"Immobilier 🏡"}
+                {"Sector inmobiliario 🏡"}
               </div>
             </div>
             <div className={"pv1-meta_item is-wide"}>
               <div className={"pv1-meta_label"}>
-                {"Expertises"}
+                {"Especialidades"}
               </div>
               <div className={"pv1-meta_list w-dyn-list"}>
                 <div role={"list"} className={"pv1-meta_items w-dyn-items"}>
                   <div role={"listitem"} className={"pv1-meta_tag w-dyn-item"}>
                     <div className={"pv1-meta_value"}>
-                      {"Design"}
+                      {"Diseño"}
                     </div>
                   </div>
                   <div role={"listitem"} className={"pv1-meta_tag w-dyn-item"}>
                     <div className={"pv1-meta_value"}>
-                      {"Branding"}
+                      {"Identidad de marca"}
                     </div>
                   </div>
                 </div>
@@ -89,7 +89,7 @@ export default function VerlinghemImmoCaseStudy() {
             </div>
             <figcaption className={"pv1-cap pv1-cap"}>
               <div className={"pv1-cap_label"}>
-                {"Piste « Mascotte » · Planche de marque"}
+                {"Propuesta «Mascota» · Panel de identidad de marca"}
               </div>
               <div className={"pv1-cap_detail"}></div>
             </figcaption>
@@ -103,12 +103,12 @@ export default function VerlinghemImmoCaseStudy() {
             <div className={"pv1-side"}>
               <div className={"pv1-num"}></div>
               <div className={"pv1-label"}>
-                {"Le contexte"}
+                {"El contexto"}
               </div>
             </div>
             <div className={"pv1-main"}>
               <p className={"pv1-context"}>
-                {"Pour Verlinghem Immobilier, l'enjeu n'était pas seulement de créer un logo, mais d'ancrer une agence dans l'histoire de sa commune. Askane a exploré le blason de la ville pour en extraire des symboles puissants, transformant le blason traditionnelle en une identité visuelle mémorable et différenciante."}
+                {"Para Verlinghem Immobilier, el reto no era solo crear un logotipo, sino vincular la agencia con la historia de su municipio. Askane exploró el escudo de la ciudad para extraer símbolos potentes y convertir ese patrimonio en una identidad visual memorable y diferente."}
               </p>
             </div>
           </div>
@@ -120,29 +120,29 @@ export default function VerlinghemImmoCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Le défi"}
+                    {"El reto"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
                   <div className={"pv1-rt w-richtext"}>
                     <h2>
-                      {"Le défi : Proximité et %%audace visuelle.%%"}
+                      {"El reto: cercanía y %%audacia visual.%%"}
                     </h2>
                     <p>
-                      {"L’immobilier est saturé de codes génériques. L’objectif : les briser avec des pistes créatives audacieuses, directement inspirées des racines de Verlinghem."}
+                      {"El sector inmobiliario está saturado de convenciones genéricas. El objetivo: romperlas con propuestas creativas atrevidas, inspiradas directamente en las raíces de Verlinghem."}
                     </p>
                     <ul>
                       <li>
                         <strong>
-                          {"La piste « Mascotte »"}
+                          {"La propuesta «Mascota»"}
                         </strong>
-                        {" : un lion rouge stylisé en mode cartoon, clin d’œil moderne au blason historique, pour un capital sympathie immédiat."}
+                        {": un león rojo estilizado, con aspecto de dibujo animado, como guiño moderno al escudo histórico y una forma inmediata de generar simpatía."}
                       </li>
                       <li>
                         <strong>
-                          {"La piste « Héritage »"}
+                          {"La propuesta «Herencia»"}
                         </strong>
-                        {" : une étoile à 16 branches, symbole de guidance et de précision, pour une image de fiabilité et de prestige local."}
+                        {": una estrella de dieciséis puntas, símbolo de orientación y precisión, que transmite fiabilidad y prestigio local."}
                       </li>
                     </ul>
                   </div>
@@ -156,22 +156,22 @@ export default function VerlinghemImmoCaseStudy() {
                 <div className={"pv1-cells"}>
                   <div className={"pv1-cell is-1"}>
                     <div className={"pv1-frame"}>
-                      <img src={"/assets/6af60d6994fe039f30490bd7_6af60d089242493bb125d057_cms-group-688.avif"} alt={"Piste Mascotte : lion rouge, logos et motifs"} loading={"lazy"} className={"pv1-frame_img"} />
+                      <img src={"/assets/6af60d6994fe039f30490bd7_6af60d089242493bb125d057_cms-group-688.avif"} alt={"Propuesta Mascota: león rojo, logotipos y patrones"} loading={"lazy"} className={"pv1-frame_img"} />
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Piste « Mascotte » – Déclinaisons"}
+                        {"Propuesta «Mascota»: versiones"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
                   </div>
                   <div className={"pv1-cell is-2"}>
                     <div className={"pv1-frame"}>
-                      <img src={"/assets/6af60d6a94fe039f30490bde_6af60d086f25ad6a10e61517_cms-group-687.avif"} alt={"Piste Héritage : étoile à 16 branches, logos et applications"} loading={"lazy"} className={"pv1-frame_img"} />
+                      <img src={"/assets/6af60d6a94fe039f30490bde_6af60d086f25ad6a10e61517_cms-group-687.avif"} alt={"Propuesta Herencia: estrella de dieciséis puntas, logotipos y aplicaciones"} loading={"lazy"} className={"pv1-frame_img"} />
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Piste « Héritage » – Déclinaisons"}
+                        {"Propuesta «Herencia»: versiones"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -202,7 +202,7 @@ export default function VerlinghemImmoCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Notre réponse"}
+                    {"Nuestra respuesta"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
@@ -221,7 +221,7 @@ export default function VerlinghemImmoCaseStudy() {
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Le lion – Mascotte"}
+                        {"El león: mascota"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -261,7 +261,7 @@ export default function VerlinghemImmoCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Le résultat"}
+                    {"El resultado"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
@@ -357,20 +357,20 @@ export default function VerlinghemImmoCaseStudy() {
                 {"Hugo"}
               </div>
               <div className={"pv1-team_role"}>
-                {"Fondateur "}
+                {"Fundador "}
                 {"&"}
-                {" directeur de création"}
+                {" director creativo"}
               </div>
               <div className={"pv1-team_list w-richtext"}>
                 <ul role={"list"}>
                   <li>
-                    {"Brand designer"}
+                    {"Diseñador de marca"}
                   </li>
                   <li>
-                    {"Illustrateur"}
+                    {"Ilustrador"}
                   </li>
                   <li>
-                    {"Direction artistique"}
+                    {"Dirección artística"}
                   </li>
                 </ul>
               </div>
@@ -380,15 +380,15 @@ export default function VerlinghemImmoCaseStudy() {
                 {"William"}
               </div>
               <div className={"pv1-team_role"}>
-                {"Designer "}
+                {"Diseñador "}
                 {"&"}
-                {" expert Webflow"}
+                {" experto en Webflow"}
               </div>
               <div className={"pv1-team_list w-dyn-bind-empty w-richtext"}></div>
             </div>
             <div className={"pv1-team_col is-tools"}>
               <div className={"pv1-team_name"}>
-                {"Les outils"}
+                {"Las herramientas"}
               </div>
               <div className={"pv1-team_role pv1-tools_count"}></div>
               <div className={"pv1-tools w-dyn-list"}>
@@ -422,20 +422,20 @@ export default function VerlinghemImmoCaseStudy() {
                 <a data-slug={"kali-bio-yr4bn"} href={"/projets/kali-bio-yr4bn"} className={"pv1-next_card w-inline-block"}>
                   <div className={"pv1-next_txt"}>
                     <div className={"pv1-next_kicker"}>
-                      {"Projet suivant"}
+                      {"Proyecto siguiente"}
                     </div>
                     <div className={"pv1-next_name"}>
                       {"Kali %%Bio%%"}
                     </div>
                     <p className={"pv1-next_lead"}>
-                      {"Kali’environnement x Askane : Digitaliser l’expertise environnementale de pointe"}
+                      {"Kali’environnement x Askane: digitalizar la experiencia medioambiental más avanzada"}
                     </p>
                     <div className={"pv1-next_cta"}>
                       <div className={"home-button is-light"}>
                         <div className={"home-button_text"}>
-                          {"Voir le projet"}
+                          {"Ver el proyecto"}
                         </div>
-                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra que apunta a la esquina superior derecha."} className={"home-button_icon"} />
                       </div>
                     </div>
                     <div className={"pv1-data pv1-next_ordre w-dyn-bind-empty"}></div>
@@ -450,20 +450,20 @@ export default function VerlinghemImmoCaseStudy() {
                 <a data-slug={"sifflet-data"} href={"/projets/sifflet-data"} className={"pv1-next_card w-inline-block"}>
                   <div className={"pv1-next_txt"}>
                     <div className={"pv1-next_kicker"}>
-                      {"Projet suivant"}
+                      {"Proyecto siguiente"}
                     </div>
                     <div className={"pv1-next_name"}>
                       {"Sifflet %%Data%%"}
                     </div>
                     <p className={"pv1-next_lead"}>
-                      {"Refonte et accompagnement sur l’ensemble des supports de communication de Sifflet Data."}
+                      {"Rediseño y acompañamiento en todos los materiales de comunicación de Sifflet Data."}
                     </p>
                     <div className={"pv1-next_cta"}>
                       <div className={"home-button is-light"}>
                         <div className={"home-button_text"}>
-                          {"Voir le projet"}
+                          {"Ver el proyecto"}
                         </div>
-                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra que apunta a la esquina superior derecha."} className={"home-button_icon"} />
                       </div>
                     </div>
                     <div className={"pv1-data pv1-next_ordre"}>

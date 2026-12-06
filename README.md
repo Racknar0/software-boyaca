@@ -2,6 +2,8 @@
 
 Reconstrucción en Next.js de la referencia [Askane](https://www.askane.agency/), organizada como proyecto independiente.
 
+Interfaz en español: contenido, metadatos, navegación, accesibilidad, formularios y textos de las animaciones. Se conservan las marcas y las capturas originales de los casos de estudio; las rutas técnicas mantienen sus nombres para conservar los enlaces.
+
 ## Desarrollo local
 
 Se requiere Node.js 20.19+, 22.13+ o 24+ para las herramientas instaladas; se recomienda Node.js 22 LTS. El entorno de creación utiliza Node.js 22.22.2.

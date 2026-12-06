@@ -6,10 +6,10 @@ export default function OffersProjects() {
         <div className={"offres-pr_text"}>
           <h2 className={"offres-pr_title"}>
             <span className={"offres-pr_line"}>
-              {"Présentez-nous un client,"}
+              {"Recomiéndanos un cliente,"}
             </span>
             <span className={"offres-pr_line-accent"}>
-              {"on vous reverse"}
+              {"y te damos el"}
               <span className={"offres-pr_accent"}>
                 <span className={"span-h2-script"}>
                   {"10 %."}
@@ -18,12 +18,12 @@ export default function OffersProjects() {
             </span>
           </h2>
           <p className={"offres-pr_para"}>
-            {"Pour chaque personne que vous nous présentez et qui devient cliente."}
+            {"Por cada persona que nos recomiendes y se convierta en cliente."}
           </p>
         </div>
         <a href={"#rdv"} className={"offres-pr_btn w-inline-block"}>
           <div>
-            {"J’ai quelqu’un à présenter"}
+            {"Quiero recomendar a alguien"}
           </div>
           <div className={"offres-cta_sep"}></div>
           <div className={"offres-cta_icon"}></div>

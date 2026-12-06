@@ -5,9 +5,9 @@ export default function IleoCaseStudy() {
       <section className={"pv1-hero"}>
         <div className={"home-container"}>
           <a href={"/projets"} className={"pv1-back w-inline-block"}>
-            <img src={"/assets/6af4e88827313a861ddc6130_home-icon-arrow-left.svg"} loading={"lazy"} alt={"Flèche blanche pointant vers la gauche sur un fond sombre."} className={"pv1-back_icon"} />
+            <img src={"/assets/6af4e88827313a861ddc6130_home-icon-arrow-left.svg"} loading={"lazy"} alt={"Flecha blanca que apunta a la izquierda sobre un fondo oscuro."} className={"pv1-back_icon"} />
             <div>
-              {"Tous les projets"}
+              {"Todos los proyectos"}
             </div>
           </a>
           <div className={"pv1-hero_head"}>
@@ -16,14 +16,14 @@ export default function IleoCaseStudy() {
             </h1>
             <div className={"pv1-hero_side"}>
               <p className={"pv1-hero_lead"}>
-                {"Redéfinir les standards du SIRH par le design et l'innovation web."}
+                {"Redefinir los estándares de los sistemas de información de recursos humanos mediante el diseño y la innovación web."}
               </p>
               <div className={"pv1-hero_cta"}>
                 <a rel={"noopener"} target={"_blank"} href={"https://www.ileo.com/"} className={"home-button is-light w-inline-block"}>
                   <div className={"home-button_text"}>
-                    {"Voir le site en ligne"}
+                    {"Ver el sitio web"}
                   </div>
-                  <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                  <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra que apunta a la esquina superior derecha."} className={"home-button_icon"} />
                 </a>
               </div>
             </div>
@@ -31,7 +31,7 @@ export default function IleoCaseStudy() {
           <div className={"pv1-meta"}>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Client"}
+                {"Cliente"}
               </div>
               <div className={"pv1-meta_value"}>
                 {"iLeo"}
@@ -39,7 +39,7 @@ export default function IleoCaseStudy() {
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Année"}
+                {"Año"}
               </div>
               <div className={"pv1-meta_value"}>
                 {"2024"}
@@ -47,29 +47,29 @@ export default function IleoCaseStudy() {
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Pays"}
+                {"País"}
               </div>
               <div className={"pv1-meta_value"}>
-                {"Belgique"}
+                {"Bélgica"}
               </div>
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Industrie"}
+                {"Industria"}
               </div>
               <div className={"pv1-meta_value"}>
-                {"Fintech & Retail Tech"}
+                {"Tecnología financiera y comercio minorista"}
               </div>
             </div>
             <div className={"pv1-meta_item is-wide"}>
               <div className={"pv1-meta_label"}>
-                {"Expertises"}
+                {"Especialidades"}
               </div>
               <div className={"pv1-meta_list w-dyn-list"}>
                 <div role={"list"} className={"pv1-meta_items w-dyn-items"}>
                   <div role={"listitem"} className={"pv1-meta_tag w-dyn-item"}>
                     <div className={"pv1-meta_value"}>
-                      {"Figma Design"}
+                      {"Diseño en Figma"}
                     </div>
                   </div>
                   <div role={"listitem"} className={"pv1-meta_tag w-dyn-item"}>
@@ -79,7 +79,7 @@ export default function IleoCaseStudy() {
                   </div>
                   <div role={"listitem"} className={"pv1-meta_tag w-dyn-item"}>
                     <div className={"pv1-meta_value"}>
-                      {"Branding"}
+                      {"Identidad de marca"}
                     </div>
                   </div>
                 </div>
@@ -94,7 +94,7 @@ export default function IleoCaseStudy() {
             </div>
             <figcaption className={"pv1-cap pv1-cap"}>
               <div className={"pv1-cap_label"}>
-                {"Le site, en mouvement"}
+                {"El sitio, en movimiento"}
               </div>
               <div className={"pv1-cap_detail"}></div>
             </figcaption>
@@ -110,12 +110,12 @@ export default function IleoCaseStudy() {
             <div className={"pv1-side"}>
               <div className={"pv1-num"}></div>
               <div className={"pv1-label"}>
-                {"Le contexte"}
+                {"El contexto"}
               </div>
             </div>
             <div className={"pv1-main"}>
               <p className={"pv1-context"}>
-                {"iLeo est une référence de la gestion des ressources humaines intelligente en Belgique. Pour soutenir son expansion, Askane Agency a réalisé une transformation digitale à 360°. De la refonte de la charte graphique à la mise en ligne d'un site web haute performance, chaque étape a été guidée par un objectif : simplifier la complexité pour maximiser l'engagement."}
+                {"iLeo es un referente de la gestión inteligente de recursos humanos en Bélgica. Para apoyar su expansión, Askane Agency realizó una transformación digital integral. Desde el rediseño de su identidad visual hasta la publicación de un sitio web de alto rendimiento, cada etapa respondió a un objetivo: simplificar la complejidad para aumentar la participación."}
               </p>
             </div>
           </div>
@@ -127,19 +127,19 @@ export default function IleoCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Le défi"}
+                    {"El reto"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
                   <div className={"pv1-rt w-richtext"}>
                     <h2>
-                      {"La mission : Le design Webflow au service %%du SIRH belge.%%"}
+                      {"La misión: diseño Webflow al servicio %%del sistema de recursos humanos belga.%%"}
                     </h2>
                     <p>
-                      {"Dans l’univers complexe des solutions de planification et de gestion RH, la clarté n’est pas un luxe, c’est une nécessité."}
+                      {"En el complejo universo de la planificación y la gestión de recursos humanos, la claridad no es un lujo: es una necesidad."}
                     </p>
                     <p>
-                      {"iLeo, fleuron belge du SIRH assisté par IA, a confié à Askane la mission de redéfinir son image de marque et de reconstruire sa plateforme web pour soutenir son expansion internationale."}
+                      {"iLeo, referente belga de los sistemas de recursos humanos asistidos por IA, confió a Askane la misión de redefinir su imagen de marca y reconstruir su plataforma web para apoyar su expansión internacional."}
                     </p>
                   </div>
                 </div>
@@ -152,11 +152,11 @@ export default function IleoCaseStudy() {
                 <div className={"pv1-cells"}>
                   <div className={"pv1-cell is-1"}>
                     <div className={"pv1-frame"}>
-                      <img src={"/assets/6af60d6994fe039f30490b61_6af60d01db9eeeb7aaeb4a82_cms-ileo02.avif"} alt={"Pages du site iLeo"} loading={"lazy"} className={"pv1-frame_img"} />
+                      <img src={"/assets/6af60d6994fe039f30490b61_6af60d01db9eeeb7aaeb4a82_cms-ileo02.avif"} alt={"Páginas del sitio de iLeo"} loading={"lazy"} className={"pv1-frame_img"} />
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Le site – Vue d’ensemble"}
+                        {"El sitio: vista general"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -196,35 +196,35 @@ export default function IleoCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Notre réponse"}
+                    {"Nuestra respuesta"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
                   <div className={"pv1-rt w-richtext"}>
                     <h2>
-                      {"Notre réponse : Du no-code, %%version luxe.%%"}
+                      {"Nuestra respuesta: desarrollo sin código, %%en versión de lujo.%%"}
                     </h2>
                     <p>
-                      {"Le site ileo.com est une vitrine de ce que le no-code de luxe peut offrir."}
+                      {"El sitio ileo.com demuestra lo que puede ofrecer el desarrollo sin código de alta gama."}
                     </p>
                     <ul>
                       <li>
                         <strong>
-                          {"UX/UI sur-mesure"}
+                          {"UX/UI a medida"}
                         </strong>
-                        {" : un parcours segmenté par industrie pour maximiser la conversion B2B."}
+                        {": un recorrido segmentado por industria para maximizar la conversión B2B."}
                       </li>
                       <li>
                         <strong>
-                          {"Multilingue natif"}
+                          {"Multilingüe desde su concepción"}
                         </strong>
-                        {" : une navigation sans couture, quelle que soit la langue de l’utilisateur."}
+                        {": una navegación fluida, sea cual sea el idioma del usuario."}
                       </li>
                       <li>
                         <strong>
-                          {"SEO technique"}
+                          {"SEO técnico"}
                         </strong>
-                        {" : une structure pensée pour dominer les recherches sur le SIRH et la gestion des temps, en Belgique et au-delà."}
+                        {": una estructura pensada para destacar en las búsquedas de sistemas de recursos humanos y gestión del tiempo, en Bélgica y más allá."}
                       </li>
                     </ul>
                   </div>
@@ -238,11 +238,11 @@ export default function IleoCaseStudy() {
                 <div className={"pv1-cells"}>
                   <div className={"pv1-cell is-1"}>
                     <div className={"pv1-frame"}>
-                      <img src={"/assets/6af60d6994fe039f30490b64_6af60d010558494a14cb7a53_cms-ileo03.avif"} alt={"Identité variable iLeo et site sur mobile"} loading={"lazy"} className={"pv1-frame_img"} />
+                      <img src={"/assets/6af60d6994fe039f30490b64_6af60d010558494a14cb7a53_cms-ileo03.avif"} alt={"Identidad variable de iLeo y sitio en móvil"} loading={"lazy"} className={"pv1-frame_img"} />
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Identité variable – Ça aussi, on l’a fait"}
+                        {"Identidad variable: también lo hicimos"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -253,7 +253,7 @@ export default function IleoCaseStudy() {
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Accueil – Desktop"}
+                        {"Inicio: escritorio"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -284,7 +284,7 @@ export default function IleoCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Le résultat"}
+                    {"El resultado"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
@@ -308,11 +308,11 @@ export default function IleoCaseStudy() {
                 <div className={"pv1-cells"}>
                   <div className={"pv1-cell is-1"}>
                     <div className={"pv1-frame"}>
-                      <img src={"/assets/6af60d6994fe039f30490b81_6af60d026f7b92d9670c18c6_cms-ileo04.avif"} alt={"Sections du site iLeo"} loading={"lazy"} className={"pv1-frame_img"} />
+                      <img src={"/assets/6af60d6994fe039f30490b81_6af60d026f7b92d9670c18c6_cms-ileo04.avif"} alt={"Secciones del sitio de iLeo"} loading={"lazy"} className={"pv1-frame_img"} />
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Les pages – Desktop et mobile"}
+                        {"Las páginas: escritorio y móvil"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -382,26 +382,26 @@ export default function IleoCaseStudy() {
                 {"Hugo"}
               </div>
               <div className={"pv1-team_role"}>
-                {"Fondateur "}
+                {"Fundador "}
                 {"&"}
-                {" directeur de création"}
+                {" director creativo"}
               </div>
               <div className={"pv1-team_list w-richtext"}>
                 <ul role={"list"}>
                   <li>
-                    {"UX UI Design"}
+                    {"Diseño UX/UI"}
                   </li>
                   <li>
-                    {"Design web"}
+                    {"Diseño web"}
                   </li>
                   <li>
-                    {"Design mobile"}
+                    {"Diseño móvil"}
                   </li>
                   <li>
-                    {"Assets 3D (via IA)"}
+                    {"Recursos 3D (con IA)"}
                   </li>
                   <li>
-                    {"Prompting"}
+                    {"Creación de instrucciones para IA"}
                   </li>
                 </ul>
               </div>
@@ -411,23 +411,23 @@ export default function IleoCaseStudy() {
                 {"William"}
               </div>
               <div className={"pv1-team_role"}>
-                {"Designer "}
+                {"Diseñador "}
                 {"&"}
-                {" expert Webflow"}
+                {" experto en Webflow"}
               </div>
               <div className={"pv1-team_list w-richtext"}>
                 <ul role={"list"}>
                   <li>
-                    {"Refonte Web"}
+                    {"Rediseño web"}
                   </li>
                   <li>
-                    {"Intégration Webflow"}
+                    {"Integración en Webflow"}
                   </li>
                   <li>
-                    {"Responsive design"}
+                    {"Diseño adaptable"}
                   </li>
                   <li>
-                    {"Maintenance et mise à jour Web"}
+                    {"Mantenimiento y actualización web"}
                   </li>
                 </ul>
                 <p>
@@ -437,7 +437,7 @@ export default function IleoCaseStudy() {
             </div>
             <div className={"pv1-team_col is-tools"}>
               <div className={"pv1-team_name"}>
-                {"Les outils"}
+                {"Las herramientas"}
               </div>
               <div className={"pv1-team_role pv1-tools_count"}></div>
               <div className={"pv1-tools w-dyn-list"}>
@@ -486,20 +486,20 @@ export default function IleoCaseStudy() {
                 <a data-slug={"formind"} href={"/projets/formind"} className={"pv1-next_card w-inline-block"}>
                   <div className={"pv1-next_txt"}>
                     <div className={"pv1-next_kicker"}>
-                      {"Projet suivant"}
+                      {"Proyecto siguiente"}
                     </div>
                     <div className={"pv1-next_name"}>
                       {"Formind - %%Muniro%%"}
                     </div>
                     <p className={"pv1-next_lead"}>
-                      {"Retour sur la création de Muniro, la web app de diagnostic cyber propulsée par Formind."}
+                      {"Así creamos Muniro, la aplicación web de diagnóstico de ciberseguridad de Formind."}
                     </p>
                     <div className={"pv1-next_cta"}>
                       <div className={"home-button is-light"}>
                         <div className={"home-button_text"}>
-                          {"Voir le projet"}
+                          {"Ver el proyecto"}
                         </div>
-                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra que apunta a la esquina superior derecha."} className={"home-button_icon"} />
                       </div>
                     </div>
                     <div className={"pv1-data pv1-next_ordre"}>
@@ -516,20 +516,20 @@ export default function IleoCaseStudy() {
                 <a data-slug={"supply"} href={"/projets/supply"} className={"pv1-next_card w-inline-block"}>
                   <div className={"pv1-next_txt"}>
                     <div className={"pv1-next_kicker"}>
-                      {"Projet suivant"}
+                      {"Proyecto siguiente"}
                     </div>
                     <div className={"pv1-next_name"}>
                       {"Supply%%OS%%"}
                     </div>
                     <p className={"pv1-next_lead"}>
-                      {"Créer un cockpit unifié pour le commerce de demain."}
+                      {"Crear un centro de control unificado para el comercio del futuro."}
                     </p>
                     <div className={"pv1-next_cta"}>
                       <div className={"home-button is-light"}>
                         <div className={"home-button_text"}>
-                          {"Voir le projet"}
+                          {"Ver el proyecto"}
                         </div>
-                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra que apunta a la esquina superior derecha."} className={"home-button_icon"} />
                       </div>
                     </div>
                     <div className={"pv1-data pv1-next_ordre"}>

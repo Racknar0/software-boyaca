@@ -5,15 +5,15 @@ export default function Services() {
       <div className={"home-container-1"}>
         <div className={"home-offers_header"}>
           <h2 className={"home-offers_title"}>
-            {"Choisissez vos services."}
+            {"Elige tus servicios."}
             <span className={"home-offers_title-em"}>
               <strong className={"bold-text"}>
-                {"Composez votre brief."}
+                {"Prepara tu proyecto."}
               </strong>
             </span>
           </h2>
           <p className={"home-offers_lead"}>
-            {"Chaque service a un prix de départ, un délai et un périmètre clairs. Ajoutez-en un ou plusieurs à votre brief, on en parle en 15 minutes."}
+            {"Cada servicio tiene un precio inicial, un plazo y un alcance claros. Añade uno o varios a tu proyecto y lo hablamos en 15 minutos."}
           </p>
         </div>
       </div>
@@ -27,39 +27,39 @@ export default function Services() {
                     {"01"}
                   </div>
                   <div className={"home-offers_group"}>
-                    {"Lancer"}
+                    {"Lanzar"}
                   </div>
                   <h3 className={"home-offers_name"}>
-                    {"Landing page"}
+                    {"Página de aterrizaje"}
                   </h3>
                   <p className={"home-offers_desc"}>
-                    {"Une page qui convertit : structure, wording, design, intégration Webflow et mise en ligne."}
+                    {"Una página que convierte: estructura, textos, diseño, integración en Webflow y publicación."}
                   </p>
                   <div className={"home-offers_price"}>
                     <div className={"home-offers_from"}>
-                      {"à partir de"}
+                      {"desde"}
                     </div>
                     <div className={"home-offers_amount"}>
                       {"1 900 €"}
                     </div>
                     <div className={"home-offers_terms"}>
-                      {"HT   ·   2 jours"}
+                      {"Sin IVA   ·   2 días"}
                     </div>
                   </div>
                   <div className={"home-offers_actions"}>
                     <a href={"/offres#services"} className={"home-offers_button is-ghost w-inline-block"}>
                       <div className={"home-button_text"}>
-                        {"+ Ajouter au brief"}
+                        {"+ Añadir al proyecto"}
                       </div>
                       <div className={"home-button_line"}></div>
-                      <img src={"/assets/6af47f8520b836dfebfa92f3_icon-arrow-white.svg"} loading={"lazy"} alt={"Flèche blanche pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                      <img src={"/assets/6af47f8520b836dfebfa92f3_icon-arrow-white.svg"} loading={"lazy"} alt={"Flecha blanca hacia la esquina superior derecha."} className={"home-button_icon"} />
                     </a>
                     <a href={"/offres#services"} className={"home-offers_button is-light w-inline-block"}>
                       <div className={"home-button_text"}>
-                        {"Découvrir"}
+                        {"Descubrir"}
                       </div>
                       <div className={"home-button_line is-dark"}></div>
-                      <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                      <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra hacia la esquina superior derecha."} className={"home-button_icon"} />
                     </a>
                   </div>
                 </div>
@@ -67,7 +67,7 @@ export default function Services() {
                   <div className={"home-offers_spot"}></div>
                   <div className={"home-offers_dots"}></div>
                   <div className={"home-offers_visual"}>
-                    <img src={"/assets/6af4a0e173dfbc04e8d0e2da_home-offre-landing.svg"} loading={"lazy"} alt={"Illustration Landing page"} className={"home-offers_visual-img"} />
+                    <img src={"/assets/6af4a0e173dfbc04e8d0e2da_home-offre-landing.svg"} loading={"lazy"} alt={"Ilustración de una página de aterrizaje"} className={"home-offers_visual-img"} />
                   </div>
                 </div>
               </div>
@@ -79,42 +79,42 @@ export default function Services() {
                     {"02"}
                   </div>
                   <div className={"home-offers_group"}>
-                    {"Lancer"}
+                    {"Lanzar"}
                   </div>
                   <h3 className={"home-offers_name"}>
-                    {"Motion design"}
+                    {"Animación"}
                   </h3>
                   <div className={"home-offers_sub"}>
-                    {"Launch product"}
+                    {"Lanzamiento de producto"}
                   </div>
                   <p className={"home-offers_desc"}>
-                    {"La vidéo motion design qui explique votre produit en 30 secondes. Script, animation, son, déclinée en 16:9, 1:1 et 9:16."}
+                    {"El vídeo animado que explica tu producto en 30 segundos. Guion, animación y sonido, adaptados a 16:9, 1:1 y 9:16."}
                   </p>
                   <div className={"home-offers_price"}>
                     <div className={"home-offers_from"}>
-                      {"à partir de"}
+                      {"desde"}
                     </div>
                     <div className={"home-offers_amount"}>
                       {"3 200 €"}
                     </div>
                     <div className={"home-offers_terms"}>
-                      {"HT   ·   6 jours"}
+                      {"Sin IVA   ·   6 días"}
                     </div>
                   </div>
                   <div className={"home-offers_actions"}>
                     <a href={"/offres#services"} className={"home-offers_button is-ghost w-inline-block"}>
                       <div className={"home-button_text"}>
-                        {"+ Ajouter au brief"}
+                        {"+ Añadir al proyecto"}
                       </div>
                       <div className={"home-button_line"}></div>
-                      <img src={"/assets/6af47f8520b836dfebfa92f3_icon-arrow-white.svg"} loading={"lazy"} alt={"Flèche blanche pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                      <img src={"/assets/6af47f8520b836dfebfa92f3_icon-arrow-white.svg"} loading={"lazy"} alt={"Flecha blanca hacia la esquina superior derecha."} className={"home-button_icon"} />
                     </a>
                     <a href={"/offres#services"} className={"home-offers_button is-light w-inline-block"}>
                       <div className={"home-button_text"}>
-                        {"Découvrir"}
+                        {"Descubrir"}
                       </div>
                       <div className={"home-button_line is-dark"}></div>
-                      <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                      <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra hacia la esquina superior derecha."} className={"home-button_icon"} />
                     </a>
                   </div>
                 </div>
@@ -122,7 +122,7 @@ export default function Services() {
                   <div className={"home-offers_spot"}></div>
                   <div className={"home-offers_dots"}></div>
                   <div className={"home-offers_visual is-wide"}>
-                    <img src={"/assets/6af4a0e138853ff0a13b8190_home-offre-launch.svg"} loading={"lazy"} alt={"Illustration Motion design"} className={"home-offers_visual-img"} />
+                    <img src={"/assets/6af4a0e138853ff0a13b8190_home-offre-launch.svg"} loading={"lazy"} alt={"Ilustración de animación"} className={"home-offers_visual-img"} />
                   </div>
                 </div>
               </div>
@@ -134,39 +134,39 @@ export default function Services() {
                     {"03"}
                   </div>
                   <div className={"home-offers_group is-build"}>
-                    {"Construire"}
+                    {"Construir"}
                   </div>
                   <h3 className={"home-offers_name"}>
-                    {"Branding"}
+                    {"Identidad de marca"}
                   </h3>
                   <p className={"home-offers_desc"}>
-                    {"Identité, logo, couleurs, typographies et charte. La base de tout le reste."}
+                    {"Identidad, logotipo, colores, tipografías y manual de marca. La base de todo lo demás."}
                   </p>
                   <div className={"home-offers_price"}>
                     <div className={"home-offers_from"}>
-                      {"à partir de"}
+                      {"desde"}
                     </div>
                     <div className={"home-offers_amount"}>
                       {"2 200 €"}
                     </div>
                     <div className={"home-offers_terms"}>
-                      {"HT   ·   4 à 6 semaines"}
+                      {"Sin IVA   ·   4 a 6 semanas"}
                     </div>
                   </div>
                   <div className={"home-offers_actions"}>
                     <a href={"/offres#services"} className={"home-offers_button is-ghost w-inline-block"}>
                       <div className={"home-button_text"}>
-                        {"+ Ajouter au brief"}
+                        {"+ Añadir al proyecto"}
                       </div>
                       <div className={"home-button_line"}></div>
-                      <img src={"/assets/6af47f8520b836dfebfa92f3_icon-arrow-white.svg"} loading={"lazy"} alt={"Flèche blanche pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                      <img src={"/assets/6af47f8520b836dfebfa92f3_icon-arrow-white.svg"} loading={"lazy"} alt={"Flecha blanca hacia la esquina superior derecha."} className={"home-button_icon"} />
                     </a>
                     <a href={"/offres#services"} className={"home-offers_button is-light w-inline-block"}>
                       <div className={"home-button_text"}>
-                        {"Découvrir"}
+                        {"Descubrir"}
                       </div>
                       <div className={"home-button_line is-dark"}></div>
-                      <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                      <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra hacia la esquina superior derecha."} className={"home-button_icon"} />
                     </a>
                   </div>
                 </div>
@@ -174,7 +174,7 @@ export default function Services() {
                   <div className={"home-offers_spot"}></div>
                   <div className={"home-offers_dots"}></div>
                   <div className={"home-offers_visual"}>
-                    <img src={"/assets/6af4a0e233cd47a3f4d18b9b_home-offre-branding.svg"} loading={"lazy"} alt={"Illustration Branding"} className={"home-offers_visual-img"} />
+                    <img src={"/assets/6af4a0e233cd47a3f4d18b9b_home-offre-branding.svg"} loading={"lazy"} alt={"Ilustración de identidad de marca"} className={"home-offers_visual-img"} />
                   </div>
                 </div>
               </div>
@@ -186,39 +186,39 @@ export default function Services() {
                     {"04"}
                   </div>
                   <div className={"home-offers_group is-build"}>
-                    {"Construire"}
+                    {"Construir"}
                   </div>
                   <h3 className={"home-offers_name"}>
-                    {"Website"}
+                    {"Sitio web"}
                   </h3>
                   <p className={"home-offers_desc"}>
-                    {"Site vitrine sur mesure sous Webflow : accueil et 4 pages, SEO, et vous restez autonome."}
+                    {"Web corporativa a medida en Webflow: inicio y 4 páginas, SEO y autonomía para gestionarla."}
                   </p>
                   <div className={"home-offers_price"}>
                     <div className={"home-offers_from"}>
-                      {"à partir de"}
+                      {"desde"}
                     </div>
                     <div className={"home-offers_amount"}>
                       {"3 800 €"}
                     </div>
                     <div className={"home-offers_terms"}>
-                      {"HT   ·   4 à 6 semaines"}
+                      {"Sin IVA   ·   4 a 6 semanas"}
                     </div>
                   </div>
                   <div className={"home-offers_actions"}>
                     <a href={"/offres#services"} className={"home-offers_button is-ghost w-inline-block"}>
                       <div className={"home-button_text"}>
-                        {"+ Ajouter au brief"}
+                        {"+ Añadir al proyecto"}
                       </div>
                       <div className={"home-button_line"}></div>
-                      <img src={"/assets/6af47f8520b836dfebfa92f3_icon-arrow-white.svg"} loading={"lazy"} alt={"Flèche blanche pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                      <img src={"/assets/6af47f8520b836dfebfa92f3_icon-arrow-white.svg"} loading={"lazy"} alt={"Flecha blanca hacia la esquina superior derecha."} className={"home-button_icon"} />
                     </a>
                     <a href={"/offres#services"} className={"home-offers_button is-light w-inline-block"}>
                       <div className={"home-button_text"}>
-                        {"Découvrir"}
+                        {"Descubrir"}
                       </div>
                       <div className={"home-button_line is-dark"}></div>
-                      <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                      <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra hacia la esquina superior derecha."} className={"home-button_icon"} />
                     </a>
                   </div>
                 </div>
@@ -226,7 +226,7 @@ export default function Services() {
                   <div className={"home-offers_spot"}></div>
                   <div className={"home-offers_dots"}></div>
                   <div className={"home-offers_visual"}>
-                    <img src={"/assets/6af4a0e2d9de25d88cdcab3e_home-offre-website.svg"} loading={"lazy"} alt={"Illustration Website"} className={"home-offers_visual-img"} />
+                    <img src={"/assets/6af4a0e2d9de25d88cdcab3e_home-offre-website.svg"} loading={"lazy"} alt={"Ilustración de sitio web"} className={"home-offers_visual-img"} />
                   </div>
                 </div>
               </div>
@@ -238,39 +238,39 @@ export default function Services() {
                     {"05"}
                   </div>
                   <div className={"home-offers_group is-build"}>
-                    {"Construire"}
+                    {"Construir"}
                   </div>
                   <h3 className={"home-offers_name"}>
-                    {"UX Product"}
+                    {"Diseño UX de producto"}
                   </h3>
                   <p className={"home-offers_desc"}>
-                    {"Parcours, dashboards et design system : des interfaces SaaS que vos utilisateurs comprennent du premier coup."}
+                    {"Flujos, paneles de control y sistema de diseño: interfaces SaaS que tus usuarios entienden a la primera."}
                   </p>
                   <div className={"home-offers_price"}>
                     <div className={"home-offers_from"}>
-                      {"à partir de"}
+                      {"desde"}
                     </div>
                     <div className={"home-offers_amount"}>
                       {"6 300 €"}
                     </div>
                     <div className={"home-offers_terms"}>
-                      {"HT   ·   3 à 8 semaines"}
+                      {"Sin IVA   ·   3 a 8 semanas"}
                     </div>
                   </div>
                   <div className={"home-offers_actions"}>
                     <a href={"/offres#services"} className={"home-offers_button is-ghost w-inline-block"}>
                       <div className={"home-button_text"}>
-                        {"+ Ajouter au brief"}
+                        {"+ Añadir al proyecto"}
                       </div>
                       <div className={"home-button_line"}></div>
-                      <img src={"/assets/6af47f8520b836dfebfa92f3_icon-arrow-white.svg"} loading={"lazy"} alt={"Flèche blanche pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                      <img src={"/assets/6af47f8520b836dfebfa92f3_icon-arrow-white.svg"} loading={"lazy"} alt={"Flecha blanca hacia la esquina superior derecha."} className={"home-button_icon"} />
                     </a>
                     <a href={"/offres#services"} className={"home-offers_button is-light w-inline-block"}>
                       <div className={"home-button_text"}>
-                        {"Découvrir"}
+                        {"Descubrir"}
                       </div>
                       <div className={"home-button_line is-dark"}></div>
-                      <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                      <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra hacia la esquina superior derecha."} className={"home-button_icon"} />
                     </a>
                   </div>
                 </div>
@@ -278,7 +278,7 @@ export default function Services() {
                   <div className={"home-offers_spot"}></div>
                   <div className={"home-offers_dots"}></div>
                   <div className={"home-offers_visual"}>
-                    <img src={"/assets/6af4a0e20c363bcac08550df_home-offre-ux.svg"} loading={"lazy"} alt={"Illustration UX Product"} className={"home-offers_visual-img"} />
+                    <img src={"/assets/6af4a0e20c363bcac08550df_home-offre-ux.svg"} loading={"lazy"} alt={"Ilustración de diseño UX de producto"} className={"home-offers_visual-img"} />
                   </div>
                 </div>
               </div>
@@ -290,39 +290,39 @@ export default function Services() {
                     {"06"}
                   </div>
                   <div className={"home-offers_group is-run"}>
-                    {"Produire en continu"}
+                    {"Crear continuamente"}
                   </div>
                   <h3 className={"home-offers_name"}>
-                    {"Studio design"}
+                    {"Estudio de diseño"}
                   </h3>
                   <p className={"home-offers_desc"}>
-                    {"Social media et contenus : posts, carrousels, motion et newsletters, produits chaque mois à vos couleurs."}
+                    {"Redes sociales y contenidos: publicaciones, carruseles, animaciones y boletines creados cada mes con tu identidad."}
                   </p>
                   <div className={"home-offers_price"}>
                     <div className={"home-offers_from"}>
-                      {"à partir de"}
+                      {"desde"}
                     </div>
                     <div className={"home-offers_amount"}>
                       {"1 900 €"}
                     </div>
                     <div className={"home-offers_terms"}>
-                      {"HT / mois   ·   25 h par mois"}
+                      {"Sin IVA / mes   ·   25 h al mes"}
                     </div>
                   </div>
                   <div className={"home-offers_actions"}>
                     <a href={"/offres#services"} className={"home-offers_button is-ghost w-inline-block"}>
                       <div className={"home-button_text"}>
-                        {"+ Ajouter au brief"}
+                        {"+ Añadir al proyecto"}
                       </div>
                       <div className={"home-button_line"}></div>
-                      <img src={"/assets/6af47f8520b836dfebfa92f3_icon-arrow-white.svg"} loading={"lazy"} alt={"Flèche blanche pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                      <img src={"/assets/6af47f8520b836dfebfa92f3_icon-arrow-white.svg"} loading={"lazy"} alt={"Flecha blanca hacia la esquina superior derecha."} className={"home-button_icon"} />
                     </a>
                     <a href={"/offres#services"} className={"home-offers_button is-light w-inline-block"}>
                       <div className={"home-button_text"}>
-                        {"Découvrir"}
+                        {"Descubrir"}
                       </div>
                       <div className={"home-button_line is-dark"}></div>
-                      <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                      <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra hacia la esquina superior derecha."} className={"home-button_icon"} />
                     </a>
                   </div>
                 </div>
@@ -330,7 +330,7 @@ export default function Services() {
                   <div className={"home-offers_spot"}></div>
                   <div className={"home-offers_dots"}></div>
                   <div className={"home-offers_visual is-wide"}>
-                    <img src={"/assets/6af4a0e3918892839772e87c_home-offre-studio.svg"} loading={"lazy"} alt={"Illustration Studio design"} className={"home-offers_visual-img"} />
+                    <img src={"/assets/6af4a0e3918892839772e87c_home-offre-studio.svg"} loading={"lazy"} alt={"Ilustración de estudio de diseño"} className={"home-offers_visual-img"} />
                   </div>
                 </div>
               </div>
@@ -342,39 +342,39 @@ export default function Services() {
                     {"07"}
                   </div>
                   <div className={"home-offers_group is-run"}>
-                    {"Produire en continu"}
+                    {"Crear continuamente"}
                   </div>
                   <h3 className={"home-offers_name"}>
-                    {"1-day"}
+                    {"1 día"}
                   </h3>
                   <p className={"home-offers_desc"}>
-                    {"Une journée entière de l’équipe Askane sur vos priorités du moment. Vous réservez vos jours, on s’adapte."}
+                    {"Un día completo del equipo Askane dedicado a tus prioridades. Reserva tus días y nos adaptamos."}
                   </p>
                   <div className={"home-offers_price"}>
                     <div className={"home-offers_from"}>
-                      {"à partir de"}
+                      {"desde"}
                     </div>
                     <div className={"home-offers_amount"}>
                       {"690 €"}
                     </div>
                     <div className={"home-offers_terms"}>
-                      {"HT / jour   ·   3 jours min. par mois"}
+                      {"Sin IVA / día   ·   3 días mín. al mes"}
                     </div>
                   </div>
                   <div className={"home-offers_actions"}>
                     <a href={"/offres#services"} className={"home-offers_button is-ghost w-inline-block"}>
                       <div className={"home-button_text"}>
-                        {"+ Ajouter au brief"}
+                        {"+ Añadir al proyecto"}
                       </div>
                       <div className={"home-button_line"}></div>
-                      <img src={"/assets/6af47f8520b836dfebfa92f3_icon-arrow-white.svg"} loading={"lazy"} alt={"Flèche blanche pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                      <img src={"/assets/6af47f8520b836dfebfa92f3_icon-arrow-white.svg"} loading={"lazy"} alt={"Flecha blanca hacia la esquina superior derecha."} className={"home-button_icon"} />
                     </a>
                     <a href={"/offres#services"} className={"home-offers_button is-light w-inline-block"}>
                       <div className={"home-button_text"}>
-                        {"Découvrir"}
+                        {"Descubrir"}
                       </div>
                       <div className={"home-button_line is-dark"}></div>
-                      <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                      <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra hacia la esquina superior derecha."} className={"home-button_icon"} />
                     </a>
                   </div>
                 </div>
@@ -382,7 +382,7 @@ export default function Services() {
                   <div className={"home-offers_spot"}></div>
                   <div className={"home-offers_dots"}></div>
                   <div className={"home-offers_visual"}>
-                    <img src={"/assets/6af4a0e32974dd2aec76c3a9_home-offre-oneday.svg"} loading={"lazy"} alt={"Illustration 1-day"} className={"home-offers_visual-img"} />
+                    <img src={"/assets/6af4a0e32974dd2aec76c3a9_home-offre-oneday.svg"} loading={"lazy"} alt={"Ilustración del servicio de 1 día"} className={"home-offers_visual-img"} />
                   </div>
                 </div>
               </div>
@@ -394,7 +394,7 @@ export default function Services() {
                 <div className={"home-offers_step-fill"}></div>
               </div>
               <div className={"home-offers_step-text"}>
-                {"Landing page"}
+                {"Página de aterrizaje"}
               </div>
             </a>
             <a href={"#offres"} className={"home-offers_step w-inline-block"}>
@@ -402,7 +402,7 @@ export default function Services() {
                 <div className={"home-offers_step-fill"}></div>
               </div>
               <div className={"home-offers_step-text"}>
-                {"Motion design"}
+                {"Animación"}
               </div>
             </a>
             <a href={"#offres"} className={"home-offers_step w-inline-block"}>
@@ -410,7 +410,7 @@ export default function Services() {
                 <div className={"home-offers_step-fill"}></div>
               </div>
               <div className={"home-offers_step-text"}>
-                {"Branding"}
+                {"Identidad de marca"}
               </div>
             </a>
             <a href={"#offres"} className={"home-offers_step w-inline-block"}>
@@ -418,7 +418,7 @@ export default function Services() {
                 <div className={"home-offers_step-fill"}></div>
               </div>
               <div className={"home-offers_step-text"}>
-                {"Website"}
+                {"Sitio web"}
               </div>
             </a>
             <a href={"#offres"} className={"home-offers_step w-inline-block"}>
@@ -426,7 +426,7 @@ export default function Services() {
                 <div className={"home-offers_step-fill"}></div>
               </div>
               <div className={"home-offers_step-text"}>
-                {"UX Product"}
+                {"Diseño UX de producto"}
               </div>
             </a>
             <a href={"#offres"} className={"home-offers_step w-inline-block"}>
@@ -434,7 +434,7 @@ export default function Services() {
                 <div className={"home-offers_step-fill"}></div>
               </div>
               <div className={"home-offers_step-text"}>
-                {"Studio design"}
+                {"Estudio de diseño"}
               </div>
             </a>
             <a href={"#offres"} className={"home-offers_step w-inline-block"}>
@@ -442,7 +442,7 @@ export default function Services() {
                 <div className={"home-offers_step-fill"}></div>
               </div>
               <div className={"home-offers_step-text"}>
-                {"1-day"}
+                {"1 día"}
               </div>
             </a>
           </div>
@@ -452,28 +452,28 @@ export default function Services() {
         <div data-home-brief={""} aria-hidden={"true"} className={"offres-mk_brief"}>
           <div className={"offres-mk_brief-left"}>
             <div className={"offres-mk_brief-title"}>
-              {"Mon brief"}
+              {"Mi proyecto"}
             </div>
             <div data-brief-chips={""} className={"offres-mk_chips"}>
               <div data-brief-empty={""} className={"offres-mk_brief-empty"}>
-                {"Ajoutez un ou plusieurs services"}
+                {"Añade uno o varios servicios"}
               </div>
             </div>
           </div>
           <div className={"offres-mk_brief-right"}>
             <div className={"offres-mk_total"}>
               <div className={"offres-mk_total-label"}>
-                {"Estimation de départ"}
+                {"Estimación inicial"}
               </div>
               <div data-brief-total={""} className={"offres-mk_total-value"}>
                 {"0"}
                 {" "}
-                {"€ HT"}
+                {"€ sin IVA"}
               </div>
             </div>
             <a href={"#contact"} className={"offres-mk_brief-cta w-inline-block"}>
               <div>
-                {"En parler en 15 minutes"}
+                {"Lo hablamos en 15 minutos"}
               </div>
               <div className={"offres-mk_sep is-brief"}></div>
               <div className={"offres-mk_icon is-brief"}></div>

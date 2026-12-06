@@ -26,7 +26,7 @@ function loadScript(name, scope) {
     script.async = false;
     script.dataset.scopeId = scope.id;
     script.onload = () => resolve();
-    script.onerror = () => reject(new Error(`Unable to load visual module: ${name}`));
+    script.onerror = () => reject(new Error(`No se pudo cargar el módulo visual: ${name}`));
     scope.scripts.add(script);
     document.body.appendChild(script);
   });
@@ -41,7 +41,7 @@ function bindContactForms(scope) {
       // Keep the user's entries and show the existing error region honestly.
       const error = form.closest(".w-form")?.querySelector(".w-form-fail");
       if (error) {
-        error.textContent = "L’envoi du formulaire n’est pas encore disponible. Vous pouvez réserver un appel.";
+        error.textContent = "El envío del formulario todavía no está disponible. Puedes reservar una llamada.";
         error.setAttribute("role", "alert");
         error.style.display = "block";
       }
@@ -79,7 +79,7 @@ function acquireRuntime(page) {
       document.documentElement.dataset.runtimeState = "failed";
       document.documentElement.classList.remove("hero-wait", "pv1-intro");
       document.documentElement.classList.add("offres-ready", "hero-in");
-      console.error("Askane visual initialization:", error);
+      console.error("Inicialización visual de Askane:", error);
     });
   }
   session.references += 1;

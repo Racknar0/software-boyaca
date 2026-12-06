@@ -5,9 +5,9 @@ export default function LbddCaseStudy() {
       <section className={"pv1-hero"}>
         <div className={"home-container"}>
           <a href={"/projets"} className={"pv1-back w-inline-block"}>
-            <img src={"/assets/6af4e88827313a861ddc6130_home-icon-arrow-left.svg"} loading={"lazy"} alt={"Flèche blanche pointant vers la gauche sur un fond sombre."} className={"pv1-back_icon"} />
+            <img src={"/assets/6af4e88827313a861ddc6130_home-icon-arrow-left.svg"} loading={"lazy"} alt={"Flecha blanca que apunta a la izquierda sobre un fondo oscuro."} className={"pv1-back_icon"} />
             <div>
-              {"Tous les projets"}
+              {"Todos los proyectos"}
             </div>
           </a>
           <div className={"pv1-hero_head"}>
@@ -16,14 +16,14 @@ export default function LbddCaseStudy() {
             </h1>
             <div className={"pv1-hero_side"}>
               <p className={"pv1-hero_lead"}>
-                {"Concilier design d’avant-garde et autorité SEO historique."}
+                {"Combinar un diseño de vanguardia con una autoridad SEO consolidada."}
               </p>
               <div className={"pv1-hero_cta"}>
                 <a rel={"noopener"} target={"_blank"} href={"https://www.leblogdudirigeant.com/"} className={"home-button is-light w-inline-block"}>
                   <div className={"home-button_text"}>
-                    {"Voir le site en ligne"}
+                    {"Ver el sitio web"}
                   </div>
-                  <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                  <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra que apunta a la esquina superior derecha."} className={"home-button_icon"} />
                 </a>
               </div>
             </div>
@@ -31,7 +31,7 @@ export default function LbddCaseStudy() {
           <div className={"pv1-meta"}>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Client"}
+                {"Cliente"}
               </div>
               <div className={"pv1-meta_value"}>
                 {"Le Blog du Dirigeant"}
@@ -39,7 +39,7 @@ export default function LbddCaseStudy() {
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Année"}
+                {"Año"}
               </div>
               <div className={"pv1-meta_value"}>
                 {"2023"}
@@ -47,39 +47,39 @@ export default function LbddCaseStudy() {
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Pays"}
+                {"País"}
               </div>
               <div className={"pv1-meta_value"}>
-                {"France"}
+                {"Francia"}
               </div>
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Industrie"}
+                {"Industria"}
               </div>
               <div className={"pv1-meta_value"}>
-                {"Creator Economy & Lifestyle"}
+                {"Economía de creadores y estilo de vida"}
               </div>
             </div>
             <div className={"pv1-meta_item is-wide"}>
               <div className={"pv1-meta_label"}>
-                {"Expertises"}
+                {"Especialidades"}
               </div>
               <div className={"pv1-meta_list w-dyn-list"}>
                 <div role={"list"} className={"pv1-meta_items w-dyn-items"}>
                   <div role={"listitem"} className={"pv1-meta_tag w-dyn-item"}>
                     <div className={"pv1-meta_value"}>
-                      {"UX UI Design"}
+                      {"Diseño UX/UI"}
                     </div>
                   </div>
                   <div role={"listitem"} className={"pv1-meta_tag w-dyn-item"}>
                     <div className={"pv1-meta_value"}>
-                      {"Figma Design"}
+                      {"Diseño en Figma"}
                     </div>
                   </div>
                   <div role={"listitem"} className={"pv1-meta_tag w-dyn-item"}>
                     <div className={"pv1-meta_value"}>
-                      {"Design"}
+                      {"Diseño"}
                     </div>
                   </div>
                 </div>
@@ -88,13 +88,13 @@ export default function LbddCaseStudy() {
           </div>
           <figure className={"pv1-hero_media"}>
             <div className={"pv1-frame is-hero"}>
-              <img src={"/assets/6af60d6b94fe039f30490c27_6af60d09740701b9248412e8_cms-lbdd02.avif"} loading={"eager"} fetchPriority={"high"} alt={"Pages du Blog du Dirigeant"} className={"pv1-frame_img"} />
+              <img src={"/assets/6af60d6b94fe039f30490c27_6af60d09740701b9248412e8_cms-lbdd02.avif"} loading={"eager"} fetchPriority={"high"} alt={"Páginas de Le Blog du Dirigeant"} className={"pv1-frame_img"} />
               <img src={"/assets/6af60d6b94fe039f30490c1a_6af60cb40f1f313a3e193d58_cms-lbdd01.avif"} loading={"eager"} fetchPriority={"high"} alt={""} className={"pv1-frame_img"} />
               <img src={"/assets/6af60d6b94fe039f30490c1f_6af60cf8ddb7f03011667e0b_cms-catalogue-lbdd.avif"} loading={"eager"} fetchPriority={"high"} alt={"Le Blog du Dirigeant"} className={"pv1-frame_img"} />
             </div>
             <figcaption className={"pv1-cap pv1-cap"}>
               <div className={"pv1-cap_label"}>
-                {"Pages et articles"}
+                {"Páginas y artículos"}
               </div>
               <div className={"pv1-cap_detail"}></div>
             </figcaption>
@@ -108,12 +108,12 @@ export default function LbddCaseStudy() {
             <div className={"pv1-side"}>
               <div className={"pv1-num"}></div>
               <div className={"pv1-label"}>
-                {"Le contexte"}
+                {"El contexto"}
               </div>
             </div>
             <div className={"pv1-main"}>
               <p className={"pv1-context"}>
-                {"Le Blog du Dirigeant est le compagnon quotidien de milliers d'entrepreneurs. En pilotant cette refonte à haut risque, Askane Agency a prouvé sa maîtrise des enjeux business complexes. Nous avons livré une plateforme où l'élégance du design sert directement la rentabilité et la pérennité d'un média leader."}
+                {"Le Blog du Dirigeant acompaña cada día a miles de emprendedores. Al dirigir este rediseño de alto riesgo, Askane Agency demostró su capacidad para resolver retos empresariales complejos. Entregamos una plataforma en la que la elegancia del diseño contribuye directamente a la rentabilidad y la continuidad de un medio líder."}
               </p>
             </div>
           </div>
@@ -125,35 +125,35 @@ export default function LbddCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Le défi"}
+                    {"El reto"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
                   <div className={"pv1-rt w-richtext"}>
                     <h2>
-                      {"Le défi : Refondre sans %%rien casser.%%"}
+                      {"El reto: rediseñar sin %%romper nada.%%"}
                     </h2>
                     <p>
-                      {"Pour un site de cette envergure, le design doit être invisible pour les algorithmes tout en étant révolutionnaire pour les utilisateurs."}
+                      {"En un sitio de esta dimensión, el diseño debe pasar inadvertido para los algoritmos y, al mismo tiempo, transformar la experiencia de los usuarios."}
                     </p>
                     <ul>
                       <li>
                         <strong>
-                          {"Le SEO"}
+                          {"El SEO"}
                         </strong>
-                        {" : sécuriser des années de positionnement sur des mots-clés ultra-concurrentiels."}
+                        {": proteger años de posicionamiento en palabras clave muy competitivas."}
                       </li>
                       <li>
                         <strong>
-                          {"Les conversions"}
+                          {"Las conversiones"}
                         </strong>
-                        {" : repenser l’intégration des partenaires pour maximiser les revenus sans nuire à la lecture."}
+                        {": replantear la integración de los socios para maximizar los ingresos sin perjudicar la lectura."}
                       </li>
                       <li>
                         <strong>
-                          {"La vitesse"}
+                          {"La velocidad"}
                         </strong>
-                        {" : une interface ultra-légère, capable de supporter un trafic massif et de répondre aux Core Web Vitals."}
+                        {": una interfaz muy ligera, capaz de soportar un tráfico masivo y cumplir los Core Web Vitals."}
                       </li>
                     </ul>
                   </div>
@@ -167,22 +167,22 @@ export default function LbddCaseStudy() {
                 <div className={"pv1-cells"}>
                   <div className={"pv1-cell is-1"}>
                     <div className={"pv1-frame"}>
-                      <img src={"/assets/6af60d6b94fe039f30490c34_6af60d07844597257dfda038_cms-lbdd023.avif"} alt={"Le Blog du Dirigeant sur mobile : accessibilité et responsive"} loading={"lazy"} className={"pv1-frame_img"} />
+                      <img src={"/assets/6af60d6b94fe039f30490c34_6af60d07844597257dfda038_cms-lbdd023.avif"} alt={"Le Blog du Dirigeant en móvil: accesibilidad y adaptación"} loading={"lazy"} className={"pv1-frame_img"} />
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Accessibilité et responsive – Mobile"}
+                        {"Accesibilidad y adaptación: móvil"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
                   </div>
                   <div className={"pv1-cell is-2"}>
                     <div className={"pv1-frame"}>
-                      <img src={"/assets/6825be5d073d06ab89d1759d_Frame%2042902.avif"} alt={"Le Blog du Dirigeant : accueil et article sur desktop"} loading={"lazy"} sizes={"100vw"} srcSet={"/assets/6825be5d073d06ab89d1759d_Frame%2042902-p-500.avif 500w, /assets/6825be5d073d06ab89d1759d_Frame%2042902-p-800.avif 800w, /assets/6825be5d073d06ab89d1759d_Frame%2042902.avif 1280w"} className={"pv1-frame_img"} />
+                      <img src={"/assets/6825be5d073d06ab89d1759d_Frame%2042902.avif"} alt={"Le Blog du Dirigeant: inicio y artículo en escritorio"} loading={"lazy"} sizes={"100vw"} srcSet={"/assets/6825be5d073d06ab89d1759d_Frame%2042902-p-500.avif 500w, /assets/6825be5d073d06ab89d1759d_Frame%2042902-p-800.avif 800w, /assets/6825be5d073d06ab89d1759d_Frame%2042902.avif 1280w"} className={"pv1-frame_img"} />
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Comparateurs et articles – Desktop"}
+                        {"Comparadores y artículos: escritorio"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -213,29 +213,29 @@ export default function LbddCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Notre réponse"}
+                    {"Nuestra respuesta"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
                   <div className={"pv1-rt w-richtext"}>
                     <h2>
-                      {"Notre réponse : La clarté %%au service de la décision.%%"}
+                      {"Nuestra respuesta: claridad %%al servicio de las decisiones.%%"}
                     </h2>
                     <p>
-                      {"Un portail dense transformé en plateforme média moderne, aérée et intuitive."}
+                      {"Un portal denso transformado en una plataforma de contenidos moderna, espaciosa e intuitiva."}
                     </p>
                     <ul>
                       <li>
                         <strong>
-                          {"Hiérarchie de l’information"}
+                          {"Jerarquía de la información"}
                         </strong>
-                        {" : un accès facilité aux guides, modèles de documents et conseils pour les dirigeants."}
+                        {": acceso sencillo a guías, plantillas de documentos y consejos para responsables de empresas."}
                       </li>
                       <li>
                         <strong>
-                          {"Design system média"}
+                          {"Sistema de diseño para contenidos"}
                         </strong>
-                        {" : une charte sobre et professionnelle, qui renforce l’autorité du contenu."}
+                        {": una identidad visual sobria y profesional que refuerza la autoridad del contenido."}
                       </li>
                     </ul>
                   </div>
@@ -291,7 +291,7 @@ export default function LbddCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Le résultat"}
+                    {"El resultado"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
@@ -301,7 +301,7 @@ export default function LbddCaseStudy() {
                         {"+1 M"}
                       </div>
                       <p className={"pv1-fig_t"}>
-                        {"de visiteurs chaque année."}
+                        {"de visitantes al año."}
                       </p>
                     </div>
                     <div className={"pv1-fig"}>
@@ -309,7 +309,7 @@ export default function LbddCaseStudy() {
                         {"+10"}
                       </div>
                       <p className={"pv1-fig_t"}>
-                        {"partenariats rémunérés sur le site."}
+                        {"acuerdos de colaboración remunerados en el sitio."}
                       </p>
                     </div>
                   </div>
@@ -323,11 +323,11 @@ export default function LbddCaseStudy() {
                 <div className={"pv1-cells"}>
                   <div className={"pv1-cell is-1"}>
                     <div className={"pv1-frame"}>
-                      <img src={"/assets/6af60d6b94fe039f30490c1a_6af60cb40f1f313a3e193d58_cms-lbdd01.avif"} alt={"Le Blog du Dirigeant sur ordinateur portable"} loading={"lazy"} className={"pv1-frame_img"} />
+                      <img src={"/assets/6af60d6b94fe039f30490c1a_6af60cb40f1f313a3e193d58_cms-lbdd01.avif"} alt={"Le Blog du Dirigeant en un ordenador portátil"} loading={"lazy"} className={"pv1-frame_img"} />
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Le Blog du Dirigeant – Visuel de présentation"}
+                        {"Le Blog du Dirigeant: imagen de presentación"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -397,17 +397,17 @@ export default function LbddCaseStudy() {
                 {"Hugo"}
               </div>
               <div className={"pv1-team_role"}>
-                {"Fondateur "}
+                {"Fundador "}
                 {"&"}
-                {" directeur de création"}
+                {" director creativo"}
               </div>
               <div className={"pv1-team_list w-richtext"}>
                 <ul role={"list"}>
                   <li>
-                    {"UX UI Designer"}
+                    {"Diseñador UX/UI"}
                   </li>
                   <li>
-                    {"Brand content"}
+                    {"Contenido de marca"}
                   </li>
                 </ul>
               </div>
@@ -417,30 +417,30 @@ export default function LbddCaseStudy() {
                 {"William"}
               </div>
               <div className={"pv1-team_role"}>
-                {"Designer "}
+                {"Diseñador "}
                 {"&"}
-                {" expert Webflow"}
+                {" experto en Webflow"}
               </div>
               <div className={"pv1-team_list w-richtext"}>
                 <ul role={"list"}>
                   <li>
-                    {"UX UI Designer"}
+                    {"Diseñador UX/UI"}
                   </li>
                   <li>
-                    {"Design System"}
+                    {"Sistema de diseño"}
                   </li>
                   <li>
-                    {"Web designer"}
+                    {"Diseñador web"}
                   </li>
                   <li>
-                    {"Client presentation"}
+                    {"Presentación al cliente"}
                   </li>
                 </ul>
               </div>
             </div>
             <div className={"pv1-team_col is-tools"}>
               <div className={"pv1-team_name"}>
-                {"Les outils"}
+                {"Las herramientas"}
               </div>
               <div className={"pv1-team_role pv1-tools_count"}></div>
               <div className={"pv1-tools w-dyn-list"}>
@@ -474,20 +474,20 @@ export default function LbddCaseStudy() {
                 <a data-slug={"formind"} href={"/projets/formind"} className={"pv1-next_card w-inline-block"}>
                   <div className={"pv1-next_txt"}>
                     <div className={"pv1-next_kicker"}>
-                      {"Projet suivant"}
+                      {"Proyecto siguiente"}
                     </div>
                     <div className={"pv1-next_name"}>
                       {"Formind - %%Muniro%%"}
                     </div>
                     <p className={"pv1-next_lead"}>
-                      {"Retour sur la création de Muniro, la web app de diagnostic cyber propulsée par Formind."}
+                      {"Así creamos Muniro, la aplicación web de diagnóstico de ciberseguridad de Formind."}
                     </p>
                     <div className={"pv1-next_cta"}>
                       <div className={"home-button is-light"}>
                         <div className={"home-button_text"}>
-                          {"Voir le projet"}
+                          {"Ver el proyecto"}
                         </div>
-                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra que apunta a la esquina superior derecha."} className={"home-button_icon"} />
                       </div>
                     </div>
                     <div className={"pv1-data pv1-next_ordre"}>
@@ -504,20 +504,20 @@ export default function LbddCaseStudy() {
                 <a data-slug={"sifflet-data"} href={"/projets/sifflet-data"} className={"pv1-next_card w-inline-block"}>
                   <div className={"pv1-next_txt"}>
                     <div className={"pv1-next_kicker"}>
-                      {"Projet suivant"}
+                      {"Proyecto siguiente"}
                     </div>
                     <div className={"pv1-next_name"}>
                       {"Sifflet %%Data%%"}
                     </div>
                     <p className={"pv1-next_lead"}>
-                      {"Refonte et accompagnement sur l’ensemble des supports de communication de Sifflet Data."}
+                      {"Rediseño y acompañamiento en todos los materiales de comunicación de Sifflet Data."}
                     </p>
                     <div className={"pv1-next_cta"}>
                       <div className={"home-button is-light"}>
                         <div className={"home-button_text"}>
-                          {"Voir le projet"}
+                          {"Ver el proyecto"}
                         </div>
-                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra que apunta a la esquina superior derecha."} className={"home-button_icon"} />
                       </div>
                     </div>
                     <div className={"pv1-data pv1-next_ordre"}>

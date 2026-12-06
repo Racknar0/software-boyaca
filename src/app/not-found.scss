@@ -1,0 +1,36 @@
+.not-found {
+  display: grid;
+  min-height: 100svh;
+  place-items: center;
+  padding: 40px 24px;
+  background: #0b0a0d;
+  color: #f3f1ee;
+  text-align: center;
+  font-family: Figtree, sans-serif;
+
+  &_code {
+    margin: 0 0 16px;
+    color: #ff6a1a;
+    font-size: 24px;
+  }
+
+  h1 {
+    margin: 0 0 20px;
+    font-size: clamp(32px, 5vw, 64px);
+    line-height: 1.1;
+    letter-spacing: -0.04em;
+  }
+
+  a {
+    display: inline-flex;
+    gap: 28px;
+    align-items: center;
+    margin-top: 24px;
+    border-radius: 8px;
+    padding: 14px 22px;
+    background: linear-gradient(90deg, #ff6a1a, #ff2e7e);
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+  }
+}

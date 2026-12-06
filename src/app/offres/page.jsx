@@ -10,7 +10,7 @@ import OffersFaq from "./components/OffersFaq/OffersFaq";
 import OffersProjects from "./components/OffersProjects/OffersProjects";
 import OffersFooter from "./components/OffersFooter/OffersFooter";
 
-export const metadata = {"title": "Offres et tarifs · Askane, studio de design augmenté", "description": "Brand & web, UX et motion design pour les startups B2B. Services à prix de départ affichés, charte IA et réservation en 15 minutes."};
+export const metadata = {"title": "Servicios y precios · Askane, estudio de diseño aumentado", "description": "Identidad de marca, sitios web, UX y animación para empresas emergentes B2B. Servicios con precios iniciales claros, compromiso con la IA y reserva en 15 minutos."};
 
 export default function Page() {
   return (

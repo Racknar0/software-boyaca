@@ -5,9 +5,9 @@ export default function KaliBioYr4BnCaseStudy() {
       <section className={"pv1-hero"}>
         <div className={"home-container"}>
           <a href={"/projets"} className={"pv1-back w-inline-block"}>
-            <img src={"/assets/6af4e88827313a861ddc6130_home-icon-arrow-left.svg"} loading={"lazy"} alt={"Flèche blanche pointant vers la gauche sur un fond sombre."} className={"pv1-back_icon"} />
+            <img src={"/assets/6af4e88827313a861ddc6130_home-icon-arrow-left.svg"} loading={"lazy"} alt={"Flecha blanca que apunta a la izquierda sobre un fondo oscuro."} className={"pv1-back_icon"} />
             <div>
-              {"Tous les projets"}
+              {"Todos los proyectos"}
             </div>
           </a>
           <div className={"pv1-hero_head"}>
@@ -16,14 +16,14 @@ export default function KaliBioYr4BnCaseStudy() {
             </h1>
             <div className={"pv1-hero_side"}>
               <p className={"pv1-hero_lead"}>
-                {"Kali’environnement x Askane : Digitaliser l’expertise environnementale de pointe"}
+                {"Kali’environnement x Askane: digitalizar la experiencia medioambiental más avanzada"}
               </p>
               <div className={"pv1-hero_cta"}>
                 <a rel={"noopener"} target={"_blank"} href={"https://kali-bio.com/"} className={"home-button is-light w-inline-block"}>
                   <div className={"home-button_text"}>
-                    {"Voir le site en ligne"}
+                    {"Ver el sitio web"}
                   </div>
-                  <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                  <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra que apunta a la esquina superior derecha."} className={"home-button_icon"} />
                 </a>
               </div>
             </div>
@@ -31,7 +31,7 @@ export default function KaliBioYr4BnCaseStudy() {
           <div className={"pv1-meta"}>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Client"}
+                {"Cliente"}
               </div>
               <div className={"pv1-meta_value"}>
                 {"Kali Bio"}
@@ -39,7 +39,7 @@ export default function KaliBioYr4BnCaseStudy() {
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Année"}
+                {"Año"}
               </div>
               <div className={"pv1-meta_value"}>
                 {"2023 - 2024"}
@@ -47,23 +47,23 @@ export default function KaliBioYr4BnCaseStudy() {
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Pays"}
+                {"País"}
               </div>
               <div className={"pv1-meta_value"}>
-                {"France"}
+                {"Francia"}
               </div>
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Industrie"}
+                {"Industria"}
               </div>
               <div className={"pv1-meta_value"}>
-                {"Étude de l'environnement 🍁"}
+                {"Estudios medioambientales 🍁"}
               </div>
             </div>
             <div className={"pv1-meta_item is-wide"}>
               <div className={"pv1-meta_label"}>
-                {"Expertises"}
+                {"Especialidades"}
               </div>
               <div className={"pv1-meta_list w-dyn-list"}>
                 <div role={"list"} className={"pv1-meta_items w-dyn-items"}>
@@ -74,12 +74,12 @@ export default function KaliBioYr4BnCaseStudy() {
                   </div>
                   <div role={"listitem"} className={"pv1-meta_tag w-dyn-item"}>
                     <div className={"pv1-meta_value"}>
-                      {"Branding"}
+                      {"Identidad de marca"}
                     </div>
                   </div>
                   <div role={"listitem"} className={"pv1-meta_tag w-dyn-item"}>
                     <div className={"pv1-meta_value"}>
-                      {"UX UI Design"}
+                      {"Diseño UX/UI"}
                     </div>
                   </div>
                 </div>
@@ -94,7 +94,7 @@ export default function KaliBioYr4BnCaseStudy() {
             </div>
             <figcaption className={"pv1-cap pv1-cap"}>
               <div className={"pv1-cap_label"}>
-                {"Kali’bio · Le site"}
+                {"Kali’bio · El sitio"}
               </div>
               <div className={"pv1-cap_detail"}></div>
             </figcaption>
@@ -108,12 +108,12 @@ export default function KaliBioYr4BnCaseStudy() {
             <div className={"pv1-side"}>
               <div className={"pv1-num"}></div>
               <div className={"pv1-label"}>
-                {"Le contexte"}
+                {"El contexto"}
               </div>
             </div>
             <div className={"pv1-main"}>
               <p className={"pv1-context"}>
-                {"Le groupe Kali'environnement s'impose par sa rigueur scientifique. Askane Agency a traduit cette expertise en créant deux vitrines digitales distinctes mais unies par une exigence commune de design. Un projet d'envergure qui place l'utilisateur au centre de la préservation de notre environnement."}
+                {"El grupo Kali'environnement destaca por su rigor científico. Askane Agency plasmó esa experiencia en dos sitios web diferentes, unidos por la misma exigencia de diseño. Un proyecto de gran alcance que sitúa al usuario en el centro de la protección del medioambiente."}
               </p>
             </div>
           </div>
@@ -125,35 +125,35 @@ export default function KaliBioYr4BnCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Le défi"}
+                    {"El reto"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
                   <div className={"pv1-rt w-richtext"}>
                     <h2>
-                      {"Le défi : Un groupe, %%des métiers.%%"}
+                      {"El reto: un grupo, %%distintas especialidades.%%"}
                     </h2>
                     <p>
-                      {"Trouver l’équilibre entre l’unité du groupe et la singularité de chaque filiale."}
+                      {"Encontrar el equilibrio entre la unidad del grupo y la singularidad de cada filial."}
                     </p>
                     <ul>
                       <li>
                         <strong>
                           {"Kali’bio"}
                         </strong>
-                        {" : traduire l’expertise en biodiversité (faune, flore, zones humides) par un design organique, rassurant et rigoureux."}
+                        {": reflejar la experiencia en biodiversidad —fauna, flora y humedales— mediante un diseño orgánico, fiable y riguroso."}
                       </li>
                       <li>
                         <strong>
                           {"Kali’air"}
                         </strong>
-                        {" : valoriser la haute technicité des mesures de qualité de l’air via une interface dynamique, axée sur la réactivité."}
+                        {": destacar la tecnología de las mediciones de calidad del aire con una interfaz dinámica y centrada en la capacidad de respuesta."}
                       </li>
                       <li>
                         <strong>
-                          {"Synergie digitale"}
+                          {"Sinergia digital"}
                         </strong>
-                        {" : une navigation fluide entre les entités du groupe, pour le cross-selling et la notoriété globale."}
+                        {": una navegación fluida entre las empresas del grupo para favorecer la venta cruzada y su reconocimiento global."}
                       </li>
                     </ul>
                   </div>
@@ -171,7 +171,7 @@ export default function KaliBioYr4BnCaseStudy() {
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Version mobile – Kali’bio"}
+                        {"Versión móvil: Kali’bio"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -182,7 +182,7 @@ export default function KaliBioYr4BnCaseStudy() {
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Les expertises – Desktop"}
+                        {"Las especialidades: escritorio"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -213,29 +213,29 @@ export default function KaliBioYr4BnCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Notre réponse"}
+                    {"Nuestra respuesta"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
                   <div className={"pv1-rt w-richtext"}>
                     <h2>
-                      {"Notre réponse : La clarté %%au service de l’expert.%%"}
+                      {"Nuestra respuesta: claridad %%al servicio del especialista.%%"}
                     </h2>
                     <p>
-                      {"Une architecture de l’information repensée pour rendre accessibles des services hautement réglementés."}
+                      {"Una arquitectura de información rediseñada para hacer accesibles servicios sujetos a una regulación estricta."}
                     </p>
                     <ul>
                       <li>
                         <strong>
-                          {"Parcours utilisateur"}
+                          {"Recorrido del usuario"}
                         </strong>
-                        {" : une segmentation claire par métier pour trouver l’expertise exacte en deux clics."}
+                        {": una segmentación clara por especialidad para encontrar la experiencia adecuada en dos clics."}
                       </li>
                       <li>
                         <strong>
-                          {"Webdesign immersif"}
+                          {"Diseño web inmersivo"}
                         </strong>
-                        {" : une iconographie forte et des visuels terrain pour humaniser des métiers techniques."}
+                        {": iconos con personalidad e imágenes de trabajo de campo para acercar las profesiones técnicas a las personas."}
                       </li>
                     </ul>
                   </div>
@@ -253,7 +253,7 @@ export default function KaliBioYr4BnCaseStudy() {
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Le groupe – Quatre filiales"}
+                        {"El grupo: cuatro filiales"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -264,7 +264,7 @@ export default function KaliBioYr4BnCaseStudy() {
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Kali’bio – Visuel de présentation"}
+                        {"Kali’bio: imagen de presentación"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -295,7 +295,7 @@ export default function KaliBioYr4BnCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Le résultat"}
+                    {"El resultado"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
@@ -391,23 +391,23 @@ export default function KaliBioYr4BnCaseStudy() {
                 {"Hugo"}
               </div>
               <div className={"pv1-team_role"}>
-                {"Fondateur "}
+                {"Fundador "}
                 {"&"}
-                {" directeur de création"}
+                {" director creativo"}
               </div>
               <div className={"pv1-team_list w-richtext"}>
                 <ul role={"list"}>
                   <li>
-                    {"Brand design"}
+                    {"Diseño de marca"}
                   </li>
                   <li>
-                    {"Charte graphique Web"}
+                    {"Identidad visual web"}
                   </li>
                   <li>
-                    {"UX UI Design"}
+                    {"Diseño UX/UI"}
                   </li>
                   <li>
-                    {"Design system"}
+                    {"Sistema de diseño"}
                   </li>
                 </ul>
               </div>
@@ -417,30 +417,30 @@ export default function KaliBioYr4BnCaseStudy() {
                 {"William"}
               </div>
               <div className={"pv1-team_role"}>
-                {"Designer "}
+                {"Diseñador "}
                 {"&"}
-                {" expert Webflow"}
+                {" experto en Webflow"}
               </div>
               <div className={"pv1-team_list w-richtext"}>
                 <ul role={"list"}>
                   <li>
-                    {"Design system"}
+                    {"Sistema de diseño"}
                   </li>
                   <li>
-                    {"Intégration webflow"}
+                    {"Integración en Webflow"}
                   </li>
                   <li>
-                    {"Automatisation webflow"}
+                    {"Automatización en Webflow"}
                   </li>
                   <li>
-                    {"Connexion API"}
+                    {"Conexión con API"}
                   </li>
                 </ul>
               </div>
             </div>
             <div className={"pv1-team_col is-tools"}>
               <div className={"pv1-team_name"}>
-                {"Les outils"}
+                {"Las herramientas"}
               </div>
               <div className={"pv1-team_role pv1-tools_count"}></div>
               <div className={"pv1-tools w-dyn-list"}>
@@ -484,20 +484,20 @@ export default function KaliBioYr4BnCaseStudy() {
                 <a data-slug={"gigi"} href={"/projets/gigi"} className={"pv1-next_card w-inline-block"}>
                   <div className={"pv1-next_txt"}>
                     <div className={"pv1-next_kicker"}>
-                      {"Projet suivant"}
+                      {"Proyecto siguiente"}
                     </div>
                     <div className={"pv1-next_name"}>
                       {"Gigi"}
                     </div>
                     <p className={"pv1-next_lead"}>
-                      {"Propulser l'outil Gigi au sommet de la désirabilité."}
+                      {"Convertir Gigi en una herramienta irresistible."}
                     </p>
                     <div className={"pv1-next_cta"}>
                       <div className={"home-button is-light"}>
                         <div className={"home-button_text"}>
-                          {"Voir le projet"}
+                          {"Ver el proyecto"}
                         </div>
-                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra que apunta a la esquina superior derecha."} className={"home-button_icon"} />
                       </div>
                     </div>
                     <div className={"pv1-data pv1-next_ordre"}>
@@ -514,20 +514,20 @@ export default function KaliBioYr4BnCaseStudy() {
                 <a data-slug={"joko"} href={"/projets/joko"} className={"pv1-next_card w-inline-block"}>
                   <div className={"pv1-next_txt"}>
                     <div className={"pv1-next_kicker"}>
-                      {"Projet suivant"}
+                      {"Proyecto siguiente"}
                     </div>
                     <div className={"pv1-next_name"}>
                       {"Joko"}
                     </div>
                     <p className={"pv1-next_lead"}>
-                      {"Refonte intégrale et déploiement d’un écosystème web hybride pour JOKO."}
+                      {"Rediseño integral y despliegue de un ecosistema web híbrido para JOKO."}
                     </p>
                     <div className={"pv1-next_cta"}>
                       <div className={"home-button is-light"}>
                         <div className={"home-button_text"}>
-                          {"Voir le projet"}
+                          {"Ver el proyecto"}
                         </div>
-                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra que apunta a la esquina superior derecha."} className={"home-button_icon"} />
                       </div>
                     </div>
                     <div className={"pv1-data pv1-next_ordre"}>

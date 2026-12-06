@@ -4,10 +4,10 @@ export default function OffersFaq() {
     <section id={"faq"} data-offres-fq={""} className={"offres-fq_section"}>
       <div className={"offres-fq_container"}>
         <h2 data-end-in={""} className={"offres-fq_title"}>
-          {"Questions"}
+          {"Preguntas"}
           <span className={"offres-fq_accent"}>
             <span className={"span-h2-script"}>
-              {"fréquentes."}
+              {"frecuentes."}
             </span>
           </span>
         </h2>
@@ -16,39 +16,39 @@ export default function OffersFaq() {
             <div data-fq-item={""} data-end-in={""} data-open={""} className={"offres-fq_item"}>
               <div role={"button"} aria-expanded={"true"} tabIndex={"0"} className={"offres-fq_q"}>
                 <div className={"offres-fq_q-text"}>
-                  {"Les prix de la marketplace sont-ils fixes ?"}
+                  {"¿Los precios del catálogo son fijos?"}
                 </div>
                 <div className={"offres-fq_icon"}></div>
               </div>
               <div className={"offres-fq_answer"}>
                 <p className={"offres-fq_a-text"}>
-                  {"Ce sont des prix de départ. Le périmètre exact et le prix final sont écrits dans la proposition, avant de commencer. S’il change en route, on chiffre l’écart avant de le faire."}
+                  {"Son precios iniciales. El alcance exacto y el precio final quedan por escrito en la propuesta antes de empezar. Si cambian durante el proyecto, presupuestamos la diferencia antes de realizarla."}
                 </p>
               </div>
             </div>
             <div data-fq-item={""} data-end-in={""} className={"offres-fq_item"}>
               <div role={"button"} aria-expanded={"false"} tabIndex={"0"} className={"offres-fq_q"}>
                 <div className={"offres-fq_q-text"}>
-                  {"Comment fonctionne le 1-day ?"}
+                  {"¿Cómo funciona el servicio de 1 día?"}
                 </div>
                 <div className={"offres-fq_icon"}></div>
               </div>
               <div className={"offres-fq_answer"}>
                 <p className={"offres-fq_a-text"}>
-                  {"Vous réservez des journées entières de l’équipe Askane, 3 jours minimum par mois, à 690 € HT la journée. Chaque jour, on avance sur vos priorités du moment, et vous ajustez le planning d’un mois sur l’autre."}
+                  {"Reservas días completos del equipo Askane, con un mínimo de 3 días al mes, a 690 € sin IVA por día. Avanzamos en tus prioridades y puedes ajustar el calendario cada mes."}
                 </p>
               </div>
             </div>
             <div data-fq-item={""} data-end-in={""} className={"offres-fq_item"}>
               <div role={"button"} aria-expanded={"false"} tabIndex={"0"} className={"offres-fq_q"}>
                 <div className={"offres-fq_q-text"}>
-                  {"À qui appartiennent les fichiers ?"}
+                  {"¿A quién pertenecen los archivos?"}
                 </div>
                 <div className={"offres-fq_icon"}></div>
               </div>
               <div className={"offres-fq_answer"}>
                 <p className={"offres-fq_a-text"}>
-                  {"À vous. Sources, exports et fichiers de travail vous sont livrés : vous possédez tout ce qu’on livre."}
+                  {"A ti. Te entregamos los archivos fuente, las exportaciones y los archivos de trabajo: todo lo entregado es tuyo."}
                 </p>
               </div>
             </div>
@@ -57,39 +57,39 @@ export default function OffersFaq() {
             <div data-fq-item={""} data-end-in={""} className={"offres-fq_item"}>
               <div role={"button"} aria-expanded={"false"} tabIndex={"0"} className={"offres-fq_q"}>
                 <div className={"offres-fq_q-text"}>
-                  {"Puis-je combiner plusieurs services ?"}
+                  {"¿Puedo combinar varios servicios?"}
                 </div>
                 <div className={"offres-fq_icon"}></div>
               </div>
               <div className={"offres-fq_answer"}>
                 <p className={"offres-fq_a-text"}>
-                  {"Oui. Ajoutez-les à votre brief depuis la marketplace : on en parle ensemble en 15 minutes, et le périmètre de chaque service est écrit dans la proposition."}
+                  {"Sí. Añádelos a tu proyecto desde el catálogo: lo hablamos en 15 minutos y el alcance de cada servicio queda por escrito en la propuesta."}
                 </p>
               </div>
             </div>
             <div data-fq-item={""} data-end-in={""} className={"offres-fq_item"}>
               <div role={"button"} aria-expanded={"false"} tabIndex={"0"} className={"offres-fq_q"}>
                 <div className={"offres-fq_q-text"}>
-                  {"Où l’IA intervient-elle exactement ?"}
+                  {"¿En qué interviene exactamente la IA?"}
                 </div>
                 <div className={"offres-fq_icon"}></div>
               </div>
               <div className={"offres-fq_answer"}>
                 <p className={"offres-fq_a-text"}>
-                  {"Uniquement sur la production : déclinaisons, duplications, répétitions et préparation. Les idées, les décisions et la validation restent humaines, et un journal IA détaille son usage à chaque livraison."}
+                  {"Solo en la producción: adaptaciones, duplicados, tareas repetitivas y preparación. Las ideas, las decisiones y la validación siguen siendo humanas; cada entrega incluye un registro del uso de IA."}
                 </p>
               </div>
             </div>
             <div data-fq-item={""} data-end-in={""} className={"offres-fq_item"}>
               <div role={"button"} aria-expanded={"false"} tabIndex={"0"} className={"offres-fq_q"}>
                 <div className={"offres-fq_q-text"}>
-                  {"Pourquoi Webflow ?"}
+                  {"¿Por qué Webflow?"}
                 </div>
                 <div className={"offres-fq_icon"}></div>
               </div>
               <div className={"offres-fq_answer"}>
                 <p className={"offres-fq_a-text"}>
-                  {"Parce que vous restez autonome : vous modifiez vos textes, vos pages et vos contenus sans développeur, sur un site rapide et pensé pour le SEO."}
+                  {"Porque mantienes tu autonomía: puedes editar textos, páginas y contenidos sin depender de un desarrollador, en una web rápida y pensada para el SEO."}
                 </p>
               </div>
             </div>

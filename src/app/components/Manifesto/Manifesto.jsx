@@ -5,11 +5,11 @@ export default function Manifesto() {
       <div className={"home-manifesto_sticky"}>
         <div className={"home-container"}>
           <p className={"home-manifesto_text"}>
-            {"Nous ne nous contentons pas de créer, nous donnons vie à vos "}
+            {"No nos conformamos con crear: damos vida a tus "}
             <span className={"home-manifesto_em"}>
-              {"idées."}
+              {"ideas."}
             </span>
-            {" Un seul studio pour votre marque, votre site, votre produit et vos vidéos."}
+            {" Un solo estudio para tu marca, tu web, tu producto y tus vídeos."}
           </p>
         </div>
       </div>

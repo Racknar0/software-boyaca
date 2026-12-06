@@ -5,9 +5,9 @@ export default function JokoCaseStudy() {
       <section className={"pv1-hero"}>
         <div className={"home-container"}>
           <a href={"/projets"} className={"pv1-back w-inline-block"}>
-            <img src={"/assets/6af4e88827313a861ddc6130_home-icon-arrow-left.svg"} loading={"lazy"} alt={"Flèche blanche pointant vers la gauche sur un fond sombre."} className={"pv1-back_icon"} />
+            <img src={"/assets/6af4e88827313a861ddc6130_home-icon-arrow-left.svg"} loading={"lazy"} alt={"Flecha blanca que apunta a la izquierda sobre un fondo oscuro."} className={"pv1-back_icon"} />
             <div>
-              {"Tous les projets"}
+              {"Todos los proyectos"}
             </div>
           </a>
           <div className={"pv1-hero_head"}>
@@ -16,14 +16,14 @@ export default function JokoCaseStudy() {
             </h1>
             <div className={"pv1-hero_side"}>
               <p className={"pv1-hero_lead"}>
-                {"Refonte intégrale et déploiement d’un écosystème web hybride pour JOKO."}
+                {"Rediseño integral y despliegue de un ecosistema web híbrido para JOKO."}
               </p>
               <div className={"pv1-hero_cta"}>
                 <a rel={"noopener"} target={"_blank"} href={"https://www.joko.com"} className={"home-button is-light w-inline-block"}>
                   <div className={"home-button_text"}>
-                    {"Voir le site en ligne"}
+                    {"Ver el sitio web"}
                   </div>
-                  <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                  <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra que apunta a la esquina superior derecha."} className={"home-button_icon"} />
                 </a>
               </div>
             </div>
@@ -31,7 +31,7 @@ export default function JokoCaseStudy() {
           <div className={"pv1-meta"}>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Client"}
+                {"Cliente"}
               </div>
               <div className={"pv1-meta_value"}>
                 {"Joko"}
@@ -39,7 +39,7 @@ export default function JokoCaseStudy() {
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Année"}
+                {"Año"}
               </div>
               <div className={"pv1-meta_value"}>
                 {"2025"}
@@ -47,34 +47,34 @@ export default function JokoCaseStudy() {
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Pays"}
+                {"País"}
               </div>
               <div className={"pv1-meta_value"}>
-                {"FRANCE - USA"}
+                {"FRANCIA - EE. UU."}
               </div>
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Industrie"}
+                {"Industria"}
               </div>
               <div className={"pv1-meta_value"}>
-                {"Fintech & Retail Tech"}
+                {"Tecnología financiera y comercio minorista"}
               </div>
             </div>
             <div className={"pv1-meta_item is-wide"}>
               <div className={"pv1-meta_label"}>
-                {"Expertises"}
+                {"Especialidades"}
               </div>
               <div className={"pv1-meta_list w-dyn-list"}>
                 <div role={"list"} className={"pv1-meta_items w-dyn-items"}>
                   <div role={"listitem"} className={"pv1-meta_tag w-dyn-item"}>
                     <div className={"pv1-meta_value"}>
-                      {"Figma Design"}
+                      {"Diseño en Figma"}
                     </div>
                   </div>
                   <div role={"listitem"} className={"pv1-meta_tag w-dyn-item"}>
                     <div className={"pv1-meta_value"}>
-                      {"UX UI Design"}
+                      {"Diseño UX/UI"}
                     </div>
                   </div>
                   <div role={"listitem"} className={"pv1-meta_tag w-dyn-item"}>
@@ -94,7 +94,7 @@ export default function JokoCaseStudy() {
             </div>
             <figcaption className={"pv1-cap pv1-cap"}>
               <div className={"pv1-cap_label"}>
-                {"La refonte, en mouvement"}
+                {"El rediseño, en movimiento"}
               </div>
               <div className={"pv1-cap_detail"}></div>
             </figcaption>
@@ -110,12 +110,12 @@ export default function JokoCaseStudy() {
             <div className={"pv1-side"}>
               <div className={"pv1-num"}></div>
               <div className={"pv1-label"}>
-                {"Le contexte"}
+                {"El contexto"}
               </div>
             </div>
             <div className={"pv1-main"}>
               <p className={"pv1-context"}>
-                {"JOKO s’est imposé comme l’application leader qui révolutionne le quotidien de millions d’utilisateurs grâce au cashback et au paiement fractionné. Pour soutenir leur ambition de devenir la \"Super-App\" du shopping, Askane Agency a orchestré une refonte complète de leur plateforme web."}
+                {"JOKO se ha consolidado como la aplicación líder que transforma el día a día de millones de usuarios mediante las devoluciones por compras y los pagos a plazos. Para apoyar su ambición de convertirse en la «superaplicación» de las compras, Askane Agency dirigió un rediseño completo de su plataforma web."}
               </p>
             </div>
           </div>
@@ -127,35 +127,35 @@ export default function JokoCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Le défi"}
+                    {"El reto"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
                   <div className={"pv1-rt w-richtext"}>
                     <h2>
-                      {"La mission : Le web design au service d’une %%croissance exponentielle.%%"}
+                      {"La misión: diseño web al servicio de un %%crecimiento exponencial.%%"}
                     </h2>
                     <p>
-                      {"JOKO n’est plus seulement une application de cashback, c’est un écosystème qui connecte "}
+                      {"JOKO ya no es solo una aplicación de devoluciones por compras: es un ecosistema que conecta "}
                       <strong>
-                        {"3 500 marques partenaires"}
+                        {"3500 marcas asociadas"}
                       </strong>
-                      {" à des millions d’utilisateurs. Dans le cadre de leur rebranding global, "}
+                      {" con millones de usuarios. En el marco de la renovación global de su marca, "}
                       <strong>
                         {"Askane"}
                       </strong>
-                      {" a été choisie pour piloter la refonte intégrale de leur vitrine digitale."}
+                      {" fue elegida para dirigir el rediseño integral de su presencia digital."}
                     </p>
                     <p>
-                      {"Notre mission était chirurgicale : traduire la nouvelle identité de JOKO sur le web avec une précision absolue, au pixel près. Avec plus de "}
+                      {"Nuestra misión exigía precisión: trasladar la nueva identidad de JOKO a la web con absoluta fidelidad, píxel a píxel. Con más de "}
                       <strong>
-                        {"30 itérations de maquettes sur Figma"}
+                        {"30 versiones de maquetas en Figma"}
                       </strong>
-                      {", nous avons sculpté une expérience biface. D’un côté, un univers B2C captivant pour plus de "}
+                      {", dimos forma a una experiencia con dos caras. Por un lado, un universo B2C cautivador para más de "}
                       <strong>
-                        {"500 000 visiteurs mensuels"}
+                        {"500 000 visitantes mensuales"}
                       </strong>
-                      {" ; de l’autre, une interface B2B institutionnelle et rassurante pour convaincre les plus grands noms du retail."}
+                      {"; por otro, una interfaz B2B institucional que transmite confianza para convencer a los principales nombres del comercio minorista."}
                     </p>
                   </div>
                 </div>
@@ -172,7 +172,7 @@ export default function JokoCaseStudy() {
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Le site – Version mobile"}
+                        {"El sitio: versión móvil"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -212,38 +212,38 @@ export default function JokoCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Notre réponse"}
+                    {"Nuestra respuesta"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
                   <div className={"pv1-rt w-richtext"}>
                     <h2>
-                      {"Le savoir-faire : Ce que ce projet %%démontre.%%"}
+                      {"La experiencia: lo que este proyecto %%demuestra.%%"}
                     </h2>
                     <ul>
                       <li>
                         <strong>
-                          {"Figma et Webflow"}
+                          {"Figma y Webflow"}
                         </strong>
-                        {" : un workflow optimisé pour que le design validé soit identique, au pixel près, sur le site en ligne."}
+                        {": un flujo de trabajo optimizado para que el diseño aprobado sea idéntico, píxel a píxel, al sitio publicado."}
                       </li>
                       <li>
                         <strong>
-                          {"B2B et B2C"}
+                          {"B2B y B2C"}
                         </strong>
-                        {" : une architecture d’information pensée pour deux cibles diamétralement opposées, sur un même domaine."}
+                        {": una arquitectura de información pensada para dos públicos con necesidades opuestas, dentro de un mismo dominio."}
                       </li>
                       <li>
                         <strong>
-                          {"Alignement de marque"}
+                          {"Coherencia de marca"}
                         </strong>
-                        {" : s’insérer dans un rebranding global (app et logo) tout en apportant une vraie plus-value web."}
+                        {": integrarse en la renovación global de una marca —aplicación y logotipo— aportando un valor real en la web."}
                       </li>
                       <li>
                         <strong>
-                          {"Scalabilité"}
+                          {"Escalabilidad"}
                         </strong>
-                        {" : un site conçu pour encaisser un trafic massif, sans compromis sur la fluidité."}
+                        {": un sitio diseñado para soportar un tráfico masivo sin renunciar a la fluidez."}
                       </li>
                     </ul>
                   </div>
@@ -257,22 +257,22 @@ export default function JokoCaseStudy() {
                 <div className={"pv1-cells"}>
                   <div className={"pv1-cell is-1"}>
                     <div className={"pv1-frame"}>
-                      <img src={"/assets/6af60d6894fe039f30490b07_6af60cfc1acc9eaf4f3467c3_cms-frame-2147230203.avif"} alt={"Page d'accueil JOKO : « Gagnez du temps et de l'argent »"} loading={"lazy"} className={"pv1-frame_img"} />
+                      <img src={"/assets/6af60d6894fe039f30490b07_6af60cfc1acc9eaf4f3467c3_cms-frame-2147230203.avif"} alt={"Página de inicio de JOKO: «Ahorra tiempo y dinero»"} loading={"lazy"} className={"pv1-frame_img"} />
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Accueil B2C – Desktop"}
+                        {"Inicio B2C: escritorio"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
                   </div>
                   <div className={"pv1-cell is-2"}>
                     <div className={"pv1-frame"}>
-                      <img src={"/assets/6af60d6894fe039f30490b1e_6af60cfcdab923e55b6a4793_cms-frame-2147230112.avif"} alt={"Section « Comment Joko simplifie vos achats »"} loading={"lazy"} className={"pv1-frame_img"} />
+                      <img src={"/assets/6af60d6894fe039f30490b1e_6af60cfcdab923e55b6a4793_cms-frame-2147230112.avif"} alt={"Sección «Cómo Joko simplifica tus compras»"} loading={"lazy"} className={"pv1-frame_img"} />
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Fonctionnalités – Desktop"}
+                        {"Funciones: escritorio"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -303,7 +303,7 @@ export default function JokoCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Le résultat"}
+                    {"El resultado"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
@@ -313,7 +313,7 @@ export default function JokoCaseStudy() {
                         {"+500 000"}
                       </div>
                       <p className={"pv1-fig_t"}>
-                        {"visiteurs par mois sur leur nouveau site web."}
+                        {"visitantes al mes en su nuevo sitio web."}
                       </p>
                     </div>
                     <div className={"pv1-fig"}>
@@ -321,7 +321,7 @@ export default function JokoCaseStudy() {
                         {"+3 500"}
                       </div>
                       <p className={"pv1-fig_t"}>
-                        {"marques partenaires à travers le monde entier."}
+                        {"marcas asociadas en todo el mundo."}
                       </p>
                     </div>
                   </div>
@@ -335,11 +335,11 @@ export default function JokoCaseStudy() {
                 <div className={"pv1-cells"}>
                   <div className={"pv1-cell is-1"}>
                     <div className={"pv1-frame"}>
-                      <img src={"/assets/6af60d6894fe039f30490b23_6af60cfcb9db9b98859ef704_cms-group-2147229556.avif"} alt={"Déclinaisons JOKO sur mobile et desktop"} loading={"lazy"} className={"pv1-frame_img"} />
+                      <img src={"/assets/6af60d6894fe039f30490b23_6af60cfcb9db9b98859ef704_cms-group-2147229556.avif"} alt={"Versiones de JOKO para móvil y escritorio"} loading={"lazy"} className={"pv1-frame_img"} />
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Déclinaisons – Mobile et desktop"}
+                        {"Versiones: móvil y escritorio"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -382,10 +382,10 @@ export default function JokoCaseStudy() {
             <div className={"home-container pv1-block_in"}>
               <div className={"pv1-quote"}>
                 <p className={"pv1-quote_extrait"}>
-                  {"The website looks absolutely fire, and I’d work with you again with my eyes closed."}
+                  {"El sitio web quedó espectacular y volvería a trabajar con ustedes con los ojos cerrados."}
                 </p>
                 <p className={"pv1-quote_text"}>
-                  {"There’s the extra force you bring from outside who truly felt like part of the team over the past two months 💚\nHugo, our amazing web designer and founder of Askane Agency, and William, our Webflow wizard, thank you for all your dedication and hard work.\nThe website looks absolutely fire, and I’d work with you again with my eyes closed. "}
+                  {"Ese impulso que aportan desde fuera se sintió como parte del equipo durante estos dos últimos meses 💚\nHugo, nuestro increíble diseñador web y fundador de Askane Agency, y William, nuestro experto en Webflow, gracias por su dedicación y esfuerzo.\nEl sitio web quedó espectacular y volvería a trabajar con ustedes con los ojos cerrados. "}
                 </p>
                 <div className={"pv1-quote_who"}>
                   <img src={"/assets/6965749b1ec9c014970e3cc1_Capture%20d%E2%80%99e%CC%81cran%202026-01-12%20a%CC%80%2023.24.20.png"} alt={""} loading={"lazy"} sizes={"100vw"} srcSet={"/assets/6965749b1ec9c014970e3cc1_Capture%20d%E2%80%99e%CC%81cran%202026-01-12%20a%CC%80%2023.24.20-p-500.png 500w, /assets/6965749b1ec9c014970e3cc1_Capture%20d%E2%80%99e%CC%81cran%202026-01-12%20a%CC%80%2023.24.20-p-800.png 800w, /assets/6965749b1ec9c014970e3cc1_Capture%20d%E2%80%99e%CC%81cran%202026-01-12%20a%CC%80%2023.24.20-p-1080.png 1080w, /assets/6965749b1ec9c014970e3cc1_Capture%20d%E2%80%99e%CC%81cran%202026-01-12%20a%CC%80%2023.24.20.png 1224w"} className={"pv1-quote_avatar"} />
@@ -395,7 +395,7 @@ export default function JokoCaseStudy() {
                     </div>
                     <div className={"pv1-quote_role"}>
                       <div className={"pv1-quote_poste"}>
-                        {"CMO at Joko"}
+                        {"Directora de marketing de Joko"}
                       </div>
                       <div className={"pv1-quote_sep"}>
                         {"·"}
@@ -419,26 +419,26 @@ export default function JokoCaseStudy() {
                 {"Hugo"}
               </div>
               <div className={"pv1-team_role"}>
-                {"Fondateur "}
+                {"Fundador "}
                 {"&"}
-                {" directeur de création"}
+                {" director creativo"}
               </div>
               <div className={"pv1-team_list w-richtext"}>
                 <ul role={"list"}>
                   <li>
-                    {"UX UI Design"}
+                    {"Diseño UX/UI"}
                   </li>
                   <li>
-                    {"Design web"}
+                    {"Diseño web"}
                   </li>
                   <li>
-                    {"Design mobile"}
+                    {"Diseño móvil"}
                   </li>
                   <li>
-                    {"Assets 3D (via IA)"}
+                    {"Recursos 3D (con IA)"}
                   </li>
                   <li>
-                    {"Prompting"}
+                    {"Creación de instrucciones para IA"}
                   </li>
                 </ul>
               </div>
@@ -448,23 +448,23 @@ export default function JokoCaseStudy() {
                 {"William"}
               </div>
               <div className={"pv1-team_role"}>
-                {"Designer "}
+                {"Diseñador "}
                 {"&"}
-                {" expert Webflow"}
+                {" experto en Webflow"}
               </div>
               <div className={"pv1-team_list w-richtext"}>
                 <ul role={"list"}>
                   <li>
-                    {"Refonte Web"}
+                    {"Rediseño web"}
                   </li>
                   <li>
-                    {"Intégration Webflow"}
+                    {"Integración en Webflow"}
                   </li>
                   <li>
-                    {"Responsive design"}
+                    {"Diseño adaptable"}
                   </li>
                   <li>
-                    {"Maintenance et mise à jour Web"}
+                    {"Mantenimiento y actualización web"}
                   </li>
                 </ul>
                 <p>
@@ -474,7 +474,7 @@ export default function JokoCaseStudy() {
             </div>
             <div className={"pv1-team_col is-tools"}>
               <div className={"pv1-team_name"}>
-                {"Les outils"}
+                {"Las herramientas"}
               </div>
               <div className={"pv1-team_role pv1-tools_count"}></div>
               <div className={"pv1-tools w-dyn-list"}>
@@ -518,20 +518,20 @@ export default function JokoCaseStudy() {
                 <a data-slug={"ileo"} href={"/projets/ileo"} className={"pv1-next_card w-inline-block"}>
                   <div className={"pv1-next_txt"}>
                     <div className={"pv1-next_kicker"}>
-                      {"Projet suivant"}
+                      {"Proyecto siguiente"}
                     </div>
                     <div className={"pv1-next_name"}>
                       {"iLeo"}
                     </div>
                     <p className={"pv1-next_lead"}>
-                      {"Redéfinir les standards du SIRH par le design et l'innovation web."}
+                      {"Redefinir los estándares de los sistemas de información de recursos humanos mediante el diseño y la innovación web."}
                     </p>
                     <div className={"pv1-next_cta"}>
                       <div className={"home-button is-light"}>
                         <div className={"home-button_text"}>
-                          {"Voir le projet"}
+                          {"Ver el proyecto"}
                         </div>
-                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra que apunta a la esquina superior derecha."} className={"home-button_icon"} />
                       </div>
                     </div>
                     <div className={"pv1-data pv1-next_ordre"}>
@@ -548,20 +548,20 @@ export default function JokoCaseStudy() {
                 <a data-slug={"sifflet-data"} href={"/projets/sifflet-data"} className={"pv1-next_card w-inline-block"}>
                   <div className={"pv1-next_txt"}>
                     <div className={"pv1-next_kicker"}>
-                      {"Projet suivant"}
+                      {"Proyecto siguiente"}
                     </div>
                     <div className={"pv1-next_name"}>
                       {"Sifflet %%Data%%"}
                     </div>
                     <p className={"pv1-next_lead"}>
-                      {"Refonte et accompagnement sur l’ensemble des supports de communication de Sifflet Data."}
+                      {"Rediseño y acompañamiento en todos los materiales de comunicación de Sifflet Data."}
                     </p>
                     <div className={"pv1-next_cta"}>
                       <div className={"home-button is-light"}>
                         <div className={"home-button_text"}>
-                          {"Voir le projet"}
+                          {"Ver el proyecto"}
                         </div>
-                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra que apunta a la esquina superior derecha."} className={"home-button_icon"} />
                       </div>
                     </div>
                     <div className={"pv1-data pv1-next_ordre"}>

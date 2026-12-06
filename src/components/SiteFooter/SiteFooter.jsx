@@ -1,43 +1,43 @@
 export default function SiteFooter({ home = false, page = 'project' }) {
   const sectionLinks = home
-    ? [['Projets', '#projets'], ['Offres', '#offres'], ['Méthode', '#methode'], ['Équipe', '#equipe'], ['Témoignages', '#temoignages']]
+    ? [['Proyectos', '#projets'], ['Servicios', '#offres'], ['Método', '#methode'], ['Equipo', '#equipe'], ['Opiniones', '#temoignages']]
     : page === 'projects'
-      ? [['La constellation', '#projets'], ['La liste', '#liste']]
-      : [['Le projet', '#projet'], ['Projet suivant', '#suivant']];
+      ? [['La constelación', '#projets'], ['La lista', '#liste']]
+      : [['El proyecto', '#projet'], ['Proyecto siguiente', '#suivant']];
   const globalLinks = [
-    home ? ['Tous les projets', '/projets'] : ['Accueil', '/'],
-    ['Offres et tarifs', '/offres'],
-    ['Réserver un appel', home ? '#contact' : '/#contact'],
+    home ? ['Todos los proyectos', '/projets'] : ['Inicio', '/'],
+    ['Servicios y precios', '/offres'],
+    ['Reservar una llamada', home ? '#contact' : '/#contact'],
   ];
   return (
     <footer className={"home-footer_component"}>
       <div className={"home-footer_top"}>
         <div className={"home-footer_intro"}>
           <h2 className={"home-footer_title"}>
-            {"Une idée qui traîne ?"}
+            {"¿Tienes una idea pendiente?"}
             <span className={"home-footer_title-em"}>
-              {"On la taille."}
+              {"Le damos forma."}
             </span>
           </h2>
           <p className={"home-footer_text"}>
-            {"Studio de design augmenté basé à Lille. Brand "}
-            {"&"}
-            {" web, UX et motion design pour les startups B2B."}
+            {"Estudio de diseño con IA en Lille. Identidad de marca "}
+            {"y"}
+            {" web, UX y animación para empresas emergentes B2B."}
           </p>
           <div className={"home-footer_cta"}>
             <a href={home ? "#contact" : "/#contact"} className={"home-button is-gradient w-inline-block"}>
               <div className={"home-button_text"}>
-                {"Réserver 15 minutes"}
+                {"Reservar 15 minutos"}
               </div>
               <div className={"home-button_line"}></div>
-              <img src={"/assets/6af47f8520b836dfebfa92f3_icon-arrow-white.svg"} loading={"lazy"} alt={"Flèche blanche pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+              <img src={"/assets/6af47f8520b836dfebfa92f3_icon-arrow-white.svg"} loading={"lazy"} alt={"Flecha blanca hacia la esquina superior derecha."} className={"home-button_icon"} />
             </a>
           </div>
         </div>
         <div className={"home-footer_nav"}>
           <div className={"home-footer_col"}>
             <p className={"home-footer_label"}>
-              {"Sur cette page"}
+              {"En esta página"}
             </p>
             <div className={"home-footer_links"}>
               {sectionLinks.map(([label, href]) => (
@@ -47,7 +47,7 @@ export default function SiteFooter({ home = false, page = 'project' }) {
           </div>
           <div className={"home-footer_col"}>
             <p className={"home-footer_label"}>
-              {"Aller plus loin"}
+              {"Explorar más"}
             </p>
             <div className={"home-footer_links"}>
               {globalLinks.map(([label, href]) => (
@@ -59,7 +59,7 @@ export default function SiteFooter({ home = false, page = 'project' }) {
       </div>
       <div className={"home-footer_projects"}>
         <p className={"home-footer_projects-label"}>
-          {"Nos projets"}
+          {"Nuestros proyectos"}
         </p>
         <div className={"home-footer_projects-wrap w-dyn-list"}>
           <div role={"list"} className={"home-footer_projects-list w-dyn-items"}>
@@ -136,15 +136,15 @@ export default function SiteFooter({ home = false, page = 'project' }) {
           <span>
             {"2026"}
           </span>
-          {" Askane Agency. Tous droits réservés."}
+          {" Askane Agency. Todos los derechos reservados."}
         </p>
         <div className={"home-footer_bottom-links"}>
           <a href={"/mentions-legales"} className={"home-footer_small-link"}>
-            {"Mentions légales"}
+            {"Aviso legal"}
           </a>
           <a href={home ? "#hero" : page === "projects" ? "#projets" : "#projet"} className={"home-footer_small-link w-inline-block"}>
-            {"Retour en haut"}
-            <img src={"/assets/6af47f8520b836dfebfa92f3_icon-arrow-white.svg"} loading={"lazy"} alt={"Flèche blanche pointant vers le coin supérieur droit."} className={"home-footer_top-icon"} />
+            {"Volver arriba"}
+            <img src={"/assets/6af47f8520b836dfebfa92f3_icon-arrow-white.svg"} loading={"lazy"} alt={"Flecha blanca hacia la esquina superior derecha."} className={"home-footer_top-icon"} />
           </a>
         </div>
       </div>

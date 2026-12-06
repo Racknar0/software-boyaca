@@ -2,7 +2,7 @@ import SiteRuntime from "@/components/SiteRuntime/SiteRuntime";
 import "@/styles/reference/mentions-legales.css";
 import LegalContent from "./components/LegalContent/LegalContent";
 
-export const metadata = {"title": "Mentions légales · Askane", "description": "Mentions légales du site Askane : présentation du site, conditions d’utilisation, propriété intellectuelle, gestion des données personnelles et cookies."};
+export const metadata = {"title": "Aviso legal · Askane", "description": "Aviso legal de Askane: presentación del sitio, condiciones de uso, propiedad intelectual, gestión de datos personales y cookies."};
 
 export default function Page() {
   return (

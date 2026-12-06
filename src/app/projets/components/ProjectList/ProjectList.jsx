@@ -4,7 +4,7 @@ export default function ProjectList() {
     <section id={"liste"} className={"prj-list"}>
       <div className={"home-container"}>
         <h2 className={"prj-list_title"}>
-          {"Tous les projets, en liste"}
+          {"Todos los proyectos, en una lista"}
         </h2>
         <ul role={"list"} className={"prj-list_grid"}></ul>
       </div>

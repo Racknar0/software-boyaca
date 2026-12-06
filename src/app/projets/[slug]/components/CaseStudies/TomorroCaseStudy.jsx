@@ -5,9 +5,9 @@ export default function TomorroCaseStudy() {
       <section className={"pv1-hero"}>
         <div className={"home-container"}>
           <a href={"/projets"} className={"pv1-back w-inline-block"}>
-            <img src={"/assets/6af4e88827313a861ddc6130_home-icon-arrow-left.svg"} loading={"lazy"} alt={"Flèche blanche pointant vers la gauche sur un fond sombre."} className={"pv1-back_icon"} />
+            <img src={"/assets/6af4e88827313a861ddc6130_home-icon-arrow-left.svg"} loading={"lazy"} alt={"Flecha blanca que apunta a la izquierda sobre un fondo oscuro."} className={"pv1-back_icon"} />
             <div>
-              {"Tous les projets"}
+              {"Todos los proyectos"}
             </div>
           </a>
           <div className={"pv1-hero_head"}>
@@ -16,14 +16,14 @@ export default function TomorroCaseStudy() {
             </h1>
             <div className={"pv1-hero_side"}>
               <p className={"pv1-hero_lead"}>
-                {"Créer une vidéo en motion design reprenant 3 fonctionnalités primordiales de l'outil TOMORRO"}
+                {"Crear un vídeo de animación que muestre tres funciones esenciales de TOMORRO"}
               </p>
               <div className={"pv1-hero_cta"}>
                 <a rel={"noopener"} target={"_blank"} href={"https://www.tomorro.com/"} className={"home-button is-light w-inline-block"}>
                   <div className={"home-button_text"}>
-                    {"Voir le site en ligne"}
+                    {"Ver el sitio web"}
                   </div>
-                  <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                  <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra que apunta a la esquina superior derecha."} className={"home-button_icon"} />
                 </a>
               </div>
             </div>
@@ -31,7 +31,7 @@ export default function TomorroCaseStudy() {
           <div className={"pv1-meta"}>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Client"}
+                {"Cliente"}
               </div>
               <div className={"pv1-meta_value"}>
                 {"Tomorro"}
@@ -39,7 +39,7 @@ export default function TomorroCaseStudy() {
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Année"}
+                {"Año"}
               </div>
               <div className={"pv1-meta_value"}>
                 {"2026"}
@@ -47,39 +47,39 @@ export default function TomorroCaseStudy() {
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Pays"}
+                {"País"}
               </div>
               <div className={"pv1-meta_value"}>
-                {"France"}
+                {"Francia"}
               </div>
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Industrie"}
+                {"Industria"}
               </div>
               <div className={"pv1-meta_value"}>
-                {"Legaltech"}
+                {"Tecnología jurídica"}
               </div>
             </div>
             <div className={"pv1-meta_item is-wide"}>
               <div className={"pv1-meta_label"}>
-                {"Expertises"}
+                {"Especialidades"}
               </div>
               <div className={"pv1-meta_list w-dyn-list"}>
                 <div role={"list"} className={"pv1-meta_items w-dyn-items"}>
                   <div role={"listitem"} className={"pv1-meta_tag w-dyn-item"}>
                     <div className={"pv1-meta_value"}>
-                      {"Motion Design"}
+                      {"Animación"}
                     </div>
                   </div>
                   <div role={"listitem"} className={"pv1-meta_tag w-dyn-item"}>
                     <div className={"pv1-meta_value"}>
-                      {"Figma Design"}
+                      {"Diseño en Figma"}
                     </div>
                   </div>
                   <div role={"listitem"} className={"pv1-meta_tag w-dyn-item"}>
                     <div className={"pv1-meta_value"}>
-                      {"SaaS App"}
+                      {"Aplicación SaaS"}
                     </div>
                   </div>
                 </div>
@@ -94,7 +94,7 @@ export default function TomorroCaseStudy() {
             </div>
             <figcaption className={"pv1-cap pv1-cap"}>
               <div className={"pv1-cap_label"}>
-                {"Le film"}
+                {"El vídeo"}
               </div>
               <div className={"pv1-cap_detail"}></div>
             </figcaption>
@@ -110,12 +110,12 @@ export default function TomorroCaseStudy() {
             <div className={"pv1-side"}>
               <div className={"pv1-num"}></div>
               <div className={"pv1-label"}>
-                {"Le contexte"}
+                {"El contexto"}
               </div>
             </div>
             <div className={"pv1-main"}>
               <p className={"pv1-context"}>
-                {"Tomorro est une legaltech française qui réinvente la gestion des contrats grâce à l'intelligence artificielle. Sa plateforme CLM (Contract Lifecycle Management) et son assistant IA Oro automatisent la création, la négociation, la signature et le suivi des contrats. Certifiée ISO 27001 et conforme au RGPD, Tomorro accélère les processus contractuels de plus de 2 000 entreprises comme Qonto, Nestlé ou Vinci."}
+                {"Tomorro es una empresa francesa de tecnología jurídica que reinventa la gestión de contratos mediante inteligencia artificial. Su plataforma CLM de gestión del ciclo de vida contractual y su asistente de IA Oro automatizan la creación, negociación, firma y seguimiento de los contratos. Con certificación ISO 27001 y cumplimiento del RGPD, Tomorro acelera los procesos contractuales de más de 2000 empresas como Qonto, Nestlé y Vinci."}
               </p>
             </div>
           </div>
@@ -127,35 +127,35 @@ export default function TomorroCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Le défi"}
+                    {"El reto"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
                   <div className={"pv1-rt w-richtext"}>
                     <h2>
-                      {"Le brief : Trois fonctionnalités, %%un seul film.%%"}
+                      {"El encargo: tres funciones, %%un solo vídeo.%%"}
                     </h2>
                     <p>
-                      {"Tomorro voulait montrer ce que son IA change concrètement dans la vie d’un contrat, sans transformer la démo en tutoriel. Le brief : raconter en motion design trois fonctionnalités clés de la plateforme, dans l’univers vert de la marque."}
+                      {"Tomorro quería mostrar qué cambia su IA en la vida de un contrato, sin convertir la demostración en un tutorial. El encargo: contar mediante animación tres funciones clave de la plataforma, dentro del universo verde de la marca."}
                     </p>
                     <ul>
                       <li>
                         <strong>
-                          {"Revue par l’IA"}
+                          {"Revisión mediante IA"}
                         </strong>
-                        {" : Oro repère les clauses à risque, classe ses recommandations et propose une reformulation."}
+                        {": Oro detecta las cláusulas de riesgo, clasifica sus recomendaciones y propone una nueva redacción."}
                       </li>
                       <li>
                         <strong>
-                          {"Analyse des modèles"}
+                          {"Análisis de plantillas"}
                         </strong>
-                        {" : Oro lit le document et suggère automatiquement les champs à remplir."}
+                        {": Oro lee el documento y sugiere automáticamente los campos que deben completarse."}
                       </li>
                       <li>
                         <strong>
-                          {"Assistant Oro"}
+                          {"Asistente Oro"}
                         </strong>
-                        {" : une question posée en langage naturel, une réponse en quelques secondes."}
+                        {": una pregunta en lenguaje natural y una respuesta en segundos."}
                       </li>
                     </ul>
                   </div>
@@ -173,7 +173,7 @@ export default function TomorroCaseStudy() {
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Oro, l’assistant IA – Extrait du film"}
+                        {"Oro, el asistente de IA: fragmento del vídeo"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -184,7 +184,7 @@ export default function TomorroCaseStudy() {
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"La revue par l’IA – Extrait du film"}
+                        {"La revisión mediante IA: fragmento del vídeo"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -215,7 +215,7 @@ export default function TomorroCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Notre réponse"}
+                    {"Nuestra respuesta"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
@@ -272,7 +272,7 @@ export default function TomorroCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Le résultat"}
+                    {"El resultado"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
@@ -368,17 +368,17 @@ export default function TomorroCaseStudy() {
                 {"Hugo"}
               </div>
               <div className={"pv1-team_role"}>
-                {"Fondateur "}
+                {"Fundador "}
                 {"&"}
-                {" directeur de création"}
+                {" director creativo"}
               </div>
               <div className={"pv1-team_list w-richtext"}>
                 <ul>
                   <li>
-                    {"Motion design"}
+                    {"Animación"}
                   </li>
                   <li>
-                    {"UX UI design"}
+                    {"Diseño UX/UI"}
                   </li>
                 </ul>
               </div>
@@ -388,15 +388,15 @@ export default function TomorroCaseStudy() {
                 {"William"}
               </div>
               <div className={"pv1-team_role"}>
-                {"Designer "}
+                {"Diseñador "}
                 {"&"}
-                {" expert Webflow"}
+                {" experto en Webflow"}
               </div>
               <div className={"pv1-team_list w-dyn-bind-empty w-richtext"}></div>
             </div>
             <div className={"pv1-team_col is-tools"}>
               <div className={"pv1-team_name"}>
-                {"Les outils"}
+                {"Las herramientas"}
               </div>
               <div className={"pv1-team_role pv1-tools_count"}></div>
               <div className={"pv1-tools w-dyn-list"}>
@@ -435,20 +435,20 @@ export default function TomorroCaseStudy() {
                 <a data-slug={"gigi"} href={"/projets/gigi"} className={"pv1-next_card w-inline-block"}>
                   <div className={"pv1-next_txt"}>
                     <div className={"pv1-next_kicker"}>
-                      {"Projet suivant"}
+                      {"Proyecto siguiente"}
                     </div>
                     <div className={"pv1-next_name"}>
                       {"Gigi"}
                     </div>
                     <p className={"pv1-next_lead"}>
-                      {"Propulser l'outil Gigi au sommet de la désirabilité."}
+                      {"Convertir Gigi en una herramienta irresistible."}
                     </p>
                     <div className={"pv1-next_cta"}>
                       <div className={"home-button is-light"}>
                         <div className={"home-button_text"}>
-                          {"Voir le projet"}
+                          {"Ver el proyecto"}
                         </div>
-                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra que apunta a la esquina superior derecha."} className={"home-button_icon"} />
                       </div>
                     </div>
                     <div className={"pv1-data pv1-next_ordre"}>
@@ -465,20 +465,20 @@ export default function TomorroCaseStudy() {
                 <a data-slug={"joko"} href={"/projets/joko"} className={"pv1-next_card w-inline-block"}>
                   <div className={"pv1-next_txt"}>
                     <div className={"pv1-next_kicker"}>
-                      {"Projet suivant"}
+                      {"Proyecto siguiente"}
                     </div>
                     <div className={"pv1-next_name"}>
                       {"Joko"}
                     </div>
                     <p className={"pv1-next_lead"}>
-                      {"Refonte intégrale et déploiement d’un écosystème web hybride pour JOKO."}
+                      {"Rediseño integral y despliegue de un ecosistema web híbrido para JOKO."}
                     </p>
                     <div className={"pv1-next_cta"}>
                       <div className={"home-button is-light"}>
                         <div className={"home-button_text"}>
-                          {"Voir le projet"}
+                          {"Ver el proyecto"}
                         </div>
-                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra que apunta a la esquina superior derecha."} className={"home-button_icon"} />
                       </div>
                     </div>
                     <div className={"pv1-data pv1-next_ordre"}>

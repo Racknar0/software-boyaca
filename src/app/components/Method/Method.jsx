@@ -6,18 +6,18 @@ export default function Method() {
         <div className={"home-method_layout"}>
           <div className={"home-method_head"}>
             <h2 className={"home-method_title"}>
-              {"Une "}
+              {"Una "}
               <span className={"home-method_title-em"}>
-                {"méthodo"}
+                {"metodología"}
               </span>
               <span className={"home-method_title-line"}>
-                {"aux p’tits soins"}
+                {"cuidada al detalle"}
                 {" "}
                 {"!"}
               </span>
             </h2>
             <p className={"home-method_lead"}>
-              {"Trois temps, un seul interlocuteur, et vous voyez l’avancement à chaque étape."}
+              {"Tres etapas, un solo interlocutor y avances visibles en cada paso."}
             </p>
           </div>
           <div className={"home-method_steps"}>
@@ -28,16 +28,16 @@ export default function Method() {
                     {"01"}
                   </div>
                   <h3 className={"home-method_name"}>
-                    {"D’abord on vous écoute."}
+                    {"Primero, te escuchamos."}
                   </h3>
                   <p className={"home-method_desc"}>
-                    {"Partagez vos envies, vos idées et laissez-nous construire votre vitrine sur mesure."}
+                    {"Comparte tus ideas y lo que necesitas; nosotros creamos tu escaparate a medida."}
                   </p>
                 </div>
                 <div className={"home-method_visual"}>
                   <div className={"home-method_dots"}></div>
                   <div className={"home-method_art"}>
-                    <img src={"/assets/6af4c199ddc9f9e5977b786a_methode-ecoute.svg"} loading={"lazy"} alt={"Appel découverte et brief"} className={"home-method_art-img"} />
+                    <img src={"/assets/6af4c199ddc9f9e5977b786a_methode-ecoute.svg"} loading={"lazy"} alt={"Llamada inicial y definición del proyecto"} className={"home-method_art-img"} />
                   </div>
                 </div>
               </div>
@@ -49,16 +49,16 @@ export default function Method() {
                     {"02"}
                   </div>
                   <h3 className={"home-method_name"}>
-                    {"Puis nous créons."}
+                    {"Después, creamos."}
                   </h3>
                   <p className={"home-method_desc"}>
-                    {"Nous concevons votre projet from scratch. Chaque détail compte. Patientez encore un peu…"}
+                    {"Diseñamos tu proyecto desde cero. Cada detalle cuenta. Ya queda menos…"}
                   </p>
                 </div>
                 <div className={"home-method_visual"}>
                   <div className={"home-method_dots"}></div>
                   <div className={"home-method_art"}>
-                    <img src={"/assets/6af4c1999d5806136fb7d311_methode-creation.svg"} loading={"lazy"} alt={"Maquette en cours et déclinaisons"} className={"home-method_art-img"} />
+                    <img src={"/assets/6af4c1999d5806136fb7d311_methode-creation.svg"} loading={"lazy"} alt={"Diseño en proceso y sus adaptaciones"} className={"home-method_art-img"} />
                   </div>
                 </div>
               </div>
@@ -70,16 +70,16 @@ export default function Method() {
                     {"03"}
                   </div>
                   <h3 className={"home-method_name"}>
-                    {"Enfin, vous profitez."}
+                    {"Por último, disfrutas."}
                   </h3>
                   <p className={"home-method_desc"}>
-                    {"Votre projet est terminé. Branding, webdesign, landing page… Vous n’avez plus qu’à l’exploiter."}
+                    {"Tu proyecto está listo. Identidad de marca, diseño web, página de aterrizaje… Solo queda sacarle partido."}
                   </p>
                 </div>
                 <div className={"home-method_visual"}>
                   <div className={"home-method_dots"}></div>
                   <div className={"home-method_art"}>
-                    <img src={"/assets/6af4c199e7f8ec9052d6ba78_methode-profit.svg"} loading={"lazy"} alt={"Site en ligne et visiteurs"} className={"home-method_art-img"} />
+                    <img src={"/assets/6af4c199e7f8ec9052d6ba78_methode-profit.svg"} loading={"lazy"} alt={"Sitio web publicado y visitantes"} className={"home-method_art-img"} />
                   </div>
                 </div>
               </div>
@@ -90,40 +90,40 @@ export default function Method() {
           <article className={"home-method_card is-wide"}>
             <div className={"home-method_card-inner is-wide"}>
               <h3 className={"home-method_g-title"}>
-                {"SEO technique et responsive"}
+                {"SEO técnico y diseño adaptable"}
               </h3>
               <p className={"home-method_g-text"}>
-                {"Mesuré sur Lighthouse, livré avec."}
+                {"Medido con Lighthouse e incluido en la entrega."}
               </p>
               <div className={"home-method_rings"}>
                 <div className={"home-method_ring"}>
                   <div className={"home-method_ring-gauge"}>
-                    <img src={"/assets/6af4c199e7f8ec9052d6ba99_methode-anneau.svg"} loading={"lazy"} alt={"Diagramme circulaire avec quatre segments numérotés de 1 à 4 en surbrillance, encadrés par une légende indiquant la méthode en anneau, composée de quatre étapes montrées autour du cercle."} className={"home-method_ring-track"} />
-                    <img src={"/assets/6af4c19addc9f9e5977b78dc_methode-score-98.svg"} loading={"lazy"} alt={"Cercle partiellement tracé avec un dégradé de couleur allant de l'orange au rose."} className={"home-method_ring-score"} />
+                    <img src={"/assets/6af4c199e7f8ec9052d6ba99_methode-anneau.svg"} loading={"lazy"} alt={"Diagrama circular con cuatro segmentos destacados, numerados del 1 al 4, y una leyenda que explica las cuatro etapas del método."} className={"home-method_ring-track"} />
+                    <img src={"/assets/6af4c19addc9f9e5977b78dc_methode-score-98.svg"} loading={"lazy"} alt={"Círculo parcialmente trazado con un degradado de naranja a rosa."} className={"home-method_ring-score"} />
                     <div className={"home-method_ring-value"}>
                       {"98"}
                     </div>
                   </div>
                   <div className={"home-method_ring-label"}>
-                    {"Performances"}
+                    {"Rendimiento"}
                   </div>
                 </div>
                 <div className={"home-method_ring"}>
                   <div className={"home-method_ring-gauge"}>
-                    <img src={"/assets/6af4c199e7f8ec9052d6ba99_methode-anneau.svg"} loading={"lazy"} alt={"Diagramme circulaire avec quatre segments numérotés de 1 à 4 en surbrillance, encadrés par une légende indiquant la méthode en anneau, composée de quatre étapes montrées autour du cercle."} className={"home-method_ring-track"} />
-                    <img src={"/assets/6af4c19addc9f9e5977b78f0_methode-score-95.svg"} loading={"lazy"} alt={"Cercle incomplet dégradé du orange au rose, formant un anneau ouvert."} className={"home-method_ring-score"} />
+                    <img src={"/assets/6af4c199e7f8ec9052d6ba99_methode-anneau.svg"} loading={"lazy"} alt={"Diagrama circular con cuatro segmentos destacados, numerados del 1 al 4, y una leyenda que explica las cuatro etapas del método."} className={"home-method_ring-track"} />
+                    <img src={"/assets/6af4c19addc9f9e5977b78f0_methode-score-95.svg"} loading={"lazy"} alt={"Círculo incompleto con un degradado de naranja a rosa, formando un anillo abierto."} className={"home-method_ring-score"} />
                     <div className={"home-method_ring-value"}>
                       {"95"}
                     </div>
                   </div>
                   <div className={"home-method_ring-label"}>
-                    {"Bonnes pratiques"}
+                    {"Buenas prácticas"}
                   </div>
                 </div>
                 <div className={"home-method_ring"}>
                   <div className={"home-method_ring-gauge"}>
-                    <img src={"/assets/6af4c199e7f8ec9052d6ba99_methode-anneau.svg"} loading={"lazy"} alt={"Diagramme circulaire avec quatre segments numérotés de 1 à 4 en surbrillance, encadrés par une légende indiquant la méthode en anneau, composée de quatre étapes montrées autour du cercle."} className={"home-method_ring-track"} />
-                    <img src={"/assets/6af4c19af39255c311068222_methode-score-100.svg"} loading={"lazy"} alt={"Cercle complet dégradé du orange au rose."} className={"home-method_ring-score"} />
+                    <img src={"/assets/6af4c199e7f8ec9052d6ba99_methode-anneau.svg"} loading={"lazy"} alt={"Diagrama circular con cuatro segmentos destacados, numerados del 1 al 4, y una leyenda que explica las cuatro etapas del método."} className={"home-method_ring-track"} />
+                    <img src={"/assets/6af4c19af39255c311068222_methode-score-100.svg"} loading={"lazy"} alt={"Círculo completo con un degradado de naranja a rosa."} className={"home-method_ring-score"} />
                     <div className={"home-method_ring-value"}>
                       {"100"}
                     </div>
@@ -134,14 +134,14 @@ export default function Method() {
                 </div>
                 <div className={"home-method_ring"}>
                   <div className={"home-method_ring-gauge"}>
-                    <img src={"/assets/6af4c199e7f8ec9052d6ba99_methode-anneau.svg"} loading={"lazy"} alt={"Diagramme circulaire avec quatre segments numérotés de 1 à 4 en surbrillance, encadrés par une légende indiquant la méthode en anneau, composée de quatre étapes montrées autour du cercle."} className={"home-method_ring-track"} />
-                    <img src={"/assets/6af4c19af9b0004b27674982_methode-score-97.svg"} loading={"lazy"} alt={"Cercle incomplet avec un dégradé de couleur allant de l'orange au rose sur un fond blanc."} className={"home-method_ring-score"} />
+                    <img src={"/assets/6af4c199e7f8ec9052d6ba99_methode-anneau.svg"} loading={"lazy"} alt={"Diagrama circular con cuatro segmentos destacados, numerados del 1 al 4, y una leyenda que explica las cuatro etapas del método."} className={"home-method_ring-track"} />
+                    <img src={"/assets/6af4c19af9b0004b27674982_methode-score-97.svg"} loading={"lazy"} alt={"Círculo incompleto con un degradado de naranja a rosa sobre fondo blanco."} className={"home-method_ring-score"} />
                     <div className={"home-method_ring-value"}>
                       {"97"}
                     </div>
                   </div>
                   <div className={"home-method_ring-label"}>
-                    {"Accessibilité"}
+                    {"Accesibilidad"}
                   </div>
                 </div>
               </div>
@@ -150,10 +150,10 @@ export default function Method() {
           <article className={"home-method_card is-small"}>
             <div className={"home-method_card-inner is-small"}>
               <h3 className={"home-method_g-title"}>
-                {"Retours illimités"}
+                {"Revisiones ilimitadas"}
               </h3>
               <p className={"home-method_g-text"}>
-                {"Jusqu’à pleine satisfaction. Sans coûts supplémentaires ou cachés."}
+                {"Hasta que quedes satisfecho. Sin costes adicionales ni ocultos."}
               </p>
             </div>
           </article>
@@ -165,7 +165,7 @@ export default function Method() {
                 {"%"}
               </div>
               <p className={"home-method_g-text is-tight"}>
-                {"de clients satisfaits."}
+                {"de clientes satisfechos."}
               </p>
             </div>
           </article>

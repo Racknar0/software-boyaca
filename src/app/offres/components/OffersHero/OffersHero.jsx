@@ -17,17 +17,17 @@ export default function OffersHero() {
         <div className={"offres-hero_flare is-bars"}></div>
         <div data-depth={"0.8"} className={"offres-hero_card-wrap is-laptop"}>
           <div className={"offres-hero_card is-laptop"}>
-            <img src={"/assets/6aeb4600f86e8f42c7151006_TOMORRO.avif"} loading={"lazy"} sizes={"(max-width: 767px) 144px, (max-width: 1732px) 100vw, 1732px"} srcSet={"/assets/6aeb4600f86e8f42c7151006_TOMORRO-p-500.avif 500w, /assets/6aeb4600f86e8f42c7151006_TOMORRO-p-800.avif 800w, /assets/6aeb4600f86e8f42c7151006_TOMORRO-p-1080.avif 1080w, /assets/6aeb4600f86e8f42c7151006_TOMORRO.avif 1732w"} alt={"Projet Kalibio, site web présenté sur un laptop"} className={"offres-hero_card-img"} />
+            <img src={"/assets/6aeb4600f86e8f42c7151006_TOMORRO.avif"} loading={"lazy"} sizes={"(max-width: 767px) 144px, (max-width: 1732px) 100vw, 1732px"} srcSet={"/assets/6aeb4600f86e8f42c7151006_TOMORRO-p-500.avif 500w, /assets/6aeb4600f86e8f42c7151006_TOMORRO-p-800.avif 800w, /assets/6aeb4600f86e8f42c7151006_TOMORRO-p-1080.avif 1080w, /assets/6aeb4600f86e8f42c7151006_TOMORRO.avif 1732w"} alt={"Proyecto Kalibio, sitio web mostrado en un portátil"} className={"offres-hero_card-img"} />
           </div>
         </div>
         <div data-depth={"1.3"} className={"offres-hero_card-wrap is-phone"}>
           <div className={"offres-hero_card is-phone"}>
-            <img src={"/assets/6aeb478c3ecd80d18a254b13_phone%205%20copie.avif"} loading={"lazy"} sizes={"(max-width: 767px) 120px, (max-width: 1000px) 100vw, 1000px"} srcSet={"/assets/6aeb478c3ecd80d18a254b13_phone%205%20copie-p-500.avif 500w, /assets/6aeb478c3ecd80d18a254b13_phone%205%20copie-p-800.avif 800w, /assets/6aeb478c3ecd80d18a254b13_phone%205%20copie.avif 1000w"} alt={"Projet Iléo, écrans d'application mobile"} className={"offres-hero_card-img"} />
+            <img src={"/assets/6aeb478c3ecd80d18a254b13_phone%205%20copie.avif"} loading={"lazy"} sizes={"(max-width: 767px) 120px, (max-width: 1000px) 100vw, 1000px"} srcSet={"/assets/6aeb478c3ecd80d18a254b13_phone%205%20copie-p-500.avif 500w, /assets/6aeb478c3ecd80d18a254b13_phone%205%20copie-p-800.avif 800w, /assets/6aeb478c3ecd80d18a254b13_phone%205%20copie.avif 1000w"} alt={"Proyecto iLeo, pantallas de una aplicación móvil"} className={"offres-hero_card-img"} />
           </div>
         </div>
         <div data-depth={"1.5"} className={"offres-hero_card-wrap is-post"}>
           <div className={"offres-hero_card is-post"}>
-            <img src={"/assets/6aeb4638a0b0807673f3ae23_Capture%20d%E2%80%99e%CC%81cran%202025-12-26%20a%CC%80%2014.01.16%201.avif"} loading={"lazy"} width={"100"} height={"100"} alt={"Projet Verlinghem, visuel social media"} srcSet={"/assets/6aeb4638a0b0807673f3ae23_Capture%20d%E2%80%99e%CC%81cran%202025-12-26%20a%CC%80%2014.01.16%201-p-500.avif 500w, /assets/6aeb4638a0b0807673f3ae23_Capture%20d%E2%80%99e%CC%81cran%202025-12-26%20a%CC%80%2014.01.16%201-p-800.avif 800w, /assets/6aeb4638a0b0807673f3ae23_Capture%20d%E2%80%99e%CC%81cran%202025-12-26%20a%CC%80%2014.01.16%201-p-1080.avif 1080w, /assets/6aeb4638a0b0807673f3ae23_Capture%20d%E2%80%99e%CC%81cran%202025-12-26%20a%CC%80%2014.01.16%201-p-1600.avif 1600w, /assets/6aeb4638a0b0807673f3ae23_Capture%20d%E2%80%99e%CC%81cran%202025-12-26%20a%CC%80%2014.01.16%201.avif 1782w"} sizes={"(max-width: 767px) 140px, 100px"} className={"offres-hero_card-img"} />
+            <img src={"/assets/6aeb4638a0b0807673f3ae23_Capture%20d%E2%80%99e%CC%81cran%202025-12-26%20a%CC%80%2014.01.16%201.avif"} loading={"lazy"} width={"100"} height={"100"} alt={"Proyecto Verlinghem, imagen para redes sociales"} srcSet={"/assets/6aeb4638a0b0807673f3ae23_Capture%20d%E2%80%99e%CC%81cran%202025-12-26%20a%CC%80%2014.01.16%201-p-500.avif 500w, /assets/6aeb4638a0b0807673f3ae23_Capture%20d%E2%80%99e%CC%81cran%202025-12-26%20a%CC%80%2014.01.16%201-p-800.avif 800w, /assets/6aeb4638a0b0807673f3ae23_Capture%20d%E2%80%99e%CC%81cran%202025-12-26%20a%CC%80%2014.01.16%201-p-1080.avif 1080w, /assets/6aeb4638a0b0807673f3ae23_Capture%20d%E2%80%99e%CC%81cran%202025-12-26%20a%CC%80%2014.01.16%201-p-1600.avif 1600w, /assets/6aeb4638a0b0807673f3ae23_Capture%20d%E2%80%99e%CC%81cran%202025-12-26%20a%CC%80%2014.01.16%201.avif 1782w"} sizes={"(max-width: 767px) 140px, 100px"} className={"offres-hero_card-img"} />
           </div>
         </div>
         <div className={"offres-hero_folder"}>
@@ -58,31 +58,31 @@ export default function OffersHero() {
           </div>
           <div className={"offres-hero_content"}>
             <div className={"offres-hero_eyebrow"}>
-              {"Studio de design augmenté"}
+              {"Estudio de diseño aumentado"}
             </div>
             <h1 className={"offres-hero_title"}>
               <span className={"offres-hero_line"}>
                 <span className={"offres-hero_line-inner"}>
-                  {"Votre studio design,"}
+                  {"Tu estudio de diseño,"}
                 </span>
               </span>
               <span className={"offres-hero_line"}>
                 <span className={"offres-hero_line-inner is-accent"}>
                   <span className={"span-h2-script"}>
-                    {"augmenté."}
+                    {"aumentado."}
                   </span>
                 </span>
               </span>
             </h1>
             <p className={"offres-hero_text"}>
-              {"Brand "}
-              {"&"}
-              {" web, UX et motion design pour les startups B2B. La créativité reste humaine, l’IA prend en charge la production, et rien ne sort sans notre contrôle."}
+              {"Identidad de marca "}
+              {"y"}
+              {" web, UX y animación para empresas emergentes B2B. La creatividad sigue siendo humana, la IA ayuda en la producción y nada se entrega sin nuestra revisión."}
             </p>
             <div className={"offres-hero_buttons"}>
               <a href={"#rdv"} className={"offres-hero_btn is-primary w-inline-block"}>
                 <div>
-                  {"Réserver 15 minutes"}
+                  {"Reservar 15 minutos"}
                 </div>
                 <div className={"offres-hero_btn-sep"}></div>
                 <div className={"offres-hero_btn-icon w-embed"}>
@@ -93,7 +93,7 @@ export default function OffersHero() {
               </a>
               <a href={"#services"} className={"offres-hero_btn is-secondary w-inline-block"}>
                 <div>
-                  {"Voir les services"}
+                  {"Ver los servicios"}
                 </div>
                 <div className={"offres-hero_btn-sep is-dark"}></div>
                 <div className={"offres-hero_btn-icon w-embed"}>
@@ -107,7 +107,7 @@ export default function OffersHero() {
         </div>
         <div data-depth={"0.9"} className={"offres-hero_card-wrap is-dashboard"}>
           <div className={"offres-hero_card is-dashboard"}>
-            <img src={"/assets/6aeb46e4ad6169844acbce7e_Capture%20d%E2%80%99e%CC%81cran%202026-11-04%20a%CC%80%2015.53.14.avif"} loading={"lazy"} sizes={"(max-width: 767px) 124px, (max-width: 1636px) 100vw, 1636px"} srcSet={"/assets/6aeb46e4ad6169844acbce7e_Capture%20d%E2%80%99e%CC%81cran%202026-11-04%20a%CC%80%2015.53.14-p-500.avif 500w, /assets/6aeb46e4ad6169844acbce7e_Capture%20d%E2%80%99e%CC%81cran%202026-11-04%20a%CC%80%2015.53.14-p-800.avif 800w, /assets/6aeb46e4ad6169844acbce7e_Capture%20d%E2%80%99e%CC%81cran%202026-11-04%20a%CC%80%2015.53.14-p-1080.avif 1080w, /assets/6aeb46e4ad6169844acbce7e_Capture%20d%E2%80%99e%CC%81cran%202026-11-04%20a%CC%80%2015.53.14-p-1600.avif 1600w, /assets/6aeb46e4ad6169844acbce7e_Capture%20d%E2%80%99e%CC%81cran%202026-11-04%20a%CC%80%2015.53.14.avif 1636w"} alt={"Projet SupplyOS, interface dashboard"} className={"offres-hero_card-img"} />
+            <img src={"/assets/6aeb46e4ad6169844acbce7e_Capture%20d%E2%80%99e%CC%81cran%202026-11-04%20a%CC%80%2015.53.14.avif"} loading={"lazy"} sizes={"(max-width: 767px) 124px, (max-width: 1636px) 100vw, 1636px"} srcSet={"/assets/6aeb46e4ad6169844acbce7e_Capture%20d%E2%80%99e%CC%81cran%202026-11-04%20a%CC%80%2015.53.14-p-500.avif 500w, /assets/6aeb46e4ad6169844acbce7e_Capture%20d%E2%80%99e%CC%81cran%202026-11-04%20a%CC%80%2015.53.14-p-800.avif 800w, /assets/6aeb46e4ad6169844acbce7e_Capture%20d%E2%80%99e%CC%81cran%202026-11-04%20a%CC%80%2015.53.14-p-1080.avif 1080w, /assets/6aeb46e4ad6169844acbce7e_Capture%20d%E2%80%99e%CC%81cran%202026-11-04%20a%CC%80%2015.53.14-p-1600.avif 1600w, /assets/6aeb46e4ad6169844acbce7e_Capture%20d%E2%80%99e%CC%81cran%202026-11-04%20a%CC%80%2015.53.14.avif 1636w"} alt={"Proyecto SupplyOS, interfaz de panel de control"} className={"offres-hero_card-img"} />
           </div>
         </div>
       </div>

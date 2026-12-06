@@ -7,42 +7,42 @@ export default function ServiceCatalog() {
         <div className={"offres-mk_halo"}></div>
         <div className={"offres-mk_header"}>
           <div data-mk-in={""} className={"offres-mk_eyebrow"}>
-            {"Services à la carte"}
+            {"Servicios a la carta"}
           </div>
           <h2 className={"offres-mk_title"}>
             <span className={"offres-mk_line"}>
               <span data-mk-in={""} className={"offres-mk_line-inner"}>
-                {"Choisissez vos services."}
+                {"Elige tus servicios."}
               </span>
             </span>
             <span className={"offres-mk_line"}>
               <span data-mk-in={""} className={"offres-mk_line-inner is-accent"}>
                 <span className={"offres-mk_accent"}>
                   <span className={"span-h2-script"}>
-                    {"Composez"}
+                    {"Prepara"}
                   </span>
                 </span>
-                {"votre brief."}
+                {"tu proyecto."}
               </span>
             </span>
           </h2>
           <p data-mk-in={""} className={"offres-mk_subtitle"}>
-            {"Chaque service a un prix de départ, un délai et un périmètre clairs. Ajoutez-en un ou plusieurs à votre brief, on en parle en 15 minutes."}
+            {"Cada servicio tiene un precio inicial, un plazo y un alcance claros. Añade uno o varios a tu proyecto y lo hablamos en 15 minutos."}
           </p>
         </div>
         <div data-mk-in={""} className={"offres-mk_filters"}>
           <div className={"offres-mk_tab-pill"}></div>
           <div data-mk-filter={"all"} tabIndex={"0"} role={"button"} className={"offres-mk_tab is-active"}>
-            {"Tous les services"}
+            {"Todos los servicios"}
           </div>
           <div data-mk-filter={"lancer"} tabIndex={"0"} role={"button"} className={"offres-mk_tab"}>
-            {"Lancer"}
+            {"Lanzar"}
           </div>
           <div data-mk-filter={"construire"} tabIndex={"0"} role={"button"} className={"offres-mk_tab"}>
-            {"Construire"}
+            {"Construir"}
           </div>
           <div data-mk-filter={"continu"} tabIndex={"0"} role={"button"} className={"offres-mk_tab"}>
-            {"Produire en continu"}
+            {"Crear continuamente"}
           </div>
         </div>
         <div className={"offres-mk_grid"}>
@@ -57,40 +57,40 @@ export default function ServiceCatalog() {
                 <div className={"offres-mk_top"}>
                   <div className={"offres-mk_meta"}>
                     <div className={"offres-mk_cat is-lancer"}>
-                      {"Lancer"}
+                      {"Lanzar"}
                     </div>
                     <div className={"offres-mk_duration"}>
-                      {"2 jours"}
+                      {"2 días"}
                     </div>
                   </div>
                   <h3 className={"offres-mk_card-title"}>
-                    {"Landing page"}
+                    {"Página de aterrizaje"}
                   </h3>
                   <p className={"offres-mk_desc"}>
-                    {"Une page qui convertit : structure, wording, design, intégration Webflow et mise en ligne."}
+                    {"Una página que convierte: estructura, textos, diseño, integración en Webflow y publicación."}
                   </p>
                 </div>
                 <div className={"offres-mk_bottom"}>
                   <div className={"offres-mk_price-block"}>
                     <div className={"offres-mk_from"}>
-                      {"à partir de"}
+                      {"desde"}
                     </div>
                     <div className={"offres-mk_amount"}>
                       <div className={"offres-mk_price"}>
                         {"1 900 €"}
                       </div>
                       <div className={"offres-mk_suffix"}>
-                        {"HT"}
+                        {"Sin IVA"}
                       </div>
                     </div>
                   </div>
                   <div className={"offres-mk_actions"}>
                     <div data-mk-add={""} tabIndex={"0"} role={"button"} className={"offres-mk_add"}>
-                      {"+ Ajouter"}
+                      {"+ Añadir"}
                     </div>
                     <a href={"#rdv"} className={"offres-mk_book w-inline-block"}>
                       <div>
-                        {"Réserver"}
+                        {"Reservar"}
                       </div>
                       <div className={"offres-mk_sep"}></div>
                       <div className={"offres-mk_icon"}></div>
@@ -109,40 +109,40 @@ export default function ServiceCatalog() {
                 <div className={"offres-mk_top"}>
                   <div className={"offres-mk_meta"}>
                     <div className={"offres-mk_cat is-lancer"}>
-                      {"Lancer"}
+                      {"Lanzar"}
                     </div>
                     <div className={"offres-mk_duration"}>
-                      {"6 jours"}
+                      {"6 días"}
                     </div>
                   </div>
                   <h3 className={"offres-mk_card-title"}>
-                    {"Motion design - Launch product"}
+                    {"Animación - Lanzamiento de producto"}
                   </h3>
                   <p className={"offres-mk_desc is-wide"}>
-                    {"Un motion design qui explique votre produit en 30 secondes. Lancement, mise à jour, nouvelle fonctionnalité... Faites vivre votre produit, SaaS ou App à travers un une vidéo dynamique et entièrement sur-mesure, créée sur After Effect à partir de vos maquettes Figma. Script, animation, son, déclinée en 16:9, 1:1 et 9:16."}
+                    {"Una animación que explica tu producto en 30 segundos. Lanzamientos, actualizaciones, nuevas funciones… Da vida a tu producto, SaaS o aplicación con un vídeo dinámico y totalmente a medida, creado en After Effects a partir de tus diseños en Figma. Guion, animación y sonido, adaptados a 16:9, 1:1 y 9:16."}
                   </p>
                 </div>
                 <div className={"offres-mk_bottom is-wide"}>
                   <div className={"offres-mk_price-block"}>
                     <div className={"offres-mk_from"}>
-                      {"à partir de"}
+                      {"desde"}
                     </div>
                     <div className={"offres-mk_amount"}>
                       <div className={"offres-mk_price"}>
                         {"3 200 €"}
                       </div>
                       <div className={"offres-mk_suffix"}>
-                        {"HT"}
+                        {"Sin IVA"}
                       </div>
                     </div>
                   </div>
                   <div className={"offres-mk_actions"}>
                     <div data-mk-add={""} tabIndex={"0"} role={"button"} className={"offres-mk_add is-wide"}>
-                      {"+ Ajouter"}
+                      {"+ Añadir"}
                     </div>
                     <a href={"#rdv"} className={"offres-mk_book is-wide w-inline-block"}>
                       <div>
-                        {"Réserver"}
+                        {"Reservar"}
                       </div>
                       <div className={"offres-mk_sep"}></div>
                       <div className={"offres-mk_icon"}></div>
@@ -163,40 +163,40 @@ export default function ServiceCatalog() {
                 <div className={"offres-mk_top"}>
                   <div className={"offres-mk_meta"}>
                     <div className={"offres-mk_cat is-cat-build"}>
-                      {"Construire"}
+                      {"Construir"}
                     </div>
                     <div className={"offres-mk_duration"}>
-                      {"4 à 6 semaines"}
+                      {"4 a 6 semanas"}
                     </div>
                   </div>
                   <h3 className={"offres-mk_card-title"}>
-                    {"Branding"}
+                    {"Identidad de marca"}
                   </h3>
                   <p className={"offres-mk_desc"}>
-                    {"Identité, logo, couleurs, typographies et charte. La base de tout le reste. "}
+                    {"Identidad, logotipo, colores, tipografías y manual de marca. La base de todo lo demás. "}
                   </p>
                 </div>
                 <div className={"offres-mk_bottom"}>
                   <div className={"offres-mk_price-block"}>
                     <div className={"offres-mk_from"}>
-                      {"à partir de"}
+                      {"desde"}
                     </div>
                     <div className={"offres-mk_amount"}>
                       <div className={"offres-mk_price"}>
                         {"2 200 €"}
                       </div>
                       <div className={"offres-mk_suffix"}>
-                        {"HT"}
+                        {"Sin IVA"}
                       </div>
                     </div>
                   </div>
                   <div className={"offres-mk_actions"}>
                     <div data-mk-add={""} tabIndex={"0"} role={"button"} className={"offres-mk_add"}>
-                      {"+ Ajouter"}
+                      {"+ Añadir"}
                     </div>
                     <a href={"#rdv"} className={"offres-mk_book w-inline-block"}>
                       <div>
-                        {"Réserver"}
+                        {"Reservar"}
                       </div>
                       <div className={"offres-mk_sep"}></div>
                       <div className={"offres-mk_icon"}></div>
@@ -215,40 +215,40 @@ export default function ServiceCatalog() {
                 <div className={"offres-mk_top"}>
                   <div className={"offres-mk_meta"}>
                     <div className={"offres-mk_cat is-cat-build"}>
-                      {"Construire"}
+                      {"Construir"}
                     </div>
                     <div className={"offres-mk_duration"}>
-                      {"4 à 6 semaines"}
+                      {"4 a 6 semanas"}
                     </div>
                   </div>
                   <h3 className={"offres-mk_card-title"}>
-                    {"Website"}
+                    {"Sitio web"}
                   </h3>
                   <p className={"offres-mk_desc"}>
-                    {"Site vitrine sur mesure sous Webflow : accueil et 4 pages, SEO, et vous restez autonome."}
+                    {"Web corporativa a medida en Webflow: inicio y 4 páginas, SEO y autonomía para gestionarla."}
                   </p>
                 </div>
                 <div className={"offres-mk_bottom"}>
                   <div className={"offres-mk_price-block"}>
                     <div className={"offres-mk_from"}>
-                      {"à partir de"}
+                      {"desde"}
                     </div>
                     <div className={"offres-mk_amount"}>
                       <div className={"offres-mk_price"}>
                         {"3 800 €"}
                       </div>
                       <div className={"offres-mk_suffix"}>
-                        {"HT"}
+                        {"Sin IVA"}
                       </div>
                     </div>
                   </div>
                   <div className={"offres-mk_actions"}>
                     <div data-mk-add={""} tabIndex={"0"} role={"button"} className={"offres-mk_add"}>
-                      {"+ Ajouter"}
+                      {"+ Añadir"}
                     </div>
                     <a href={"#rdv"} className={"offres-mk_book w-inline-block"}>
                       <div>
-                        {"Réserver"}
+                        {"Reservar"}
                       </div>
                       <div className={"offres-mk_sep"}></div>
                       <div className={"offres-mk_icon"}></div>
@@ -267,40 +267,40 @@ export default function ServiceCatalog() {
                 <div className={"offres-mk_top"}>
                   <div className={"offres-mk_meta"}>
                     <div className={"offres-mk_cat is-cat-build"}>
-                      {"Construire"}
+                      {"Construir"}
                     </div>
                     <div className={"offres-mk_duration"}>
-                      {"3 à 8 semaines"}
+                      {"3 a 8 semanas"}
                     </div>
                   </div>
                   <h3 className={"offres-mk_card-title"}>
-                    {"UX Product"}
+                    {"Diseño UX de producto"}
                   </h3>
                   <p className={"offres-mk_desc"}>
-                    {"Parcours, dashboards et design system : des interfaces SaaS que vos utilisateurs comprennent du premier coup (parcours de 20 à 30 écrans)."}
+                    {"Flujos, paneles de control y sistema de diseño: interfaces SaaS que tus usuarios entienden a la primera, con recorridos de 20 a 30 pantallas."}
                   </p>
                 </div>
                 <div className={"offres-mk_bottom"}>
                   <div className={"offres-mk_price-block"}>
                     <div className={"offres-mk_from"}>
-                      {"à partir de"}
+                      {"desde"}
                     </div>
                     <div className={"offres-mk_amount"}>
                       <div className={"offres-mk_price"}>
                         {"6 300 €"}
                       </div>
                       <div className={"offres-mk_suffix"}>
-                        {"HT"}
+                        {"Sin IVA"}
                       </div>
                     </div>
                   </div>
                   <div className={"offres-mk_actions"}>
                     <div data-mk-add={""} tabIndex={"0"} role={"button"} className={"offres-mk_add"}>
-                      {"+ Ajouter"}
+                      {"+ Añadir"}
                     </div>
                     <a href={"#rdv"} className={"offres-mk_book w-inline-block"}>
                       <div>
-                        {"Réserver"}
+                        {"Reservar"}
                       </div>
                       <div className={"offres-mk_sep"}></div>
                       <div className={"offres-mk_icon"}></div>
@@ -321,42 +321,42 @@ export default function ServiceCatalog() {
                 <div className={"offres-mk_top"}>
                   <div className={"offres-mk_meta"}>
                     <div className={"offres-mk_cat is-cat-run"}>
-                      {"Produire en continu"}
+                      {"Crear continuamente"}
                     </div>
                     <div className={"offres-mk_duration"}>
-                      {"25h/mois"}
+                      {"25 h/mes"}
                     </div>
                   </div>
                   <h3 className={"offres-mk_card-title"}>
-                    {"Studio design"}
+                    {"Estudio de diseño"}
                   </h3>
                   <p className={"offres-mk_desc is-wide"}>
-                    {"Un accompagnement forfaitaire de 25h réparties sur le mois. Aucun engagement particulier, Askane vous aide dans la création de visuels sur-mesure et chartés. "}
+                    {"Un servicio de 25 horas distribuidas durante el mes. Sin permanencia: Askane te ayuda a crear imágenes a medida y coherentes con tu marca. "}
                     <br />
-                    {"Social media et contenus, posts, carrousels, motion courts, newsletters ou encore prints, produits chaque mois à vos couleurs."}
+                    {"Redes sociales y contenidos, publicaciones, carruseles, animaciones cortas, boletines y piezas impresas, creados cada mes con tu identidad."}
                   </p>
                 </div>
                 <div className={"offres-mk_bottom is-wide"}>
                   <div className={"offres-mk_price-block"}>
                     <div className={"offres-mk_from"}>
-                      {"à partir de"}
+                      {"desde"}
                     </div>
                     <div className={"offres-mk_amount"}>
                       <div className={"offres-mk_price"}>
                         {"1 900 €"}
                       </div>
                       <div className={"offres-mk_suffix"}>
-                        {"HT / mois"}
+                        {"Sin IVA / mes"}
                       </div>
                     </div>
                   </div>
                   <div className={"offres-mk_actions"}>
                     <div data-mk-add={""} tabIndex={"0"} role={"button"} className={"offres-mk_add is-wide"}>
-                      {"+ Ajouter"}
+                      {"+ Añadir"}
                     </div>
                     <a href={"#rdv"} className={"offres-mk_book is-wide w-inline-block"}>
                       <div>
-                        {"Réserver"}
+                        {"Reservar"}
                       </div>
                       <div className={"offres-mk_sep"}></div>
                       <div className={"offres-mk_icon"}></div>
@@ -375,40 +375,40 @@ export default function ServiceCatalog() {
                 <div className={"offres-mk_top"}>
                   <div className={"offres-mk_meta"}>
                     <div className={"offres-mk_cat is-cat-run"}>
-                      {"Produire en continu"}
+                      {"Crear continuamente"}
                     </div>
                     <div className={"offres-mk_duration"}>
-                      {"3 jours minimum/mois"}
+                      {"3 días mínimo/mes"}
                     </div>
                   </div>
                   <h3 className={"offres-mk_card-title"}>
-                    {"1-day"}
+                    {"1 día"}
                   </h3>
                   <p className={"offres-mk_desc"}>
-                    {"Une journée entière de l’équipe Askane sur vos priorités du moment. Vous réservez vos jours, on s’adapte."}
+                    {"Un día completo del equipo Askane dedicado a tus prioridades. Reserva tus días y nos adaptamos."}
                   </p>
                 </div>
                 <div className={"offres-mk_bottom"}>
                   <div className={"offres-mk_price-block"}>
                     <div className={"offres-mk_from"}>
-                      {"à partir de"}
+                      {"desde"}
                     </div>
                     <div className={"offres-mk_amount"}>
                       <div className={"offres-mk_price"}>
                         {"690 €"}
                       </div>
                       <div className={"offres-mk_suffix"}>
-                        {"HT / jour"}
+                        {"Sin IVA / día"}
                       </div>
                     </div>
                   </div>
                   <div className={"offres-mk_actions"}>
                     <div data-mk-add={""} tabIndex={"0"} role={"button"} className={"offres-mk_add"}>
-                      {"+ Ajouter"}
+                      {"+ Añadir"}
                     </div>
                     <a href={"#rdv"} className={"offres-mk_book w-inline-block"}>
                       <div>
-                        {"Réserver"}
+                        {"Reservar"}
                       </div>
                       <div className={"offres-mk_sep"}></div>
                       <div className={"offres-mk_icon"}></div>
@@ -420,32 +420,32 @@ export default function ServiceCatalog() {
           </div>
         </div>
         <p data-mk-in={""} className={"offres-mk_note"}>
-          {"Prix de départ hors taxes. Le périmètre exact est écrit dans la proposition, avant de commencer."}
+          {"Precios iniciales sin IVA. El alcance exacto queda por escrito en la propuesta antes de empezar."}
         </p>
       </div>
       <div data-mk-brief={""} className={"offres-mk_brief"}>
         <div className={"offres-mk_brief-left"}>
           <div className={"offres-mk_brief-title"}>
-            {"Mon brief"}
+            {"Mi proyecto"}
           </div>
           <div data-mk-chips={""} className={"offres-mk_chips"}>
             <div data-mk-empty={""} className={"offres-mk_brief-empty"}>
-              {"Ajoutez un ou plusieurs services"}
+              {"Añade uno o varios servicios"}
             </div>
           </div>
         </div>
         <div className={"offres-mk_brief-right"}>
           <div className={"offres-mk_total"}>
             <div className={"offres-mk_total-label"}>
-              {"Estimation de départ"}
+              {"Estimación inicial"}
             </div>
             <div data-mk-total={""} className={"offres-mk_total-value"}>
-              {"0 € HT"}
+              {"0 € sin IVA"}
             </div>
           </div>
           <a href={"#rdv"} className={"offres-mk_brief-cta w-inline-block"}>
             <div>
-              {"En parler en 15 minutes"}
+              {"Lo hablamos en 15 minutos"}
             </div>
             <div className={"offres-mk_sep is-brief"}></div>
             <div className={"offres-mk_icon is-brief"}></div>

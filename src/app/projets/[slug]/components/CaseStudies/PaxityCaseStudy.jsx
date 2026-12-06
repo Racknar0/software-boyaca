@@ -5,9 +5,9 @@ export default function PaxityCaseStudy() {
       <section className={"pv1-hero"}>
         <div className={"home-container"}>
           <a href={"/projets"} className={"pv1-back w-inline-block"}>
-            <img src={"/assets/6af4e88827313a861ddc6130_home-icon-arrow-left.svg"} loading={"lazy"} alt={"Flèche blanche pointant vers la gauche sur un fond sombre."} className={"pv1-back_icon"} />
+            <img src={"/assets/6af4e88827313a861ddc6130_home-icon-arrow-left.svg"} loading={"lazy"} alt={"Flecha blanca que apunta a la izquierda sobre un fondo oscuro."} className={"pv1-back_icon"} />
             <div>
-              {"Tous les projets"}
+              {"Todos los proyectos"}
             </div>
           </a>
           <div className={"pv1-hero_head"}>
@@ -16,14 +16,14 @@ export default function PaxityCaseStudy() {
             </h1>
             <div className={"pv1-hero_side"}>
               <p className={"pv1-hero_lead"}>
-                {"Construire une interface en un outil de protection citoyenne."}
+                {"Convertir una interfaz en una herramienta de protección ciudadana."}
               </p>
               <div className={"pv1-hero_cta"}>
                 <a rel={"noopener"} target={"_blank"} href={"https://www.paxity.eu/home"} className={"home-button is-light w-inline-block"}>
                   <div className={"home-button_text"}>
-                    {"Voir le site en ligne"}
+                    {"Ver el sitio web"}
                   </div>
-                  <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                  <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra que apunta a la esquina superior derecha."} className={"home-button_icon"} />
                 </a>
               </div>
             </div>
@@ -31,7 +31,7 @@ export default function PaxityCaseStudy() {
           <div className={"pv1-meta"}>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Client"}
+                {"Cliente"}
               </div>
               <div className={"pv1-meta_value"}>
                 {"Paxity"}
@@ -39,7 +39,7 @@ export default function PaxityCaseStudy() {
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Année"}
+                {"Año"}
               </div>
               <div className={"pv1-meta_value"}>
                 {"2023"}
@@ -47,39 +47,39 @@ export default function PaxityCaseStudy() {
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Pays"}
+                {"País"}
               </div>
               <div className={"pv1-meta_value"}>
-                {"FRANCE"}
+                {"FRANCIA"}
               </div>
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Industrie"}
+                {"Industria"}
               </div>
               <div className={"pv1-meta_value"}>
-                {"Safety Tech"}
+                {"Tecnología para la seguridad"}
               </div>
             </div>
             <div className={"pv1-meta_item is-wide"}>
               <div className={"pv1-meta_label"}>
-                {"Expertises"}
+                {"Especialidades"}
               </div>
               <div className={"pv1-meta_list w-dyn-list"}>
                 <div role={"list"} className={"pv1-meta_items w-dyn-items"}>
                   <div role={"listitem"} className={"pv1-meta_tag w-dyn-item"}>
                     <div className={"pv1-meta_value"}>
-                      {"UX UI Design"}
+                      {"Diseño UX/UI"}
                     </div>
                   </div>
                   <div role={"listitem"} className={"pv1-meta_tag w-dyn-item"}>
                     <div className={"pv1-meta_value"}>
-                      {"SaaS App"}
+                      {"Aplicación SaaS"}
                     </div>
                   </div>
                   <div role={"listitem"} className={"pv1-meta_tag w-dyn-item"}>
                     <div className={"pv1-meta_value"}>
-                      {"Figma Design"}
+                      {"Diseño en Figma"}
                     </div>
                   </div>
                 </div>
@@ -94,7 +94,7 @@ export default function PaxityCaseStudy() {
             </div>
             <figcaption className={"pv1-cap pv1-cap"}>
               <div className={"pv1-cap_label"}>
-                {"L’application · Parcours de signalement"}
+                {"La aplicación · Recorrido para enviar un aviso"}
               </div>
               <div className={"pv1-cap_detail"}></div>
             </figcaption>
@@ -108,12 +108,12 @@ export default function PaxityCaseStudy() {
             <div className={"pv1-side"}>
               <div className={"pv1-num"}></div>
               <div className={"pv1-label"}>
-                {"Le contexte"}
+                {"El contexto"}
               </div>
             </div>
             <div className={"pv1-main"}>
               <p className={"pv1-context"}>
-                {"Paxity redéfinit la sécurité de proximité. En concevant un écosystème visuel fondé sur l'accessibilité universelle, Askane Agency a créé bien plus qu'une application : un outil d'assistance publique capable de sauver des vies grâce à un design d'une précision chirurgicale."}
+                {"Paxity redefine la seguridad de proximidad. Al diseñar un ecosistema visual basado en la accesibilidad universal, Askane Agency creó mucho más que una aplicación: una herramienta de asistencia pública capaz de salvar vidas gracias a un diseño de gran precisión."}
               </p>
             </div>
           </div>
@@ -125,35 +125,35 @@ export default function PaxityCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Le défi"}
+                    {"El reto"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
                   <div className={"pv1-rt w-richtext"}>
                     <h2>
-                      {"Le défi : L’accessibilité %%sans compromis.%%"}
+                      {"El reto: accesibilidad %%sin concesiones.%%"}
                     </h2>
                     <p>
-                      {"Répondre à la règle du « 8 à 80 ans » : l’application doit être utilisable par un enfant en situation de stress comme par une personne âgée peu familière des codes digitaux."}
+                      {"Responder a la regla de los «8 a 80 años»: la aplicación debe poder utilizarla tanto un niño en una situación de estrés como una persona mayor poco familiarizada con el entorno digital."}
                     </p>
                     <ul>
                       <li>
                         <strong>
-                          {"Zéro friction"}
+                          {"Sin complicaciones"}
                         </strong>
-                        {" : réduire au minimum le nombre de clics pour déclencher un signalement."}
+                        {": reducir al mínimo los clics necesarios para enviar un aviso."}
                       </li>
                       <li>
                         <strong>
-                          {"Inclusivité totale"}
+                          {"Inclusión total"}
                         </strong>
-                        {" : respecter les normes d’accessibilité les plus strictes (contrastes, typographies, zones de clic)."}
+                        {": respetar los estándares de accesibilidad más exigentes en contraste, tipografía y zonas de interacción."}
                       </li>
                       <li>
                         <strong>
-                          {"Réaction immédiate"}
+                          {"Respuesta inmediata"}
                         </strong>
-                        {" : une architecture visuelle qui guide sans ambiguïté, même en état de panique."}
+                        {": una arquitectura visual que guía con claridad, incluso en una situación de pánico."}
                       </li>
                     </ul>
                   </div>
@@ -167,11 +167,11 @@ export default function PaxityCaseStudy() {
                 <div className={"pv1-cells"}>
                   <div className={"pv1-cell is-1"}>
                     <div className={"pv1-frame"}>
-                      <img src={"/assets/6af60d6994fe039f30490bbc_6af60d079b7e1d444623e28e_cms-paxity-3.avif"} alt={"Trois écrans Paxity : accueil, signalement, conversation"} loading={"lazy"} className={"pv1-frame_img"} />
+                      <img src={"/assets/6af60d6994fe039f30490bbc_6af60d079b7e1d444623e28e_cms-paxity-3.avif"} alt={"Tres pantallas de Paxity: inicio, aviso y conversación"} loading={"lazy"} className={"pv1-frame_img"} />
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Signaler – En trois écrans"}
+                        {"Enviar un aviso: en tres pantallas"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -211,41 +211,41 @@ export default function PaxityCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Notre réponse"}
+                    {"Nuestra respuesta"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
                   <div className={"pv1-rt w-richtext"}>
                     <h2>
-                      {"Notre réponse : L’ergonomie %%de l’urgence.%%"}
+                      {"Nuestra respuesta: la ergonomía %%de la urgencia.%%"}
                     </h2>
                     <p>
-                      {"Des parcours repensés pour une rapidité d’exécution absolue, et un design system robuste entre l’application mobile et l’interface web."}
+                      {"Recorridos rediseñados para actuar con la máxima rapidez y un sistema de diseño sólido entre la aplicación móvil y la interfaz web."}
                     </p>
                     <ul>
                       <li>
                         <strong>
-                          {"Hiérarchie cognitive"}
+                          {"Jerarquía cognitiva"}
                         </strong>
-                        {" : les actions prioritaires mises en avant grâce à un code couleur instinctif."}
+                        {": destacar las acciones prioritarias mediante un código de colores intuitivo."}
                       </li>
                       <li>
                         <strong>
-                          {"Navigation simplifiée"}
+                          {"Navegación simplificada"}
                         </strong>
-                        {" : tout le superflu supprimé, pour se concentrer sur le signalement et la géolocalisation."}
+                        {": eliminar lo innecesario para centrarse en el aviso y la geolocalización."}
                       </li>
                       <li>
                         <strong>
-                          {"Composants scalables"}
+                          {"Componentes escalables"}
                         </strong>
-                        {" : des éléments réutilisables pour accélérer les futurs développements."}
+                        {": elementos reutilizables para acelerar los desarrollos futuros."}
                       </li>
                       <li>
                         <strong>
-                          {"Adaptabilité desktop"}
+                          {"Adaptación al escritorio"}
                         </strong>
-                        {" : une interface web claire pour que les autorités réagissent avec précision."}
+                        {": una interfaz web clara para que las autoridades respondan con precisión."}
                       </li>
                     </ul>
                   </div>
@@ -259,22 +259,22 @@ export default function PaxityCaseStudy() {
                 <div className={"pv1-cells"}>
                   <div className={"pv1-cell is-1"}>
                     <div className={"pv1-frame"}>
-                      <img src={"/assets/6825bdb9d23853cbbeda1026_Frame%2042898.avif"} alt={"Conversation d'urgence dans l'application Paxity"} loading={"lazy"} sizes={"100vw"} srcSet={"/assets/6825bdb9d23853cbbeda1026_Frame%2042898-p-500.avif 500w, /assets/6825bdb9d23853cbbeda1026_Frame%2042898.avif 1280w"} className={"pv1-frame_img"} />
+                      <img src={"/assets/6825bdb9d23853cbbeda1026_Frame%2042898.avif"} alt={"Conversación de emergencia en la aplicación Paxity"} loading={"lazy"} sizes={"100vw"} srcSet={"/assets/6825bdb9d23853cbbeda1026_Frame%2042898-p-500.avif 500w, /assets/6825bdb9d23853cbbeda1026_Frame%2042898.avif 1280w"} className={"pv1-frame_img"} />
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Conversation d’urgence – Mobile"}
+                        {"Conversación de emergencia: móvil"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
                   </div>
                   <div className={"pv1-cell is-2"}>
                     <div className={"pv1-frame"}>
-                      <img src={"/assets/6af60d6994fe039f30490bbf_6af60cb2e06949ad64b3d94f_cms-paxity-1.avif"} alt={"Application Paxity sur smartphone"} loading={"lazy"} className={"pv1-frame_img"} />
+                      <img src={"/assets/6af60d6994fe039f30490bbf_6af60cb2e06949ad64b3d94f_cms-paxity-1.avif"} alt={"Aplicación Paxity en un teléfono móvil"} loading={"lazy"} className={"pv1-frame_img"} />
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Paxity – Visuel de présentation"}
+                        {"Paxity: imagen de presentación"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -305,7 +305,7 @@ export default function PaxityCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Le résultat"}
+                    {"El resultado"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
@@ -401,19 +401,19 @@ export default function PaxityCaseStudy() {
                 {"Hugo"}
               </div>
               <div className={"pv1-team_role"}>
-                {"Fondateur "}
+                {"Fundador "}
                 {"&"}
-                {" directeur de création"}
+                {" director creativo"}
               </div>
               <div className={"pv1-team_list w-richtext"}>
                 <p>
-                  {"• UX UI Design"}
+                  {"• Diseño UX/UI"}
                 </p>
                 <p>
-                  {"• Recherche & Développement UX"}
+                  {"• Investigación y desarrollo UX"}
                 </p>
                 <p>
-                  {"• A/B testing"}
+                  {"• Pruebas A/B"}
                 </p>
               </div>
             </div>
@@ -422,15 +422,15 @@ export default function PaxityCaseStudy() {
                 {"William"}
               </div>
               <div className={"pv1-team_role"}>
-                {"Designer "}
+                {"Diseñador "}
                 {"&"}
-                {" expert Webflow"}
+                {" experto en Webflow"}
               </div>
               <div className={"pv1-team_list w-dyn-bind-empty w-richtext"}></div>
             </div>
             <div className={"pv1-team_col is-tools"}>
               <div className={"pv1-team_name"}>
-                {"Les outils"}
+                {"Las herramientas"}
               </div>
               <div className={"pv1-team_role pv1-tools_count"}></div>
               <div className={"pv1-tools w-dyn-list"}>
@@ -464,20 +464,20 @@ export default function PaxityCaseStudy() {
                 <a data-slug={"formind"} href={"/projets/formind"} className={"pv1-next_card w-inline-block"}>
                   <div className={"pv1-next_txt"}>
                     <div className={"pv1-next_kicker"}>
-                      {"Projet suivant"}
+                      {"Proyecto siguiente"}
                     </div>
                     <div className={"pv1-next_name"}>
                       {"Formind - %%Muniro%%"}
                     </div>
                     <p className={"pv1-next_lead"}>
-                      {"Retour sur la création de Muniro, la web app de diagnostic cyber propulsée par Formind."}
+                      {"Así creamos Muniro, la aplicación web de diagnóstico de ciberseguridad de Formind."}
                     </p>
                     <div className={"pv1-next_cta"}>
                       <div className={"home-button is-light"}>
                         <div className={"home-button_text"}>
-                          {"Voir le projet"}
+                          {"Ver el proyecto"}
                         </div>
-                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra que apunta a la esquina superior derecha."} className={"home-button_icon"} />
                       </div>
                     </div>
                     <div className={"pv1-data pv1-next_ordre"}>
@@ -494,20 +494,20 @@ export default function PaxityCaseStudy() {
                 <a data-slug={"joko"} href={"/projets/joko"} className={"pv1-next_card w-inline-block"}>
                   <div className={"pv1-next_txt"}>
                     <div className={"pv1-next_kicker"}>
-                      {"Projet suivant"}
+                      {"Proyecto siguiente"}
                     </div>
                     <div className={"pv1-next_name"}>
                       {"Joko"}
                     </div>
                     <p className={"pv1-next_lead"}>
-                      {"Refonte intégrale et déploiement d’un écosystème web hybride pour JOKO."}
+                      {"Rediseño integral y despliegue de un ecosistema web híbrido para JOKO."}
                     </p>
                     <div className={"pv1-next_cta"}>
                       <div className={"home-button is-light"}>
                         <div className={"home-button_text"}>
-                          {"Voir le projet"}
+                          {"Ver el proyecto"}
                         </div>
-                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra que apunta a la esquina superior derecha."} className={"home-button_icon"} />
                       </div>
                     </div>
                     <div className={"pv1-data pv1-next_ordre"}>

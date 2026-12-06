@@ -8,32 +8,32 @@ export default function Booking() {
         <div data-end-in={""} className={"offres-rv_card"}>
           <div className={"offres-rv_text"}>
             <div className={"offres-rv_eyebrow"}>
-              {"Réservation"}
+              {"Reserva"}
             </div>
             <h2 className={"offres-rv_title"}>
               <span className={"offres-rv_line"}>
                 <span className={"offres-rv_line-inner"}>
-                  {"15 minutes."}
+                  {"15 minutos."}
                 </span>
               </span>
               <span className={"offres-rv_line"}>
                 <span className={"offres-rv_line-inner"}>
-                  {"Une estimation."}
+                  {"Una estimación."}
                 </span>
               </span>
               <span className={"offres-rv_line"}>
                 <span className={"offres-rv_line-accent"}>
                   <span className={"offres-rv_accent"}>
                     <span className={"span-h2-script"}>
-                      {"Zéro"}
+                      {"Sin"}
                     </span>
                   </span>
-                  {"pitch."}
+                  {"presiones."}
                 </span>
               </span>
             </h2>
             <p className={"offres-rv_para"}>
-              {"Choisissez un créneau. Vous repartez avec un prix et un délai, même si on ne travaille pas ensemble."}
+              {"Elige un horario. Te llevas un precio y un plazo, aunque al final no trabajemos juntos."}
             </p>
           </div>
           <div data-rv-widget={""} data-calendly={"https://calendly.com/hugoaskane/30min?hide_event_type_details=1"} className={"offres-rv_widget"}>
@@ -44,7 +44,7 @@ export default function Booking() {
                   {"Hugo · Askane"}
                 </div>
                 <div className={"offres-rv_event"}>
-                  {"Appel découverte, 15 minutes"}
+                  {"Llamada inicial, 15 minutos"}
                 </div>
               </div>
             </div>
@@ -52,13 +52,13 @@ export default function Booking() {
               <div className={"offres-rv_cal"}>
                 <div className={"offres-rv_month"}>
                   <div data-rv-month={""} className={"offres-rv_month-name"}>
-                    {"Novembre 2026"}
+                    {"Noviembre 2026"}
                   </div>
                   <div className={"offres-rv_nav"}>
-                    <div data-rv-prev={""} aria-label={"Mois précédent"} tabIndex={"0"} role={"button"} className={"offres-rv_nav-btn"}>
+                    <div data-rv-prev={""} aria-label={"Mes anterior"} tabIndex={"0"} role={"button"} className={"offres-rv_nav-btn"}>
                       {"‹"}
                     </div>
-                    <div data-rv-next={""} aria-label={"Mois suivant"} tabIndex={"0"} role={"button"} className={"offres-rv_nav-btn"}>
+                    <div data-rv-next={""} aria-label={"Mes siguiente"} tabIndex={"0"} role={"button"} className={"offres-rv_nav-btn"}>
                       {"›"}
                     </div>
                   </div>
@@ -67,14 +67,14 @@ export default function Booking() {
               </div>
               <div className={"offres-rv_slots"}>
                 <div data-rv-label={""} className={"offres-rv_day-label"}>
-                  {"Choisissez un jour"}
+                  {"Elige un día"}
                 </div>
                 <p className={"offres-rv_hint"}>
-                  {"Les créneaux disponibles en temps réel s’ouvrent dans Calendly, directement sur le jour choisi."}
+                  {"Los horarios disponibles se abren en Calendly, directamente en el día elegido."}
                 </p>
                 <div data-rv-open={""} tabIndex={"0"} role={"button"} className={"offres-rv_open"}>
                   <div>
-                    {"Voir les créneaux"}
+                    {"Ver horarios disponibles"}
                   </div>
                   <div></div>
                 </div>

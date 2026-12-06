@@ -5,9 +5,9 @@ export default function GigiCaseStudy() {
       <section className={"pv1-hero"}>
         <div className={"home-container"}>
           <a href={"/projets"} className={"pv1-back w-inline-block"}>
-            <img src={"/assets/6af4e88827313a861ddc6130_home-icon-arrow-left.svg"} loading={"lazy"} alt={"Flèche blanche pointant vers la gauche sur un fond sombre."} className={"pv1-back_icon"} />
+            <img src={"/assets/6af4e88827313a861ddc6130_home-icon-arrow-left.svg"} loading={"lazy"} alt={"Flecha blanca que apunta a la izquierda sobre un fondo oscuro."} className={"pv1-back_icon"} />
             <div>
-              {"Tous les projets"}
+              {"Todos los proyectos"}
             </div>
           </a>
           <div className={"pv1-hero_head"}>
@@ -16,14 +16,14 @@ export default function GigiCaseStudy() {
             </h1>
             <div className={"pv1-hero_side"}>
               <p className={"pv1-hero_lead"}>
-                {"Propulser l'outil Gigi au sommet de la désirabilité."}
+                {"Convertir Gigi en una herramienta irresistible."}
               </p>
               <div className={"pv1-hero_cta"}>
                 <a rel={"noopener"} target={"_blank"} href={"https://gigi.co/"} className={"home-button is-light w-inline-block"}>
                   <div className={"home-button_text"}>
-                    {"Voir le site en ligne"}
+                    {"Ver el sitio web"}
                   </div>
-                  <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                  <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra que apunta a la esquina superior derecha."} className={"home-button_icon"} />
                 </a>
               </div>
             </div>
@@ -31,7 +31,7 @@ export default function GigiCaseStudy() {
           <div className={"pv1-meta"}>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Client"}
+                {"Cliente"}
               </div>
               <div className={"pv1-meta_value"}>
                 {"Gigi"}
@@ -39,7 +39,7 @@ export default function GigiCaseStudy() {
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Année"}
+                {"Año"}
               </div>
               <div className={"pv1-meta_value"}>
                 {"2025"}
@@ -47,39 +47,39 @@ export default function GigiCaseStudy() {
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Pays"}
+                {"País"}
               </div>
               <div className={"pv1-meta_value"}>
-                {"Paris - San Francisco"}
+                {"París - San Francisco"}
               </div>
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Industrie"}
+                {"Industria"}
               </div>
               <div className={"pv1-meta_value"}>
-                {"Creator Economy & Lifestyle"}
+                {"Economía de creadores y estilo de vida"}
               </div>
             </div>
             <div className={"pv1-meta_item is-wide"}>
               <div className={"pv1-meta_label"}>
-                {"Expertises"}
+                {"Especialidades"}
               </div>
               <div className={"pv1-meta_list w-dyn-list"}>
                 <div role={"list"} className={"pv1-meta_items w-dyn-items"}>
                   <div role={"listitem"} className={"pv1-meta_tag w-dyn-item"}>
                     <div className={"pv1-meta_value"}>
-                      {"Motion Design"}
+                      {"Animación"}
                     </div>
                   </div>
                   <div role={"listitem"} className={"pv1-meta_tag w-dyn-item"}>
                     <div className={"pv1-meta_value"}>
-                      {"UX UI Design"}
+                      {"Diseño UX/UI"}
                     </div>
                   </div>
                   <div role={"listitem"} className={"pv1-meta_tag w-dyn-item"}>
                     <div className={"pv1-meta_value"}>
-                      {"Branding"}
+                      {"Identidad de marca"}
                     </div>
                   </div>
                 </div>
@@ -94,7 +94,7 @@ export default function GigiCaseStudy() {
             </div>
             <figcaption className={"pv1-cap pv1-cap"}>
               <div className={"pv1-cap_label"}>
-                {"Fonctionnalités 1 et 2"}
+                {"Funciones 1 y 2"}
               </div>
               <div className={"pv1-cap_detail"}></div>
             </figcaption>
@@ -110,12 +110,12 @@ export default function GigiCaseStudy() {
             <div className={"pv1-side"}>
               <div className={"pv1-num"}></div>
               <div className={"pv1-label"}>
-                {"Le contexte"}
+                {"El contexto"}
               </div>
             </div>
             <div className={"pv1-main"}>
               <p className={"pv1-context"}>
-                {"Gigi est le nouveau point de ralliement de la Creator Economy. Pour accompagner Clara Gold dans cette aventure, Askane Agency a déployé une force de frappe créative centrée sur le mouvement. En plaçant l'outil au centre d'une narration visuelle sophistiquée, nous avons transformé une solution technique en une marque lifestyle incontournable."}
+                {"Gigi es el nuevo punto de encuentro de la economía de creadores. Para acompañar a Clara Gold en esta aventura, Askane Agency desplegó una propuesta creativa centrada en el movimiento. Al situar la herramienta en el centro de una narrativa visual cuidada, transformamos una solución técnica en una marca imprescindible de estilo de vida."}
               </p>
             </div>
           </div>
@@ -127,35 +127,35 @@ export default function GigiCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Le défi"}
+                    {"El reto"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
                   <div className={"pv1-rt w-richtext"}>
                     <h2>
-                      {"Le défi : Sublimer l’outil %%par l’image.%%"}
+                      {"El reto: realzar la herramienta %%a través de la imagen.%%"}
                     </h2>
                     <p>
-                      {"Gigi n’est pas qu’une plateforme technique, c’est le prolongement de l’univers de Clara Gold. L’enjeu était triple :"}
+                      {"Gigi es más que una plataforma técnica: es una extensión del universo de Clara Gold. El reto tenía tres vertientes:"}
                     </p>
                     <ul>
                       <li>
                         <strong>
-                          {"Donner vie à l’interface"}
+                          {"Dar vida a la interfaz"}
                         </strong>
-                        {" : transformer des maquettes statiques en une expérience dynamique et désirable."}
+                        {": transformar maquetas estáticas en una experiencia dinámica y atractiva."}
                       </li>
                       <li>
                         <strong>
-                          {"Soutenir le personal branding"}
+                          {"Reforzar la marca personal"}
                         </strong>
-                        {" : aligner chaque pixel et chaque mouvement sur l’esthétique haut de gamme de Gigi, à l’image de sa fondatrice."}
+                        {": adaptar cada píxel y cada movimiento a la estética de alta gama de Gigi, reflejo de su fundadora."}
                       </li>
                       <li>
                         <strong>
-                          {"Générer de l’engagement"}
+                          {"Generar participación"}
                         </strong>
-                        {" : des vidéos conçues pour être partagées, commentées et admirées."}
+                        {": vídeos pensados para compartir, comentar y admirar."}
                       </li>
                     </ul>
                   </div>
@@ -169,22 +169,22 @@ export default function GigiCaseStudy() {
                 <div className={"pv1-cells"}>
                   <div className={"pv1-cell is-1"}>
                     <div className={"pv1-frame"}>
-                      <img src={"/assets/6af60d6894fe039f30490adc_6af60cfe05e4305c5857dffd_cms-capture-decran-2025-12-26-a-14.02.53-1.avif"} alt={"Interface Gigi : le radar de mises en relation"} loading={"lazy"} className={"pv1-frame_img"} />
+                      <img src={"/assets/6af60d6894fe039f30490adc_6af60cfe05e4305c5857dffd_cms-capture-decran-2025-12-26-a-14.02.53-1.avif"} alt={"Interfaz de Gigi: radar de conexiones"} loading={"lazy"} className={"pv1-frame_img"} />
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Le radar – Interface"}
+                        {"El radar: interfaz"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
                   </div>
                   <div className={"pv1-cell is-2"}>
                     <div className={"pv1-frame"}>
-                      <img src={"/assets/6af60d6894fe039f30490ad9_6af60cfd05e4305c5857df80_cms-capture-decran-2025-12-26-a-14.02.09-1.avif"} alt={"Interface Gigi : fil des introductions"} loading={"lazy"} className={"pv1-frame_img"} />
+                      <img src={"/assets/6af60d6894fe039f30490ad9_6af60cfd05e4305c5857df80_cms-capture-decran-2025-12-26-a-14.02.09-1.avif"} alt={"Interfaz de Gigi: listado de presentaciones"} loading={"lazy"} className={"pv1-frame_img"} />
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Les intros – Interface"}
+                        {"Las presentaciones: interfaz"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -201,7 +201,7 @@ export default function GigiCaseStudy() {
                     <div className={"pv1-frame"}></div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Fonctionnalité 3"}
+                        {"Función 3"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -219,41 +219,41 @@ export default function GigiCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Notre réponse"}
+                    {"Nuestra respuesta"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
                   <div className={"pv1-rt w-richtext"}>
                     <h2>
-                      {"Notre réponse : Le motion design, %%fer de lance.%%"}
+                      {"Nuestra respuesta: la animación %%como punta de lanza.%%"}
                     </h2>
                     <p>
-                      {"Le cœur de notre intervention : une série de vidéos en motion design haute couture pour dévoiler les fonctionnalités de Gigi. En parallèle, nous avons affiné certaines parties de l’interface sur Figma."}
+                      {"El centro de nuestra intervención: una serie de vídeos de animación de alta calidad para presentar las funciones de Gigi. Al mismo tiempo, perfeccionamos algunas partes de la interfaz en Figma."}
                     </p>
                     <ul>
                       <li>
                         <strong>
-                          {"Dynamisme et rythme"}
+                          {"Dinamismo y ritmo"}
                         </strong>
-                        {" : des animations calées sur l’énergie de la marque pour captiver dès la première seconde."}
+                        {": animaciones al ritmo de la energía de la marca para captar la atención desde el primer segundo."}
                       </li>
                       <li>
                         <strong>
-                          {"Storytelling visuel"}
+                          {"Narrativa visual"}
                         </strong>
-                        {" : plus qu’une démo, une mise en scène de l’usage pour susciter l’envie."}
+                        {": más que una demostración, una puesta en escena del uso que despierta el interés."}
                       </li>
                       <li>
                         <strong>
-                          {"Rigueur esthétique"}
+                          {"Rigor estético"}
                         </strong>
-                        {" : typographies, contrastes et espacements travaillés pour un rendu premium."}
+                        {": tipografías, contrastes y espacios cuidados para lograr un acabado de alta calidad."}
                       </li>
                       <li>
                         <strong>
-                          {"Fluidité de navigation"}
+                          {"Navegación fluida"}
                         </strong>
-                        {" : des parcours pensés pour un utilisateur rapide et exigeant."}
+                        {": recorridos pensados para usuarios ágiles y exigentes."}
                       </li>
                     </ul>
                   </div>
@@ -295,7 +295,7 @@ export default function GigiCaseStudy() {
                     <div className={"pv1-frame"}></div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Fonctionnalité 4"}
+                        {"Función 4"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -313,7 +313,7 @@ export default function GigiCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Le résultat"}
+                    {"El resultado"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
@@ -323,7 +323,7 @@ export default function GigiCaseStudy() {
                         {"+300 000"}
                       </div>
                       <p className={"pv1-fig_t"}>
-                        {"vues sur l’ensemble des vidéos publiées sur LinkedIn."}
+                        {"visualizaciones en todos los vídeos publicados en LinkedIn."}
                       </p>
                     </div>
                     <div className={"pv1-fig"}>
@@ -331,7 +331,7 @@ export default function GigiCaseStudy() {
                         {"+10"}
                       </div>
                       <p className={"pv1-fig_t"}>
-                        {"vidéos produites en motion design."}
+                        {"vídeos de animación producidos."}
                       </p>
                     </div>
                   </div>
@@ -345,18 +345,18 @@ export default function GigiCaseStudy() {
                 <div className={"pv1-cells"}>
                   <div className={"pv1-cell is-1"}>
                     <div className={"pv1-frame"}>
-                      <img src={"/assets/6af60d6894fe039f30490aef_6af60cff384e5fdf16f28cb3_cms-capture-decran-2025-12-26-a-13.58.48-1.avif"} alt={"Gigi : cartes de profils, Jess Lee au centre"} loading={"lazy"} className={"pv1-frame_img"} />
+                      <img src={"/assets/6af60d6894fe039f30490aef_6af60cff384e5fdf16f28cb3_cms-capture-decran-2025-12-26-a-13.58.48-1.avif"} alt={"Gigi: tarjetas de perfiles, con Jess Lee en el centro"} loading={"lazy"} className={"pv1-frame_img"} />
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Interfaces – UX UI sur Figma"}
+                        {"Interfaces: UX/UI en Figma"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
                   </div>
                   <div className={"pv1-cell is-2"}>
                     <div className={"pv1-frame"}>
-                      <img src={"/assets/6af60d6894fe039f30490af4_6af60d00db9eeeb7aaeb4a35_cms-capture-decran-2025-12-26-a-14.00.03-1.avif"} alt={"Gigi : « Hey Clara, who are we stalking next? »"} loading={"lazy"} className={"pv1-frame_img"} />
+                      <img src={"/assets/6af60d6894fe039f30490af4_6af60d00db9eeeb7aaeb4a35_cms-capture-decran-2025-12-26-a-14.00.03-1.avif"} alt={"Gigi: «Hola, Clara, ¿a quién vamos a investigar ahora?»"} loading={"lazy"} className={"pv1-frame_img"} />
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label w-dyn-bind-empty"}></div>
@@ -365,7 +365,7 @@ export default function GigiCaseStudy() {
                   </div>
                   <div className={"pv1-cell is-3"}>
                     <div className={"pv1-frame"}>
-                      <img src={"/assets/6af60d6894fe039f30490af8_6af60d007ddf1d26bb6ad6d5_cms-capture-decran-2025-12-26-a-14.01.16-1.avif"} alt={"Gigi : « What's your Social Capital Score? »"} loading={"lazy"} className={"pv1-frame_img"} />
+                      <img src={"/assets/6af60d6894fe039f30490af8_6af60d007ddf1d26bb6ad6d5_cms-capture-decran-2025-12-26-a-14.01.16-1.avif"} alt={"Gigi: «¿Cuál es tu puntuación de capital social?»"} loading={"lazy"} className={"pv1-frame_img"} />
                     </div>
                   </div>
                 </div>
@@ -380,7 +380,7 @@ export default function GigiCaseStudy() {
                     <div className={"pv1-frame"}></div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Fonctionnalité 5"}
+                        {"Función 5"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -423,19 +423,19 @@ export default function GigiCaseStudy() {
                 {"Hugo"}
               </div>
               <div className={"pv1-team_role"}>
-                {"Fondateur "}
+                {"Fundador "}
                 {"&"}
-                {" directeur de création"}
+                {" director creativo"}
               </div>
               <div className={"pv1-team_list w-richtext"}>
                 <p>
-                  {"• Motion Design"}
+                  {"• Animación"}
                 </p>
                 <p>
-                  {"• UX UI Design"}
+                  {"• Diseño UX/UI"}
                 </p>
                 <p>
-                  {"• Figma Design"}
+                  {"• Diseño en Figma"}
                 </p>
               </div>
             </div>
@@ -444,15 +444,15 @@ export default function GigiCaseStudy() {
                 {"William"}
               </div>
               <div className={"pv1-team_role"}>
-                {"Designer "}
+                {"Diseñador "}
                 {"&"}
-                {" expert Webflow"}
+                {" experto en Webflow"}
               </div>
               <div className={"pv1-team_list w-dyn-bind-empty w-richtext"}></div>
             </div>
             <div className={"pv1-team_col is-tools"}>
               <div className={"pv1-team_name"}>
-                {"Les outils"}
+                {"Las herramientas"}
               </div>
               <div className={"pv1-team_role pv1-tools_count"}></div>
               <div className={"pv1-tools w-dyn-list"}>
@@ -491,20 +491,20 @@ export default function GigiCaseStudy() {
                 <a data-slug={"ileo"} href={"/projets/ileo"} className={"pv1-next_card w-inline-block"}>
                   <div className={"pv1-next_txt"}>
                     <div className={"pv1-next_kicker"}>
-                      {"Projet suivant"}
+                      {"Proyecto siguiente"}
                     </div>
                     <div className={"pv1-next_name"}>
                       {"iLeo"}
                     </div>
                     <p className={"pv1-next_lead"}>
-                      {"Redéfinir les standards du SIRH par le design et l'innovation web."}
+                      {"Redefinir los estándares de los sistemas de información de recursos humanos mediante el diseño y la innovación web."}
                     </p>
                     <div className={"pv1-next_cta"}>
                       <div className={"home-button is-light"}>
                         <div className={"home-button_text"}>
-                          {"Voir le projet"}
+                          {"Ver el proyecto"}
                         </div>
-                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra que apunta a la esquina superior derecha."} className={"home-button_icon"} />
                       </div>
                     </div>
                     <div className={"pv1-data pv1-next_ordre"}>
@@ -521,20 +521,20 @@ export default function GigiCaseStudy() {
                 <a data-slug={"formind"} href={"/projets/formind"} className={"pv1-next_card w-inline-block"}>
                   <div className={"pv1-next_txt"}>
                     <div className={"pv1-next_kicker"}>
-                      {"Projet suivant"}
+                      {"Proyecto siguiente"}
                     </div>
                     <div className={"pv1-next_name"}>
                       {"Formind - %%Muniro%%"}
                     </div>
                     <p className={"pv1-next_lead"}>
-                      {"Retour sur la création de Muniro, la web app de diagnostic cyber propulsée par Formind."}
+                      {"Así creamos Muniro, la aplicación web de diagnóstico de ciberseguridad de Formind."}
                     </p>
                     <div className={"pv1-next_cta"}>
                       <div className={"home-button is-light"}>
                         <div className={"home-button_text"}>
-                          {"Voir le projet"}
+                          {"Ver el proyecto"}
                         </div>
-                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra que apunta a la esquina superior derecha."} className={"home-button_icon"} />
                       </div>
                     </div>
                     <div className={"pv1-data pv1-next_ordre"}>

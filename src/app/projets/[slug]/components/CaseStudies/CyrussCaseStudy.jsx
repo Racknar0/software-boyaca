@@ -5,9 +5,9 @@ export default function CyrussCaseStudy() {
       <section className={"pv1-hero"}>
         <div className={"home-container"}>
           <a href={"/projets"} className={"pv1-back w-inline-block"}>
-            <img src={"/assets/6af4e88827313a861ddc6130_home-icon-arrow-left.svg"} loading={"lazy"} alt={"Flèche blanche pointant vers la gauche sur un fond sombre."} className={"pv1-back_icon"} />
+            <img src={"/assets/6af4e88827313a861ddc6130_home-icon-arrow-left.svg"} loading={"lazy"} alt={"Flecha blanca que apunta a la izquierda sobre un fondo oscuro."} className={"pv1-back_icon"} />
             <div>
-              {"Tous les projets"}
+              {"Todos los proyectos"}
             </div>
           </a>
           <div className={"pv1-hero_head"}>
@@ -16,14 +16,14 @@ export default function CyrussCaseStudy() {
             </h1>
             <div className={"pv1-hero_side"}>
               <p className={"pv1-hero_lead"}>
-                {"Transformer le parcours locatif, souvent perçu comme un parcours du combattant, en une expérience fluide, sécurisée et intelligente"}
+                {"Transformar el proceso de alquiler, a menudo visto como una carrera de obstáculos, en una experiencia fluida, segura e inteligente"}
               </p>
               <div className={"pv1-hero_cta"}>
                 <a rel={"noopener"} target={"_blank"} href={"https://cyruss.ai/"} className={"home-button is-light w-inline-block"}>
                   <div className={"home-button_text"}>
-                    {"Voir le site en ligne"}
+                    {"Ver el sitio web"}
                   </div>
-                  <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                  <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra que apunta a la esquina superior derecha."} className={"home-button_icon"} />
                 </a>
               </div>
             </div>
@@ -31,7 +31,7 @@ export default function CyrussCaseStudy() {
           <div className={"pv1-meta"}>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Client"}
+                {"Cliente"}
               </div>
               <div className={"pv1-meta_value"}>
                 {"Cyruss"}
@@ -39,7 +39,7 @@ export default function CyrussCaseStudy() {
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Année"}
+                {"Año"}
               </div>
               <div className={"pv1-meta_value"}>
                 {"2025"}
@@ -47,39 +47,39 @@ export default function CyrussCaseStudy() {
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Pays"}
+                {"País"}
               </div>
               <div className={"pv1-meta_value"}>
-                {"France"}
+                {"Francia"}
               </div>
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Industrie"}
+                {"Industria"}
               </div>
               <div className={"pv1-meta_value"}>
-                {"Immobilier 🏡"}
+                {"Sector inmobiliario 🏡"}
               </div>
             </div>
             <div className={"pv1-meta_item is-wide"}>
               <div className={"pv1-meta_label"}>
-                {"Expertises"}
+                {"Especialidades"}
               </div>
               <div className={"pv1-meta_list w-dyn-list"}>
                 <div role={"list"} className={"pv1-meta_items w-dyn-items"}>
                   <div role={"listitem"} className={"pv1-meta_tag w-dyn-item"}>
                     <div className={"pv1-meta_value"}>
-                      {"Figma Design"}
+                      {"Diseño en Figma"}
                     </div>
                   </div>
                   <div role={"listitem"} className={"pv1-meta_tag w-dyn-item"}>
                     <div className={"pv1-meta_value"}>
-                      {"UX UI Design"}
+                      {"Diseño UX/UI"}
                     </div>
                   </div>
                   <div role={"listitem"} className={"pv1-meta_tag w-dyn-item"}>
                     <div className={"pv1-meta_value"}>
-                      {"SaaS App"}
+                      {"Aplicación SaaS"}
                     </div>
                   </div>
                 </div>
@@ -94,7 +94,7 @@ export default function CyrussCaseStudy() {
             </div>
             <figcaption className={"pv1-cap pv1-cap"}>
               <div className={"pv1-cap_label"}>
-                {"Mon Nexus · Application mobile"}
+                {"Mi Nexus · Aplicación móvil"}
               </div>
               <div className={"pv1-cap_detail"}></div>
             </figcaption>
@@ -108,12 +108,12 @@ export default function CyrussCaseStudy() {
             <div className={"pv1-side"}>
               <div className={"pv1-num"}></div>
               <div className={"pv1-label"}>
-                {"Le contexte"}
+                {"El contexto"}
               </div>
             </div>
             <div className={"pv1-main"}>
               <p className={"pv1-context"}>
-                {"CYRUSS s'impose comme le nouveau standard de la location immobilière. En orchestrant l'expérience utilisateur mobile et la plateforme de gestion desktop, Askane Agency a bâti un outil où la technologie se met au service de la sérénité des propriétaires et de la réussite des locataires."}
+                {"CYRUSS se consolida como el nuevo estándar del alquiler inmobiliario. Al coordinar la experiencia móvil y la plataforma de gestión para escritorio, Askane Agency creó una herramienta en la que la tecnología favorece la tranquilidad de los propietarios y el éxito de los inquilinos."}
               </p>
             </div>
           </div>
@@ -125,29 +125,29 @@ export default function CyrussCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Le défi"}
+                    {"El reto"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
                   <div className={"pv1-rt w-richtext"}>
                     <h2>
-                      {"Le défi : La super-app de %%la confiance locative.%%"}
+                      {"El reto: la superaplicación de %%la confianza en el alquiler.%%"}
                     </h2>
                     <p>
-                      {"Concevoir une interface capable de rassurer des audiences aux besoins opposés :"}
+                      {"Diseñar una interfaz capaz de transmitir confianza a públicos con necesidades opuestas:"}
                     </p>
                     <ul>
                       <li>
                         <strong>
-                          {"Côté locataire, sur mobile"}
+                          {"Para los inquilinos, en el móvil"}
                         </strong>
-                        {" : simplifier la création d’un dossier complexe et valoriser son profil grâce à un score de fiabilité."}
+                        {": simplificar la creación de un expediente complejo y destacar su perfil mediante una puntuación de fiabilidad."}
                       </li>
                       <li>
                         <strong>
-                          {"Côté propriétaires et agents, sur desktop"}
+                          {"Para propietarios y agentes, en el escritorio"}
                         </strong>
-                        {" : un outil de gestion pro pour filtrer des centaines de candidatures en quelques secondes, sans risque d’erreur."}
+                        {": una herramienta de gestión profesional para filtrar cientos de solicitudes en segundos, sin riesgo de error."}
                       </li>
                     </ul>
                   </div>
@@ -161,11 +161,11 @@ export default function CyrussCaseStudy() {
                 <div className={"pv1-cells"}>
                   <div className={"pv1-cell is-1"}>
                     <div className={"pv1-frame"}>
-                      <img src={"/assets/6af60d6794fe039f30490a9c_6af60d0461a6c6f89b6b610f_cms-scene-6-copie.avif"} alt={"Écrans de l'application mobile Cyruss"} loading={"lazy"} className={"pv1-frame_img"} />
+                      <img src={"/assets/6af60d6794fe039f30490a9c_6af60d0461a6c6f89b6b610f_cms-scene-6-copie.avif"} alt={"Pantallas de la aplicación móvil Cyruss"} loading={"lazy"} className={"pv1-frame_img"} />
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"L’application – Parcours locataire"}
+                        {"La aplicación: recorrido del inquilino"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -205,49 +205,49 @@ export default function CyrussCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Notre réponse"}
+                    {"Nuestra respuesta"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
                   <div className={"pv1-rt w-richtext"}>
                     <h2>
-                      {"Mobile : L’expérience %%Nexus.%%"}
+                      {"Móvil: la experiencia %%Nexus.%%"}
                     </h2>
                     <p>
-                      {"Le cœur de l’application repose sur la page Nexus, véritable tableau de bord de la crédibilité du locataire."}
+                      {"El núcleo de la aplicación es la página Nexus, un verdadero panel de control de la credibilidad del inquilino."}
                     </p>
                     <ul>
                       <li>
                         <strong>
-                          {"Dossier gamifié"}
+                          {"Expediente gamificado"}
                         </strong>
-                        {" : un parcours guidé pour remplir et vérifier ses pièces justificatives, sans friction."}
+                        {": un recorrido guiado para completar y verificar los documentos justificativos, sin complicaciones."}
                       </li>
                       <li>
                         <strong>
-                          {"Nexus Score"}
+                {"Puntuación Nexus"}
                         </strong>
-                        {" : une interface de scoring qui affiche le pourcentage de confiance et de matching. Plus le score est élevé, plus le locataire devient prioritaire."}
+                        {": una interfaz de puntuación que muestra el porcentaje de confianza y compatibilidad. Cuanto mayor es la puntuación, más prioridad tiene el inquilino."}
                       </li>
                     </ul>
                     <h2>
-                      {"Desktop : Le cockpit %%du propriétaire.%%"}
+                      {"Escritorio: el centro de control %%del propietario.%%"}
                     </h2>
                     <p>
-                      {"Pour les propriétaires et gestionnaires, un outil desktop haute performance."}
+                      {"Para propietarios y gestores, una herramienta de escritorio de alto rendimiento."}
                     </p>
                     <ul>
                       <li>
                         <strong>
-                          {"Tri intelligent"}
+                          {"Clasificación inteligente"}
                         </strong>
-                        {" : valider ou rejeter un dossier en un clic, selon le pourcentage de matching calculé par l’algorithme."}
+                        {": aprobar o rechazar un expediente con un clic, según el porcentaje de compatibilidad calculado por el algoritmo."}
                       </li>
                       <li>
                         <strong>
-                          {"Dashboard opérationnel"}
+                          {"Panel de gestión"}
                         </strong>
-                        {" : une vue d’ensemble sur les biens, les candidatures en cours et la fiabilité des futurs occupants."}
+                        {": una vista general de los inmuebles, las solicitudes en curso y la fiabilidad de sus futuros ocupantes."}
                       </li>
                     </ul>
                   </div>
@@ -261,22 +261,22 @@ export default function CyrussCaseStudy() {
                 <div className={"pv1-cells"}>
                   <div className={"pv1-cell is-1"}>
                     <div className={"pv1-frame"}>
-                      <img src={"/assets/6af60d6794fe039f30490a9f_6af60d0553605c352ab10f83_cms-phone4-copie.avif"} alt={"Profil locataire Cyruss sur smartphone"} loading={"lazy"} className={"pv1-frame_img"} />
+                      <img src={"/assets/6af60d6794fe039f30490a9f_6af60d0553605c352ab10f83_cms-phone4-copie.avif"} alt={"Perfil del inquilino de Cyruss en un teléfono móvil"} loading={"lazy"} className={"pv1-frame_img"} />
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Le profil – Mobile"}
+                        {"El perfil: móvil"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
                   </div>
                   <div className={"pv1-cell is-2"}>
                     <div className={"pv1-frame"}>
-                      <img src={"/assets/6af60d6794fe039f30490aa5_6af60d041acc9eaf4f346970_cms-parraiange.avif"} alt={"Parrainage et abonnements Cyruss"} loading={"lazy"} className={"pv1-frame_img"} />
+                      <img src={"/assets/6af60d6794fe039f30490aa5_6af60d041acc9eaf4f346970_cms-parraiange.avif"} alt={"Recomendaciones y suscripciones de Cyruss"} loading={"lazy"} className={"pv1-frame_img"} />
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Le parrainage – Mobile"}
+                        {"Las recomendaciones: móvil"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -307,7 +307,7 @@ export default function CyrussCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Le résultat"}
+                    {"El resultado"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
@@ -331,22 +331,22 @@ export default function CyrussCaseStudy() {
                 <div className={"pv1-cells"}>
                   <div className={"pv1-cell is-1"}>
                     <div className={"pv1-frame"}>
-                      <img src={"/assets/6af60d6794fe039f30490ab3_6af60d0553605c352ab10fd8_cms-macbook-pro-14_---7.avif"} alt={"Espace propriétaire Cyruss sur desktop"} loading={"lazy"} className={"pv1-frame_img"} />
+                      <img src={"/assets/6af60d6794fe039f30490ab3_6af60d0553605c352ab10fd8_cms-macbook-pro-14_---7.avif"} alt={"Área del propietario de Cyruss en escritorio"} loading={"lazy"} className={"pv1-frame_img"} />
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Espace propriétaire – Desktop"}
+                        {"Área del propietario: escritorio"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
                   </div>
                   <div className={"pv1-cell is-2"}>
                     <div className={"pv1-frame"}>
-                      <img src={"/assets/6af60d6794fe039f30490abf_6af60d07c215c392e3439012_cms-phone-5.avif"} alt={"Gestion des documents vérifiés dans l'application Cyruss"} loading={"lazy"} className={"pv1-frame_img"} />
+                      <img src={"/assets/6af60d6794fe039f30490abf_6af60d07c215c392e3439012_cms-phone-5.avif"} alt={"Gestión de documentos verificados en la aplicación Cyruss"} loading={"lazy"} className={"pv1-frame_img"} />
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Documents vérifiés – Mobile"}
+                        {"Documentos verificados: móvil"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -407,26 +407,26 @@ export default function CyrussCaseStudy() {
                 {"Hugo"}
               </div>
               <div className={"pv1-team_role"}>
-                {"Fondateur "}
+                {"Fundador "}
                 {"&"}
-                {" directeur de création"}
+                {" director creativo"}
               </div>
               <div className={"pv1-team_list w-richtext"}>
                 <ul role={"list"}>
                   <li>
-                    {"UX Research"}
+                    {"Investigación UX"}
                   </li>
                   <li>
-                    {"UX Design"}
+                    {"Diseño UX"}
                   </li>
                   <li>
-                    {"System UI"}
+                    {"Sistema de interfaz"}
                   </li>
                   <li>
-                    {"Branding"}
+                    {"Identidad de marca"}
                   </li>
                   <li>
-                    {"Accessibilité numérique"}
+                    {"Accesibilidad digital"}
                   </li>
                 </ul>
               </div>
@@ -436,15 +436,15 @@ export default function CyrussCaseStudy() {
                 {"William"}
               </div>
               <div className={"pv1-team_role"}>
-                {"Designer "}
+                {"Diseñador "}
                 {"&"}
-                {" expert Webflow"}
+                {" experto en Webflow"}
               </div>
               <div className={"pv1-team_list w-dyn-bind-empty w-richtext"}></div>
             </div>
             <div className={"pv1-team_col is-tools"}>
               <div className={"pv1-team_name"}>
-                {"Les outils"}
+                {"Las herramientas"}
               </div>
               <div className={"pv1-team_role pv1-tools_count"}></div>
               <div className={"pv1-tools w-dyn-list"}>
@@ -483,20 +483,20 @@ export default function CyrussCaseStudy() {
                 <a data-slug={"joko"} href={"/projets/joko"} className={"pv1-next_card w-inline-block"}>
                   <div className={"pv1-next_txt"}>
                     <div className={"pv1-next_kicker"}>
-                      {"Projet suivant"}
+                      {"Proyecto siguiente"}
                     </div>
                     <div className={"pv1-next_name"}>
                       {"Joko"}
                     </div>
                     <p className={"pv1-next_lead"}>
-                      {"Refonte intégrale et déploiement d’un écosystème web hybride pour JOKO."}
+                      {"Rediseño integral y despliegue de un ecosistema web híbrido para JOKO."}
                     </p>
                     <div className={"pv1-next_cta"}>
                       <div className={"home-button is-light"}>
                         <div className={"home-button_text"}>
-                          {"Voir le projet"}
+                          {"Ver el proyecto"}
                         </div>
-                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra que apunta a la esquina superior derecha."} className={"home-button_icon"} />
                       </div>
                     </div>
                     <div className={"pv1-data pv1-next_ordre"}>
@@ -513,20 +513,20 @@ export default function CyrussCaseStudy() {
                 <a data-slug={"sifflet-data"} href={"/projets/sifflet-data"} className={"pv1-next_card w-inline-block"}>
                   <div className={"pv1-next_txt"}>
                     <div className={"pv1-next_kicker"}>
-                      {"Projet suivant"}
+                      {"Proyecto siguiente"}
                     </div>
                     <div className={"pv1-next_name"}>
                       {"Sifflet %%Data%%"}
                     </div>
                     <p className={"pv1-next_lead"}>
-                      {"Refonte et accompagnement sur l’ensemble des supports de communication de Sifflet Data."}
+                      {"Rediseño y acompañamiento en todos los materiales de comunicación de Sifflet Data."}
                     </p>
                     <div className={"pv1-next_cta"}>
                       <div className={"home-button is-light"}>
                         <div className={"home-button_text"}>
-                          {"Voir le projet"}
+                          {"Ver el proyecto"}
                         </div>
-                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra que apunta a la esquina superior derecha."} className={"home-button_icon"} />
                       </div>
                     </div>
                     <div className={"pv1-data pv1-next_ordre"}>

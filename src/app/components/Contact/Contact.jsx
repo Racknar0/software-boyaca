@@ -5,21 +5,21 @@ export default function Contact() {
       <div className={"home-contact_head"}>
         <h2 className={"home-contact_title"}>
           <span className={"home-contact_title-line"}>
-            {"Parlons"}
+            {"Hablemos"}
           </span>
           <span className={"home-contact_title-line is-two"}>
-            {"de votre "}
+            {"de tu "}
             <span className={"home-contact_title-em"}>
-              {"projet"}
+              {"proyecto"}
             </span>
           </span>
         </h2>
         <p className={"home-contact_text"}>
-          {"Réservez 15 minutes ou écrivez-nous"}
+          {"Reserva 15 minutos o escríbenos"}
           {" "}
-          {": réponse sous 24"}
+          {": respondemos en 24"}
           {" "}
-          {"h ouvrées."}
+          {"horas laborables."}
         </p>
       </div>
       <div className={"home-contact_offers"}>
@@ -27,13 +27,13 @@ export default function Contact() {
           <div data-offer={"landing"} className={"home-contact_tile"}>
             <div className={"home-contact_tile-inner"}>
               <div className={"home-contact_cat"}>
-                {"Lancer"}
+                {"Lanzar"}
               </div>
               <div className={"home-contact_tile-name"}>
-                {"Landing page"}
+                {"Página de aterrizaje"}
               </div>
               <div className={"home-contact_from"}>
-                {"à partir de"}
+                {"desde"}
               </div>
               <div className={"home-contact_price"}>
                 {"1"}
@@ -43,23 +43,23 @@ export default function Contact() {
                 {"€"}
               </div>
               <div className={"home-contact_meta"}>
-                {"HT · 2 jours"}
+                {"Sin IVA · 2 días"}
               </div>
-              <div aria-label={"Ajouter Landing page au brief"} className={"home-contact_add"}>
-                <img src={"/assets/6af4e888e95c96cee8cdb034_home-icon-plus.svg"} loading={"lazy"} alt={"Signe plus blanc épais centré sur un fond gris foncé."} className={"home-contact_add-icon"} />
+              <div aria-label={"Añadir Página de aterrizaje al proyecto"} className={"home-contact_add"}>
+                <img src={"/assets/6af4e888e95c96cee8cdb034_home-icon-plus.svg"} loading={"lazy"} alt={"Signo más blanco sobre fondo gris oscuro."} className={"home-contact_add-icon"} />
               </div>
             </div>
           </div>
           <div data-offer={"launch"} className={"home-contact_tile"}>
             <div className={"home-contact_tile-inner"}>
               <div className={"home-contact_cat"}>
-                {"Lancer"}
+                {"Lanzar"}
               </div>
               <div className={"home-contact_tile-name"}>
-                {"Motion design"}
+                {"Animación"}
               </div>
               <div className={"home-contact_from"}>
-                {"à partir de"}
+                {"desde"}
               </div>
               <div className={"home-contact_price"}>
                 {"3"}
@@ -69,23 +69,23 @@ export default function Contact() {
                 {"€"}
               </div>
               <div className={"home-contact_meta"}>
-                {"HT · 6 jours"}
+                {"Sin IVA · 6 días"}
               </div>
-              <div aria-label={"Ajouter Motion design au brief"} className={"home-contact_add"}>
-                <img src={"/assets/6af4e888e95c96cee8cdb034_home-icon-plus.svg"} loading={"lazy"} alt={"Signe plus blanc épais centré sur un fond gris foncé."} className={"home-contact_add-icon"} />
+              <div aria-label={"Añadir Animación al proyecto"} className={"home-contact_add"}>
+                <img src={"/assets/6af4e888e95c96cee8cdb034_home-icon-plus.svg"} loading={"lazy"} alt={"Signo más blanco sobre fondo gris oscuro."} className={"home-contact_add-icon"} />
               </div>
             </div>
           </div>
           <div data-offer={"branding"} className={"home-contact_tile"}>
             <div className={"home-contact_tile-inner"}>
               <div className={"home-contact_cat is-build"}>
-                {"Construire"}
+                {"Construir"}
               </div>
               <div className={"home-contact_tile-name"}>
-                {"Branding"}
+                {"Identidad de marca"}
               </div>
               <div className={"home-contact_from"}>
-                {"à partir de"}
+                {"desde"}
               </div>
               <div className={"home-contact_price"}>
                 {"2"}
@@ -95,23 +95,23 @@ export default function Contact() {
                 {"€"}
               </div>
               <div className={"home-contact_meta"}>
-                {"HT · 4 à 6 semaines"}
+                {"Sin IVA · 4 a 6 semanas"}
               </div>
-              <div aria-label={"Ajouter Branding au brief"} className={"home-contact_add"}>
-                <img src={"/assets/6af4e888e95c96cee8cdb034_home-icon-plus.svg"} loading={"lazy"} alt={"Signe plus blanc épais centré sur un fond gris foncé."} className={"home-contact_add-icon"} />
+              <div aria-label={"Añadir Identidad de marca al proyecto"} className={"home-contact_add"}>
+                <img src={"/assets/6af4e888e95c96cee8cdb034_home-icon-plus.svg"} loading={"lazy"} alt={"Signo más blanco sobre fondo gris oscuro."} className={"home-contact_add-icon"} />
               </div>
             </div>
           </div>
           <div data-offer={"website"} className={"home-contact_tile"}>
             <div className={"home-contact_tile-inner"}>
               <div className={"home-contact_cat is-build"}>
-                {"Construire"}
+                {"Construir"}
               </div>
               <div className={"home-contact_tile-name"}>
-                {"Website"}
+                {"Sitio web"}
               </div>
               <div className={"home-contact_from"}>
-                {"à partir de"}
+                {"desde"}
               </div>
               <div className={"home-contact_price"}>
                 {"3"}
@@ -121,23 +121,23 @@ export default function Contact() {
                 {"€"}
               </div>
               <div className={"home-contact_meta"}>
-                {"HT · 4 à 6 semaines"}
+                {"Sin IVA · 4 a 6 semanas"}
               </div>
-              <div aria-label={"Ajouter Website au brief"} className={"home-contact_add"}>
-                <img src={"/assets/6af4e888e95c96cee8cdb034_home-icon-plus.svg"} loading={"lazy"} alt={"Signe plus blanc épais centré sur un fond gris foncé."} className={"home-contact_add-icon"} />
+              <div aria-label={"Añadir Sitio web al proyecto"} className={"home-contact_add"}>
+                <img src={"/assets/6af4e888e95c96cee8cdb034_home-icon-plus.svg"} loading={"lazy"} alt={"Signo más blanco sobre fondo gris oscuro."} className={"home-contact_add-icon"} />
               </div>
             </div>
           </div>
           <div data-offer={"ux"} className={"home-contact_tile"}>
             <div className={"home-contact_tile-inner"}>
               <div className={"home-contact_cat is-build"}>
-                {"Construire"}
+                {"Construir"}
               </div>
               <div className={"home-contact_tile-name"}>
-                {"UX Product"}
+                {"Diseño UX de producto"}
               </div>
               <div className={"home-contact_from"}>
-                {"à partir de"}
+                {"desde"}
               </div>
               <div className={"home-contact_price"}>
                 {"6"}
@@ -147,62 +147,62 @@ export default function Contact() {
                 {"€"}
               </div>
               <div className={"home-contact_meta"}>
-                {"HT · 3 à 8 semaines"}
+                {"Sin IVA · 3 a 8 semanas"}
               </div>
-              <div aria-label={"Ajouter UX Product au brief"} className={"home-contact_add"}>
-                <img src={"/assets/6af4e888e95c96cee8cdb034_home-icon-plus.svg"} loading={"lazy"} alt={"Signe plus blanc épais centré sur un fond gris foncé."} className={"home-contact_add-icon"} />
+              <div aria-label={"Añadir Diseño UX de producto al proyecto"} className={"home-contact_add"}>
+                <img src={"/assets/6af4e888e95c96cee8cdb034_home-icon-plus.svg"} loading={"lazy"} alt={"Signo más blanco sobre fondo gris oscuro."} className={"home-contact_add-icon"} />
               </div>
             </div>
           </div>
           <div data-offer={"studio"} className={"home-contact_tile"}>
             <div className={"home-contact_tile-inner"}>
               <div className={"home-contact_cat is-run"}>
-                {"Produire en continu"}
+                {"Crear continuamente"}
               </div>
               <div className={"home-contact_tile-name"}>
-                {"Studio design"}
+                {"Estudio de diseño"}
               </div>
               <div className={"home-contact_from"}>
-                {"à partir de"}
+                {"desde"}
               </div>
               <div className={"home-contact_price"}>
                 {"1"}
                 {" "}
                 {"900"}
                 {" "}
-                {"€ / mois"}
+                {"€ / mes"}
               </div>
               <div className={"home-contact_meta"}>
-                {"HT · 25"}
+                {"Sin IVA · 25"}
                 {" "}
-                {"h par mois"}
+                {"h al mes"}
               </div>
-              <div aria-label={"Ajouter Studio design au brief"} className={"home-contact_add"}>
-                <img src={"/assets/6af4e888e95c96cee8cdb034_home-icon-plus.svg"} loading={"lazy"} alt={"Signe plus blanc épais centré sur un fond gris foncé."} className={"home-contact_add-icon"} />
+              <div aria-label={"Añadir Estudio de diseño al proyecto"} className={"home-contact_add"}>
+                <img src={"/assets/6af4e888e95c96cee8cdb034_home-icon-plus.svg"} loading={"lazy"} alt={"Signo más blanco sobre fondo gris oscuro."} className={"home-contact_add-icon"} />
               </div>
             </div>
           </div>
           <div data-offer={"oneday"} className={"home-contact_tile"}>
             <div className={"home-contact_tile-inner"}>
               <div className={"home-contact_cat is-run"}>
-                {"Produire en continu"}
+                {"Crear continuamente"}
               </div>
               <div className={"home-contact_tile-name"}>
-                {"1-day"}
+                {"1 día"}
               </div>
               <div className={"home-contact_from"}>
-                {"à partir de"}
+                {"desde"}
               </div>
               <div className={"home-contact_price"}>
                 {"690"}
                 {" "}
-                {"€ / jour"}
+                {"€ / día"}
               </div>
               <div className={"home-contact_meta"}>
-                {"HT · 3 jours min. par mois"}
+                {"Sin IVA · 3 días mín. al mes"}
               </div>
-              <div aria-label={"Ajouter 1-day au brief"} className={"home-contact_add"}>
-                <img src={"/assets/6af4e888e95c96cee8cdb034_home-icon-plus.svg"} loading={"lazy"} alt={"Signe plus blanc épais centré sur un fond gris foncé."} className={"home-contact_add-icon"} />
+              <div aria-label={"Añadir 1 día al proyecto"} className={"home-contact_add"}>
+                <img src={"/assets/6af4e888e95c96cee8cdb034_home-icon-plus.svg"} loading={"lazy"} alt={"Signo más blanco sobre fondo gris oscuro."} className={"home-contact_add-icon"} />
               </div>
             </div>
           </div>
@@ -212,17 +212,17 @@ export default function Contact() {
       <div className={"home-contact_bar"}>
         <a data-brief-compose={""} href={"#contact"} className={"home-button is-gradient w-inline-block"}>
           <div className={"home-button_text"}>
-            {"Composer mon brief"}
+            {"Preparar mi proyecto"}
           </div>
           <div className={"home-button_line"}></div>
-          <img src={"/assets/6af47f8520b836dfebfa92f3_icon-arrow-white.svg"} loading={"lazy"} alt={"Flèche blanche pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+          <img src={"/assets/6af47f8520b836dfebfa92f3_icon-arrow-white.svg"} loading={"lazy"} alt={"Flecha blanca hacia la esquina superior derecha."} className={"home-button_icon"} />
         </a>
         <div className={"home-contact_arrows"}>
-          <div tabIndex={"0"} aria-label={"Offre précédente"} role={"button"} className={"home-contact_arrow is-prev"}>
-            <img src={"/assets/6af4e88827313a861ddc6130_home-icon-arrow-left.svg"} loading={"lazy"} alt={"Flèche blanche pointant vers la gauche sur un fond sombre."} className={"home-contact_arrow-icon"} />
+          <div tabIndex={"0"} aria-label={"Servicio anterior"} role={"button"} className={"home-contact_arrow is-prev"}>
+            <img src={"/assets/6af4e88827313a861ddc6130_home-icon-arrow-left.svg"} loading={"lazy"} alt={"Flecha blanca hacia la izquierda sobre fondo oscuro."} className={"home-contact_arrow-icon"} />
           </div>
-          <div tabIndex={"0"} aria-label={"Offre suivante"} role={"button"} className={"home-contact_arrow is-next"}>
-            <img src={"/assets/6af4e8887974bf059852210e_home-icon-arrow-right-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers la droite."} className={"home-contact_arrow-icon"} />
+          <div tabIndex={"0"} aria-label={"Servicio siguiente"} role={"button"} className={"home-contact_arrow is-next"}>
+            <img src={"/assets/6af4e8887974bf059852210e_home-icon-arrow-right-dark.svg"} loading={"lazy"} alt={"Flecha negra hacia la derecha."} className={"home-contact_arrow-icon"} />
           </div>
         </div>
       </div>
@@ -232,17 +232,17 @@ export default function Contact() {
             <div data-calendly={"https://calendly.com/hugoaskane/30min"} className={"home-contact_cal"}>
               <div className={"home-contact_cal-head"}>
                 <div className={"home-contact_cal-title"}>
-                  {"Appel découverte · 15 min"}
+                  {"Llamada inicial · 15 min"}
                 </div>
                 <div className={"home-contact_month-nav"}>
-                  <div tabIndex={"0"} aria-label={"Mois précédent"} role={"button"} className={"home-contact_month-btn is-prev"}>
-                    <img src={"/assets/6af4e88827313a861ddc6130_home-icon-arrow-left.svg"} loading={"lazy"} alt={"Flèche blanche pointant vers la gauche sur un fond sombre."} className={"home-contact_month-icon"} />
+                  <div tabIndex={"0"} aria-label={"Mes anterior"} role={"button"} className={"home-contact_month-btn is-prev"}>
+                    <img src={"/assets/6af4e88827313a861ddc6130_home-icon-arrow-left.svg"} loading={"lazy"} alt={"Flecha blanca hacia la izquierda sobre fondo oscuro."} className={"home-contact_month-icon"} />
                   </div>
-                  <div tabIndex={"0"} aria-label={"Mois suivant"} role={"button"} className={"home-contact_month-btn is-next"}>
-                    <img src={"/assets/6af4e88827313a861ddc6130_home-icon-arrow-left.svg"} loading={"lazy"} alt={"Flèche blanche pointant vers la gauche sur un fond sombre."} className={"home-contact_month-icon is-flip"} />
+                  <div tabIndex={"0"} aria-label={"Mes siguiente"} role={"button"} className={"home-contact_month-btn is-next"}>
+                    <img src={"/assets/6af4e88827313a861ddc6130_home-icon-arrow-left.svg"} loading={"lazy"} alt={"Flecha blanca hacia la izquierda sobre fondo oscuro."} className={"home-contact_month-icon is-flip"} />
                   </div>
                   <div className={"home-contact_month"}>
-                    {"Novembre 2026"}
+                    {"Noviembre 2026"}
                   </div>
                 </div>
               </div>
@@ -256,7 +256,7 @@ export default function Contact() {
                       {"M"}
                     </div>
                     <div className={"home-contact_wd"}>
-                      {"M"}
+                      {"X"}
                     </div>
                     <div className={"home-contact_wd"}>
                       {"J"}
@@ -372,7 +372,7 @@ export default function Contact() {
                 </div>
                 <div className={"home-contact_side"}>
                   <div className={"home-contact_day-label"}>
-                    {"Mardi 17 novembre"}
+                    {"Martes 17 de noviembre"}
                   </div>
                   <div className={"home-contact_slots"}>
                     <div className={"home-contact_slot"}>
@@ -392,14 +392,14 @@ export default function Contact() {
               </div>
               <div className={"home-contact_cal-foot"}>
                 <p className={"home-contact_note"}>
-                  {"Les services ajoutés à votre brief arrivent avec la réservation."}
+                  {"Los servicios añadidos a tu proyecto se incluyen en la reserva."}
                 </p>
                 <a href={"#contact"} className={"home-offers_button is-light w-inline-block"}>
                   <div className={"home-button_text"}>
-                    {"Confirmer 11:00"}
+                    {"Confirmar 11:00"}
                   </div>
                   <div className={"home-button_line is-dark"}></div>
-                  <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                  <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra hacia la esquina superior derecha."} className={"home-button_icon"} />
                 </a>
               </div>
             </div>
@@ -412,57 +412,57 @@ export default function Contact() {
                 <div className={"home-contact_fields"}>
                   <div className={"home-contact_field"}>
                     <label htmlFor={"contact-nom"} className={"home-contact_label"}>
-                      {"Nom Prénom"}
+                      {"Nombre y apellidos"}
                     </label>
-                    <input className={"home-contact_input w-input"} autoComplete={"name"} maxLength={"256"} name={"Nom"} data-name={"Nom"} placeholder={"Example text"} type={"text"} id={"contact-nom"} required />
+                    <input className={"home-contact_input w-input"} autoComplete={"name"} maxLength={"256"} name={"Nom"} data-name={"Nom"} placeholder={"Tu nombre y apellidos"} type={"text"} id={"contact-nom"} required />
                   </div>
                   <div className={"home-contact_field"}>
                     <label htmlFor={"contact-email"} className={"home-contact_label"}>
-                      {"Mail"}
+                      {"Correo electrónico"}
                     </label>
-                    <input className={"home-contact_input w-input"} autoComplete={"email"} maxLength={"256"} name={"Email"} data-name={"Email"} placeholder={"Example text"} type={"email"} id={"contact-email"} required />
+                    <input className={"home-contact_input w-input"} autoComplete={"email"} maxLength={"256"} name={"Email"} data-name={"Email"} placeholder={"tu@empresa.com"} type={"email"} id={"contact-email"} required />
                   </div>
                   <div className={"home-contact_field"}>
                     <label htmlFor={"contact-entreprise"} className={"home-contact_label"}>
-                      {"Entreprise"}
+                      {"Empresa"}
                     </label>
-                    <input className={"home-contact_input w-input"} autoComplete={"organization"} maxLength={"256"} name={"Entreprise"} data-name={"Entreprise"} placeholder={"Example text"} type={"text"} id={"contact-entreprise"} />
+                    <input className={"home-contact_input w-input"} autoComplete={"organization"} maxLength={"256"} name={"Entreprise"} data-name={"Entreprise"} placeholder={"Nombre de tu empresa"} type={"text"} id={"contact-entreprise"} />
                   </div>
                   <div className={"home-contact_field"}>
                     <label htmlFor={"contact-tel"} className={"home-contact_label"}>
-                      {"Téléphone"}
+                      {"Teléfono"}
                     </label>
-                    <input className={"home-contact_input w-input"} autoComplete={"tel"} maxLength={"256"} name={"Telephone"} data-name={"Telephone"} placeholder={"Example text"} type={"tel"} id={"contact-tel"} />
+                    <input className={"home-contact_input w-input"} autoComplete={"tel"} maxLength={"256"} name={"Telephone"} data-name={"Telephone"} placeholder={"Tu teléfono"} type={"tel"} id={"contact-tel"} />
                   </div>
                   <div className={"home-contact_field is-full"}>
                     <label htmlFor={"contact-message"} className={"home-contact_label"}>
-                      {"Votre message"}
+                      {"Tu mensaje"}
                     </label>
-                    <textarea placeholder={"Parlez-nous de votre projet, de vos délais, de votre budget…"} maxLength={"5000"} id={"contact-message"} name={"Message"} data-name={"Message"} className={"home-contact_input is-area w-input"}></textarea>
+                    <textarea placeholder={"Cuéntanos tu proyecto, tus plazos y tu presupuesto…"} maxLength={"5000"} id={"contact-message"} name={"Message"} data-name={"Message"} className={"home-contact_input is-area w-input"}></textarea>
                   </div>
                 </div>
-                <input className={"home-contact_hidden w-input"} maxLength={"256"} name={"Brief"} data-name={"Brief"} aria-hidden={"true"} placeholder={"Example text"} type={"text"} id={"contact-brief"} tabIndex={"-1"} />
+                <input className={"home-contact_hidden w-input"} maxLength={"256"} name={"Brief"} data-name={"Brief"} aria-hidden={"true"} placeholder={"Servicios seleccionados"} type={"text"} id={"contact-brief"} tabIndex={"-1"} />
                 <div className={"home-contact_form-foot"}>
                   <p className={"home-contact_legal"}>
-                    {"En envoyant votre message, vous acceptez les "}
+                    {"Al enviar tu mensaje, aceptas el "}
                     <a href={"/mentions-legales"} className={"home-contact_legal-link"}>
-                      {"mentions légales"}
+                      {"aviso legal"}
                     </a>
-                    {". Nous ne conservons que les données saisies ci-dessus."}
+                    {". Solo conservamos los datos que has indicado arriba."}
                   </p>
-                  <input type={"submit"} data-wait={"Envoi…"} className={"home-contact_submit w-button"} value={"Envoyer"} />
+                  <input type={"submit"} data-wait={"Enviando…"} className={"home-contact_submit w-button"} value={"Enviar"} />
                 </div>
               </form>
               <div className={"w-form-done"}>
                 <div className={"home-contact_msg"}>
-                  {"Merci, c’est bien reçu. On revient vers vous sous 24"}
+                  {"Gracias, hemos recibido tu mensaje. Te responderemos en 24"}
                   {" "}
-                  {"h ouvrées."}
+                  {"horas laborables."}
                 </div>
               </div>
               <div className={"w-form-fail"}>
                 <div className={"home-contact_msg"}>
-                  {"L’envoi n’a pas abouti. Réessayez dans un instant."}
+                  {"No se ha podido enviar. Inténtalo de nuevo en un momento."}
                 </div>
               </div>
             </div>
@@ -473,26 +473,26 @@ export default function Contact() {
         <div className={"home-contact_ref-inner"}>
           <div className={"home-contact_ref-text"}>
             <p className={"home-contact_ref-title"}>
-              {"Présentez-nous des "}
+              {"Recomiéndanos "}
               <span className={"home-contact_ref-em"}>
-                {"clients"}
+                {"clientes"}
               </span>
-              {", on vous reverse 10"}
+              {", y te damos el 10"}
               {" "}
-              {"% pour chaque mission signée."}
+              {"% por cada proyecto contratado."}
             </p>
             <p className={"home-contact_ref-sub"}>
-              {"Pour chaque personne présentée qui devient cliente."}
+              {"Por cada persona que nos recomiendes y se convierta en cliente."}
             </p>
           </div>
           <a data-referral={""} href={"#contact"} className={"home-contact_ref-btn w-inline-block"}>
             <div className={"home-button_text"}>
-              {"J’ai quelqu’un à présenter"}
+              {"Quiero recomendar a alguien"}
               {" "}
               {"!"}
             </div>
             <div className={"home-button_line"}></div>
-            <img src={"/assets/6af47f8520b836dfebfa92f3_icon-arrow-white.svg"} loading={"lazy"} alt={"Flèche blanche pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+            <img src={"/assets/6af47f8520b836dfebfa92f3_icon-arrow-white.svg"} loading={"lazy"} alt={"Flecha blanca hacia la esquina superior derecha."} className={"home-button_icon"} />
           </a>
         </div>
       </div>

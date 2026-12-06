@@ -5,9 +5,9 @@ export default function SupplyCaseStudy() {
       <section className={"pv1-hero"}>
         <div className={"home-container"}>
           <a href={"/projets"} className={"pv1-back w-inline-block"}>
-            <img src={"/assets/6af4e88827313a861ddc6130_home-icon-arrow-left.svg"} loading={"lazy"} alt={"Flèche blanche pointant vers la gauche sur un fond sombre."} className={"pv1-back_icon"} />
+            <img src={"/assets/6af4e88827313a861ddc6130_home-icon-arrow-left.svg"} loading={"lazy"} alt={"Flecha blanca que apunta a la izquierda sobre un fondo oscuro."} className={"pv1-back_icon"} />
             <div>
-              {"Tous les projets"}
+              {"Todos los proyectos"}
             </div>
           </a>
           <div className={"pv1-hero_head"}>
@@ -16,14 +16,14 @@ export default function SupplyCaseStudy() {
             </h1>
             <div className={"pv1-hero_side"}>
               <p className={"pv1-hero_lead"}>
-                {"Créer un cockpit unifié pour le commerce de demain."}
+                {"Crear un centro de control unificado para el comercio del futuro."}
               </p>
               <div className={"pv1-hero_cta"}>
                 <a rel={"noopener"} target={"_blank"} href={"https://www.supplyos.com"} className={"home-button is-light w-inline-block"}>
                   <div className={"home-button_text"}>
-                    {"Voir le site en ligne"}
+                    {"Ver el sitio web"}
                   </div>
-                  <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                  <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra que apunta a la esquina superior derecha."} className={"home-button_icon"} />
                 </a>
               </div>
             </div>
@@ -31,7 +31,7 @@ export default function SupplyCaseStudy() {
           <div className={"pv1-meta"}>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Client"}
+                {"Cliente"}
               </div>
               <div className={"pv1-meta_value"}>
                 {"SupplyOS"}
@@ -39,7 +39,7 @@ export default function SupplyCaseStudy() {
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Année"}
+                {"Año"}
               </div>
               <div className={"pv1-meta_value"}>
                 {"2023 - 2026"}
@@ -47,39 +47,39 @@ export default function SupplyCaseStudy() {
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Pays"}
+                {"País"}
               </div>
               <div className={"pv1-meta_value"}>
-                {"France"}
+                {"Francia"}
               </div>
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Industrie"}
+                {"Industria"}
               </div>
               <div className={"pv1-meta_value"}>
-                {"Supply Tech"}
+                {"Tecnología logística"}
               </div>
             </div>
             <div className={"pv1-meta_item is-wide"}>
               <div className={"pv1-meta_label"}>
-                {"Expertises"}
+                {"Especialidades"}
               </div>
               <div className={"pv1-meta_list w-dyn-list"}>
                 <div role={"list"} className={"pv1-meta_items w-dyn-items"}>
                   <div role={"listitem"} className={"pv1-meta_tag w-dyn-item"}>
                     <div className={"pv1-meta_value"}>
-                      {"UX UI Design"}
+                      {"Diseño UX/UI"}
                     </div>
                   </div>
                   <div role={"listitem"} className={"pv1-meta_tag w-dyn-item"}>
                     <div className={"pv1-meta_value"}>
-                      {"SaaS App"}
+                      {"Aplicación SaaS"}
                     </div>
                   </div>
                   <div role={"listitem"} className={"pv1-meta_tag w-dyn-item"}>
                     <div className={"pv1-meta_value"}>
-                      {"Figma Design"}
+                      {"Diseño en Figma"}
                     </div>
                   </div>
                 </div>
@@ -94,7 +94,7 @@ export default function SupplyCaseStudy() {
             </div>
             <figcaption className={"pv1-cap pv1-cap"}>
               <div className={"pv1-cap_label"}>
-                {"SupplyAI · Tableau de bord"}
+                {"SupplyAI · Panel de control"}
               </div>
               <div className={"pv1-cap_detail"}></div>
             </figcaption>
@@ -108,12 +108,12 @@ export default function SupplyCaseStudy() {
             <div className={"pv1-side"}>
               <div className={"pv1-num"}></div>
               <div className={"pv1-label"}>
-                {"Le contexte"}
+                {"El contexto"}
               </div>
             </div>
             <div className={"pv1-main"}>
               <p className={"pv1-context"}>
-                {"SupplyOS simplifie radicalement la gestion logistique pour les entreprises du retail. En orchestrant l'interface de cet \"Operating System\" nouvelle génération, Askane Agency prouve son expertise dans la conception d'outils métiers complexes où la performance et l'ergonomie sont les clés de la rentabilité."}
+                {"SupplyOS simplifica radicalmente la gestión logística de las empresas del comercio minorista. Al coordinar la interfaz de este sistema operativo de nueva generación, Askane Agency demuestra su experiencia en el diseño de herramientas empresariales complejas, donde el rendimiento y la facilidad de uso son esenciales para la rentabilidad."}
               </p>
             </div>
           </div>
@@ -125,16 +125,16 @@ export default function SupplyCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Le défi"}
+                    {"El reto"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
                   <div className={"pv1-rt w-richtext"}>
                     <h2>
-                      {"Le projet : Deux métiers qui ne parlent %%pas la même langue.%%"}
+                      {"El proyecto: dos profesiones que %%no hablan el mismo idioma.%%"}
                     </h2>
                     <p>
-                      {"SupplyOS s’adresse aux e-commerçants et aux logisticiens. Askane a conçu l’interface du produit, son design system et son nouveau site. Sur chaque support, un seul objectif : que l’offre se comprenne sans avoir besoin de l’expliquer."}
+                      {"SupplyOS se dirige al comercio electrónico y a los profesionales de la logística. Askane diseñó la interfaz del producto, su sistema de diseño y su nuevo sitio web. En cada formato, un único objetivo: que la propuesta se entienda sin necesidad de explicaciones."}
                     </p>
                   </div>
                 </div>
@@ -147,11 +147,11 @@ export default function SupplyCaseStudy() {
                 <div className={"pv1-cells"}>
                   <div className={"pv1-cell is-1"}>
                     <div className={"pv1-frame"}>
-                      <img src={"/assets/6af60d6994fe039f30490b95_6af60d03a72636bae765682e_cms-supply-image-site-3.avif"} alt={"Interface SupplyOS : tableau des commandes"} loading={"lazy"} className={"pv1-frame_img"} />
+                      <img src={"/assets/6af60d6994fe039f30490b95_6af60d03a72636bae765682e_cms-supply-image-site-3.avif"} alt={"Interfaz de SupplyOS: tabla de pedidos"} loading={"lazy"} className={"pv1-frame_img"} />
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Commandes – Interface SaaS"}
+                        {"Pedidos: interfaz SaaS"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -191,35 +191,35 @@ export default function SupplyCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Notre réponse"}
+                    {"Nuestra respuesta"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
                   <div className={"pv1-rt w-richtext"}>
                     <h2>
-                      {"Le défi : Un produit solide, %%une offre floue.%%"}
+                      {"El reto: un producto sólido, %%una propuesta poco clara.%%"}
                     </h2>
                     <p>
-                      {"Sur l’ancien site, les visiteurs ne comprenaient pas ce que SupplyOS pouvait faire pour eux. Deux cibles, une seule page, et un message qui essayait de parler à tout le monde à la fois."}
+                      {"En el sitio anterior, los visitantes no entendían qué podía hacer SupplyOS por ellos. Dos públicos, una sola página y un mensaje que intentaba hablar a todo el mundo al mismo tiempo."}
                     </p>
                     <p>
-                      {"Résultat : il ne parlait vraiment à personne."}
+                      {"El resultado: no conectaba con nadie."}
                     </p>
                     <h2>
-                      {"Notre réponse : Un produit, un site, %%une seule logique.%%"}
+                      {"Nuestra respuesta: un producto, un sitio, %%una sola lógica.%%"}
                     </h2>
                     <ul>
                       <li>
                         <strong>
-                          {"UX/UI produit et design system"}
+                          {"UX/UI del producto y sistema de diseño"}
                         </strong>
-                        {" : nous avons designé l’interface du SaaS, y compris SupplyAI, l’intelligence artificielle intégrée à la plateforme. L’enjeu était de faire entrer l’IA dans le quotidien des équipes sans en faire un gadget. Un design system commun relie le produit, la vidéo et le site."}
+                        {": diseñamos la interfaz del SaaS, incluido SupplyAI, la inteligencia artificial integrada en la plataforma. El reto consistía en incorporar la IA al día a día de los equipos sin convertirla en un simple accesorio. Un sistema de diseño común conecta el producto, el vídeo y el sitio."}
                       </li>
                       <li>
                         <strong>
-                          {"Un site one-page, deux parcours"}
+                          {"Un sitio de una sola página, dos recorridos"}
                         </strong>
-                        {" : dès son arrivée, le visiteur choisit son profil (e-commerçant en violet, logisticien en bleu). La page se réorganise ensuite autour de son métier, de ses problèmes et de ses bénéfices."}
+                        {": desde su llegada, el visitante elige su perfil: comercio electrónico en violeta o logística en azul. La página se reorganiza entonces en torno a su profesión, sus problemas y sus beneficios."}
                       </li>
                     </ul>
                   </div>
@@ -233,22 +233,22 @@ export default function SupplyCaseStudy() {
                 <div className={"pv1-cells"}>
                   <div className={"pv1-cell is-1"}>
                     <div className={"pv1-frame"}>
-                      <img src={"/assets/6af60d6994fe039f30490b9c_6af60d03dffcf48ed0563434_cms-supply-image-site-2.avif"} alt={"Site SupplyOS et application sur smartphone pliable"} loading={"lazy"} className={"pv1-frame_img"} />
+                      <img src={"/assets/6af60d6994fe039f30490b9c_6af60d03dffcf48ed0563434_cms-supply-image-site-2.avif"} alt={"Sitio de SupplyOS y aplicación en un teléfono plegable"} loading={"lazy"} className={"pv1-frame_img"} />
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Le site one-page – Desktop et mobile"}
+                        {"El sitio de una sola página: escritorio y móvil"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
                   </div>
                   <div className={"pv1-cell is-2"}>
                     <div className={"pv1-frame"}>
-                      <img src={"/assets/6af60d6994fe039f30490bae_6af60d0461a6c6f89b6b60dd_cms-supply-image-site-4.avif"} alt={"Sections du site SupplyOS : une plateforme, deux métiers"} loading={"lazy"} className={"pv1-frame_img"} />
+                      <img src={"/assets/6af60d6994fe039f30490bae_6af60d0461a6c6f89b6b60dd_cms-supply-image-site-4.avif"} alt={"Secciones del sitio de SupplyOS: una plataforma, dos profesiones"} loading={"lazy"} className={"pv1-frame_img"} />
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Deux parcours – Sections du site"}
+                        {"Dos recorridos: secciones del sitio"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -279,7 +279,7 @@ export default function SupplyCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Le résultat"}
+                    {"El resultado"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
@@ -375,22 +375,22 @@ export default function SupplyCaseStudy() {
                 {"Hugo"}
               </div>
               <div className={"pv1-team_role"}>
-                {"Fondateur "}
+                {"Fundador "}
                 {"&"}
-                {" directeur de création"}
+                {" director creativo"}
               </div>
               <div className={"pv1-team_list w-richtext"}>
                 <p>
-                  {"‍• UX UI Design"}
+                  {"‍• Diseño UX/UI"}
                 </p>
                 <p>
-                  {"• WebDesign"}
+                  {"• Diseño web"}
                 </p>
                 <p>
-                  {"• Recherche et développement UX"}
+                  {"• Investigación y desarrollo UX"}
                 </p>
                 <p>
-                  {"• A/B testing"}
+                  {"• Pruebas A/B"}
                 </p>
               </div>
             </div>
@@ -399,22 +399,22 @@ export default function SupplyCaseStudy() {
                 {"William"}
               </div>
               <div className={"pv1-team_role"}>
-                {"Designer "}
+                {"Diseñador "}
                 {"&"}
-                {" expert Webflow"}
+                {" experto en Webflow"}
               </div>
               <div className={"pv1-team_list w-richtext"}>
                 <p>
-                  {"• Intégration Webflow"}
+                  {"• Integración en Webflow"}
                 </p>
                 <p>
-                  {"• Animation d'illustrations en HTML/CSS/GSAP"}
+                  {"• Animación de ilustraciones en HTML/CSS/GSAP"}
                 </p>
               </div>
             </div>
             <div className={"pv1-team_col is-tools"}>
               <div className={"pv1-team_name"}>
-                {"Les outils"}
+                {"Las herramientas"}
               </div>
               <div className={"pv1-team_role pv1-tools_count"}></div>
               <div className={"pv1-tools w-dyn-list"}>
@@ -443,20 +443,20 @@ export default function SupplyCaseStudy() {
                 <a data-slug={"formind"} href={"/projets/formind"} className={"pv1-next_card w-inline-block"}>
                   <div className={"pv1-next_txt"}>
                     <div className={"pv1-next_kicker"}>
-                      {"Projet suivant"}
+                      {"Proyecto siguiente"}
                     </div>
                     <div className={"pv1-next_name"}>
                       {"Formind - %%Muniro%%"}
                     </div>
                     <p className={"pv1-next_lead"}>
-                      {"Retour sur la création de Muniro, la web app de diagnostic cyber propulsée par Formind."}
+                      {"Así creamos Muniro, la aplicación web de diagnóstico de ciberseguridad de Formind."}
                     </p>
                     <div className={"pv1-next_cta"}>
                       <div className={"home-button is-light"}>
                         <div className={"home-button_text"}>
-                          {"Voir le projet"}
+                          {"Ver el proyecto"}
                         </div>
-                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra que apunta a la esquina superior derecha."} className={"home-button_icon"} />
                       </div>
                     </div>
                     <div className={"pv1-data pv1-next_ordre"}>
@@ -473,20 +473,20 @@ export default function SupplyCaseStudy() {
                 <a data-slug={"lbdd"} href={"/projets/lbdd"} className={"pv1-next_card w-inline-block"}>
                   <div className={"pv1-next_txt"}>
                     <div className={"pv1-next_kicker"}>
-                      {"Projet suivant"}
+                      {"Proyecto siguiente"}
                     </div>
                     <div className={"pv1-next_name"}>
                       {"Le %%Blog%% du Dirigeant"}
                     </div>
                     <p className={"pv1-next_lead"}>
-                      {"Concilier design d’avant-garde et autorité SEO historique."}
+                      {"Combinar un diseño de vanguardia con una autoridad SEO consolidada."}
                     </p>
                     <div className={"pv1-next_cta"}>
                       <div className={"home-button is-light"}>
                         <div className={"home-button_text"}>
-                          {"Voir le projet"}
+                          {"Ver el proyecto"}
                         </div>
-                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra que apunta a la esquina superior derecha."} className={"home-button_icon"} />
                       </div>
                     </div>
                     <div className={"pv1-data pv1-next_ordre w-dyn-bind-empty"}></div>

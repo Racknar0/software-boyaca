@@ -5,9 +5,9 @@ export default function SiffletDataCaseStudy() {
       <section className={"pv1-hero"}>
         <div className={"home-container"}>
           <a href={"/projets"} className={"pv1-back w-inline-block"}>
-            <img src={"/assets/6af4e88827313a861ddc6130_home-icon-arrow-left.svg"} loading={"lazy"} alt={"Flèche blanche pointant vers la gauche sur un fond sombre."} className={"pv1-back_icon"} />
+            <img src={"/assets/6af4e88827313a861ddc6130_home-icon-arrow-left.svg"} loading={"lazy"} alt={"Flecha blanca que apunta a la izquierda sobre un fondo oscuro."} className={"pv1-back_icon"} />
             <div>
-              {"Tous les projets"}
+              {"Todos los proyectos"}
             </div>
           </a>
           <div className={"pv1-hero_head"}>
@@ -16,14 +16,14 @@ export default function SiffletDataCaseStudy() {
             </h1>
             <div className={"pv1-hero_side"}>
               <p className={"pv1-hero_lead"}>
-                {"Refonte et accompagnement sur l’ensemble des supports de communication de Sifflet Data."}
+                {"Rediseño y acompañamiento en todos los materiales de comunicación de Sifflet Data."}
               </p>
               <div className={"pv1-hero_cta"}>
                 <a rel={"noopener"} target={"_blank"} href={"https://www.siffletdata.com/"} className={"home-button is-light w-inline-block"}>
                   <div className={"home-button_text"}>
-                    {"Voir le site en ligne"}
+                    {"Ver el sitio web"}
                   </div>
-                  <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                  <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra que apunta a la esquina superior derecha."} className={"home-button_icon"} />
                 </a>
               </div>
             </div>
@@ -31,7 +31,7 @@ export default function SiffletDataCaseStudy() {
           <div className={"pv1-meta"}>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Client"}
+                {"Cliente"}
               </div>
               <div className={"pv1-meta_value"}>
                 {"Sifflet Data"}
@@ -39,7 +39,7 @@ export default function SiffletDataCaseStudy() {
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Année"}
+                {"Año"}
               </div>
               <div className={"pv1-meta_value"}>
                 {"2025"}
@@ -47,29 +47,29 @@ export default function SiffletDataCaseStudy() {
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Pays"}
+                {"País"}
               </div>
               <div className={"pv1-meta_value"}>
-                {"France / États-Unis"}
+                {"Francia / Estados Unidos"}
               </div>
             </div>
             <div className={"pv1-meta_item"}>
               <div className={"pv1-meta_label"}>
-                {"Industrie"}
+                {"Industria"}
               </div>
               <div className={"pv1-meta_value"}>
-                {"Data & IA"}
+                {"Datos e IA"}
               </div>
             </div>
             <div className={"pv1-meta_item is-wide"}>
               <div className={"pv1-meta_label"}>
-                {"Expertises"}
+                {"Especialidades"}
               </div>
               <div className={"pv1-meta_list w-dyn-list"}>
                 <div role={"list"} className={"pv1-meta_items w-dyn-items"}>
                   <div role={"listitem"} className={"pv1-meta_tag w-dyn-item"}>
                     <div className={"pv1-meta_value"}>
-                      {"Design"}
+                      {"Diseño"}
                     </div>
                   </div>
                   <div role={"listitem"} className={"pv1-meta_tag w-dyn-item"}>
@@ -79,12 +79,12 @@ export default function SiffletDataCaseStudy() {
                   </div>
                   <div role={"listitem"} className={"pv1-meta_tag w-dyn-item"}>
                     <div className={"pv1-meta_value"}>
-                      {"Branding"}
+                      {"Identidad de marca"}
                     </div>
                   </div>
                   <div role={"listitem"} className={"pv1-meta_tag w-dyn-item"}>
                     <div className={"pv1-meta_value"}>
-                      {"Motion Design"}
+                      {"Animación"}
                     </div>
                   </div>
                 </div>
@@ -99,7 +99,7 @@ export default function SiffletDataCaseStudy() {
             </div>
             <figcaption className={"pv1-cap pv1-cap"}>
               <div className={"pv1-cap_label"}>
-                {"Le site, en mouvement"}
+                {"El sitio, en movimiento"}
               </div>
               <div className={"pv1-cap_detail"}></div>
             </figcaption>
@@ -115,12 +115,12 @@ export default function SiffletDataCaseStudy() {
             <div className={"pv1-side"}>
               <div className={"pv1-num"}></div>
               <div className={"pv1-label"}>
-                {"Le contexte"}
+                {"El contexto"}
               </div>
             </div>
             <div className={"pv1-main"}>
               <p className={"pv1-context"}>
-                {"Sifflet Data s'impose comme une référence mondiale en matière d'observabilité des données alimentée par l'intelligence artificielle. Pour accompagner leur ambition de devenir le leader incontesté de leur secteur, Askane Agency a orchestré une transformation digitale d'envergure sur plus de douze mois, conjuguant branding stratégique, refonte web complète, design UX/UI de pointe et motion design immersif."}
+                {"Sifflet Data se ha consolidado como un referente mundial en observabilidad de datos con inteligencia artificial. Para apoyar su ambición de liderar el sector, Askane Agency dirigió una transformación digital de más de doce meses que combinó una identidad de marca estratégica, un rediseño web completo, diseño UX/UI avanzado y animación inmersiva."}
               </p>
             </div>
           </div>
@@ -132,35 +132,35 @@ export default function SiffletDataCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Le défi"}
+                    {"El reto"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
                   <div className={"pv1-rt w-richtext"}>
                     <h2>
-                      {"Ce qu’on a fait : Redéfinir l’observabilité data %%par le design.%%"}
+                      {"Lo que hicimos: redefinir la observabilidad de datos %%a través del diseño.%%"}
                     </h2>
                     <p>
-                      {"Le site siffletdata.com est le vaisseau amiral de cette transformation. Nous avons repensé l’intégralité de l’expérience utilisateur pour guider les prospects à travers un tunnel de vente fluide."}
+                      {"El sitio siffletdata.com es el eje de esta transformación. Replanteamos toda la experiencia de usuario para guiar a los posibles clientes a través de un proceso de venta fluido."}
                     </p>
                     <ul>
                       <li>
                         <strong>
-                          {"Web design (UI)"}
+                          {"Diseño web de interfaces"}
                         </strong>
-                        {" : une interface moderne, épurée et impactante."}
+                        {": una interfaz moderna, limpia e impactante."}
                       </li>
                       <li>
                         <strong>
-                          {"Performance et SEO"}
+                          {"Rendimiento y SEO"}
                         </strong>
-                        {" : une architecture pensée pour capter l’intention de recherche des décideurs IT."}
+                        {": una arquitectura pensada para responder a las búsquedas de los responsables de tecnología."}
                       </li>
                       <li>
                         <strong>
-                          {"Responsive"}
+                          {"Adaptable"}
                         </strong>
-                        {" : une navigation sans couture sur tous les terminaux."}
+                        {": una navegación fluida en todos los dispositivos."}
                       </li>
                     </ul>
                   </div>
@@ -174,22 +174,22 @@ export default function SiffletDataCaseStudy() {
                 <div className={"pv1-cells"}>
                   <div className={"pv1-cell is-1"}>
                     <div className={"pv1-frame"}>
-                      <img src={"/assets/6af60d6894fe039f30490b33_6af60cfb15155ea0d15bc389_cms-forge.avif"} alt={"Forge, visuel produit Sifflet : résolution d'incident par agent IA"} loading={"lazy"} className={"pv1-frame_img"} />
+                      <img src={"/assets/6af60d6894fe039f30490b33_6af60cfb15155ea0d15bc389_cms-forge.avif"} alt={"Forge, imagen de producto de Sifflet: resolución de incidencias mediante un agente de IA"} loading={"lazy"} className={"pv1-frame_img"} />
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Forge – Visuel produit"}
+                        {"Forge: imagen de producto"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
                   </div>
                   <div className={"pv1-cell is-2"}>
                     <div className={"pv1-frame"}>
-                      <img src={"/assets/6af60d6894fe039f30490b48_6af60cfa15155ea0d15bc324_cms-sage.avif"} alt={"Sage, visuel produit Sifflet : analyse des causes racines"} loading={"lazy"} className={"pv1-frame_img"} />
+                      <img src={"/assets/6af60d6894fe039f30490b48_6af60cfa15155ea0d15bc324_cms-sage.avif"} alt={"Sage, imagen de producto de Sifflet: análisis de causas raíz"} loading={"lazy"} className={"pv1-frame_img"} />
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Sage – Visuel produit"}
+                        {"Sage: imagen de producto"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -220,35 +220,35 @@ export default function SiffletDataCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Notre réponse"}
+                    {"Nuestra respuesta"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
                   <div className={"pv1-rt w-richtext"}>
                     <h2>
-                      {"Sur la durée : Un an de travail, %%tous supports confondus.%%"}
+                      {"A lo largo del tiempo: un año de trabajo %%en todos los formatos.%%"}
                     </h2>
                     <p>
-                      {"Le succès du projet repose sur notre capacité à aligner la stratégie créative avec les objectifs business du client. En un an, nous avons produit :"}
+                      {"El éxito del proyecto se apoya en nuestra capacidad para alinear la estrategia creativa con los objetivos empresariales del cliente. En un año produjimos:"}
                     </p>
                     <ul>
                       <li>
                         <strong>
-                          {"Le site"}
+                          {"El sitio"}
                         </strong>
-                        {" : une refonte complète, de l’audit au développement, en passant par les wireframes et le design."}
+                        {": un rediseño completo, desde la auditoría hasta el desarrollo, pasando por los esquemas de las páginas y el diseño."}
                       </li>
                       <li>
                         <strong>
-                          {"Les supports"}
+                          {"Los materiales"}
                         </strong>
-                        {" : des pitch decks et des assets pour les réseaux sociaux, haut de gamme."}
+                        {": presentaciones comerciales y recursos de alta calidad para redes sociales."}
                       </li>
                       <li>
                         <strong>
-                          {"Le motion"}
+                          {"La animación"}
                         </strong>
-                        {" : une bibliothèque d’assets en motion design."}
+                        {": una biblioteca de recursos de animación."}
                       </li>
                     </ul>
                   </div>
@@ -262,11 +262,11 @@ export default function SiffletDataCaseStudy() {
                 <div className={"pv1-cells"}>
                   <div className={"pv1-cell is-1"}>
                     <div className={"pv1-frame"}>
-                      <img src={"/assets/6af60d26f9bcfb476f254f65_6af60cb11f7cde5be5700089_cms-sentinel.avif"} alt={"Sentinel, visuel produit Sifflet : surveillance automatique des données"} loading={"lazy"} className={"pv1-frame_img"} />
+                      <img src={"/assets/6af60d26f9bcfb476f254f65_6af60cb11f7cde5be5700089_cms-sentinel.avif"} alt={"Sentinel, imagen de producto de Sifflet: supervisión automática de datos"} loading={"lazy"} className={"pv1-frame_img"} />
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Sentinel – Visuel produit · agent IA"}
+                        {"Sentinel: imagen de producto · agente de IA"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -292,7 +292,7 @@ export default function SiffletDataCaseStudy() {
                     <div className={"pv1-frame"}></div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Motion · Agentic AI"}
+                        {"Animación · Agentes de IA"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -310,7 +310,7 @@ export default function SiffletDataCaseStudy() {
                 <div className={"pv1-side"}>
                   <div className={"pv1-num"}></div>
                   <div className={"pv1-label"}>
-                    {"Le résultat"}
+                    {"El resultado"}
                   </div>
                 </div>
                 <div className={"pv1-main"}>
@@ -320,7 +320,7 @@ export default function SiffletDataCaseStudy() {
                         {"+23 %"}
                       </div>
                       <p className={"pv1-fig_t"}>
-                        {"de trafic sur le site internet depuis notre intervention."}
+                        {"de tráfico en el sitio web desde nuestra intervención."}
                       </p>
                     </div>
                     <div className={"pv1-fig"}>
@@ -328,7 +328,7 @@ export default function SiffletDataCaseStudy() {
                         {"+20"}
                       </div>
                       <p className={"pv1-fig_t"}>
-                        {"projets réalisés en 2 mois, tous supports confondus."}
+                        {"proyectos realizados en dos meses, en todos los formatos."}
                       </p>
                     </div>
                   </div>
@@ -342,11 +342,11 @@ export default function SiffletDataCaseStudy() {
                 <div className={"pv1-cells"}>
                   <div className={"pv1-cell is-1"}>
                     <div className={"pv1-frame"}>
-                      <img src={"/assets/6af60d6994fe039f30490b52_6af60cfbb9db9b98859ef64b_cms-group-1000003045.avif"} alt={"Couvertures de white papers Sifflet"} loading={"lazy"} className={"pv1-frame_img"} />
+                      <img src={"/assets/6af60d6994fe039f30490b52_6af60cfbb9db9b98859ef64b_cms-group-1000003045.avif"} alt={"Portadas de documentos técnicos de Sifflet"} loading={"lazy"} className={"pv1-frame_img"} />
                     </div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"White papers, événement, buyer’s guide – La marque sur tous les supports"}
+                        {"Documentos técnicos, evento y guía de compra: la marca en todos los formatos"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -362,7 +362,7 @@ export default function SiffletDataCaseStudy() {
                   </div>
                   <div className={"pv1-cell is-3"}>
                     <div className={"pv1-frame"}>
-                      <img src={"/assets/6af60d6994fe039f30490b58_6af60cfc848d3f676e037fd5_cms-group-1000003049.avif"} alt={"Buyer's guide Sifflet, couverture et pages intérieures"} loading={"lazy"} className={"pv1-frame_img"} />
+                      <img src={"/assets/6af60d6994fe039f30490b58_6af60cfc848d3f676e037fd5_cms-group-1000003049.avif"} alt={"Guía de compra de Sifflet: portada y páginas interiores"} loading={"lazy"} className={"pv1-frame_img"} />
                     </div>
                   </div>
                 </div>
@@ -377,7 +377,7 @@ export default function SiffletDataCaseStudy() {
                     <div className={"pv1-frame"}></div>
                     <div className={"pv1-cap"}>
                       <div className={"pv1-cap_label"}>
-                        {"Signals · Teaser"}
+                        {"Signals · Avance"}
                       </div>
                       <div className={"pv1-cap_detail"}></div>
                     </div>
@@ -393,10 +393,10 @@ export default function SiffletDataCaseStudy() {
             <div className={"home-container pv1-block_in"}>
               <div className={"pv1-quote"}>
                 <p className={"pv1-quote_extrait"}>
-                  {"Que ce soit pour de l’UX UI, des lancements de produits IA, des campagnes ou des assets print, leur travail est toujours impeccable."}
+                  {"Ya sea UX/UI, lanzamientos de productos de IA, campañas o materiales impresos, su trabajo siempre es impecable."}
                 </p>
                 <p className={"pv1-quote_text"}>
-                  {"Cela fait plus de 8 mois que l'agence Askane collabore avec l'équipe marketing de Siflet, et ils font désormais partie intégrante de la team. Que ce soit pour de l'UX UI, des lancements de produits IA, des campagnes ou des assets print, leur travail est toujours impeccable. L'équipe saisit les briefs immédiatement et produit avec une rapidité impressionnante, sans jamais sacrifier la qualité. Leur réactivité et leur soin du détail sont devenus des piliers pour nous. Je ne peux que recommander Askane si vous cherchez un partenaire de confiance qui s'implique réellement dans vos projets."}
+                  {"La agencia Askane lleva más de ocho meses colaborando con el equipo de marketing de Siflet y ya forma parte del equipo. Ya sea UX/UI, lanzamientos de productos de IA, campañas o materiales impresos, su trabajo siempre es impecable. El equipo entiende los encargos al instante y trabaja con una rapidez impresionante, sin sacrificar la calidad. Su capacidad de respuesta y su atención al detalle se han vuelto esenciales para nosotros. Recomiendo Askane a quienes busquen un socio de confianza que se implique de verdad en sus proyectos."}
                 </p>
                 <div className={"pv1-quote_who"}>
                   <img src={"/assets/6965744217394d56136e6710_Capture%20d%E2%80%99e%CC%81cran%202026-01-12%20a%CC%80%2023.22.47.png"} alt={""} loading={"lazy"} sizes={"100vw"} srcSet={"/assets/6965744217394d56136e6710_Capture%20d%E2%80%99e%CC%81cran%202026-01-12%20a%CC%80%2023.22.47-p-500.png 500w, /assets/6965744217394d56136e6710_Capture%20d%E2%80%99e%CC%81cran%202026-01-12%20a%CC%80%2023.22.47-p-800.png 800w, /assets/6965744217394d56136e6710_Capture%20d%E2%80%99e%CC%81cran%202026-01-12%20a%CC%80%2023.22.47.png 886w"} className={"pv1-quote_avatar"} />
@@ -406,7 +406,7 @@ export default function SiffletDataCaseStudy() {
                     </div>
                     <div className={"pv1-quote_role"}>
                       <div className={"pv1-quote_poste"}>
-                        {"Head of Integrated Marketing & Brand Strategy"}
+                        {"Responsable de marketing integrado y estrategia de marca"}
                       </div>
                       <div className={"pv1-quote_sep"}>
                         {"·"}
@@ -430,23 +430,23 @@ export default function SiffletDataCaseStudy() {
                 {"Hugo"}
               </div>
               <div className={"pv1-team_role"}>
-                {"Fondateur "}
+                {"Fundador "}
                 {"&"}
-                {" directeur de création"}
+                {" director creativo"}
               </div>
               <div className={"pv1-team_list w-richtext"}>
                 <ul role={"list"}>
                   <li>
-                    {"Brand guides"}
+                    {"Guías de marca"}
                   </li>
                   <li>
-                    {"Design graphic"}
+                    {"Diseño gráfico"}
                   </li>
                   <li>
-                    {"Assets Visuels"}
+                    {"Recursos visuales"}
                   </li>
                   <li>
-                    {"Motion Design"}
+                    {"Animación"}
                   </li>
                 </ul>
               </div>
@@ -456,30 +456,30 @@ export default function SiffletDataCaseStudy() {
                 {"William"}
               </div>
               <div className={"pv1-team_role"}>
-                {"Designer "}
+                {"Diseñador "}
                 {"&"}
-                {" expert Webflow"}
+                {" experto en Webflow"}
               </div>
               <div className={"pv1-team_list w-richtext"}>
                 <ul role={"list"}>
                   <li>
-                    {"Refonte Web"}
+                    {"Rediseño web"}
                   </li>
                   <li>
-                    {"Intégration Webflow"}
+                    {"Integración en Webflow"}
                   </li>
                   <li>
-                    {"Maintenance et mise à jour Web"}
+                    {"Mantenimiento y actualización web"}
                   </li>
                   <li>
-                    {"Création de Landing pages"}
+                    {"Creación de páginas de aterrizaje"}
                   </li>
                 </ul>
               </div>
             </div>
             <div className={"pv1-team_col is-tools"}>
               <div className={"pv1-team_name"}>
-                {"Les outils"}
+                {"Las herramientas"}
               </div>
               <div className={"pv1-team_role pv1-tools_count"}></div>
               <div className={"pv1-tools w-dyn-list"}>
@@ -538,20 +538,20 @@ export default function SiffletDataCaseStudy() {
                 <a data-slug={"formind"} href={"/projets/formind"} className={"pv1-next_card w-inline-block"}>
                   <div className={"pv1-next_txt"}>
                     <div className={"pv1-next_kicker"}>
-                      {"Projet suivant"}
+                      {"Proyecto siguiente"}
                     </div>
                     <div className={"pv1-next_name"}>
                       {"Formind - %%Muniro%%"}
                     </div>
                     <p className={"pv1-next_lead"}>
-                      {"Retour sur la création de Muniro, la web app de diagnostic cyber propulsée par Formind."}
+                      {"Así creamos Muniro, la aplicación web de diagnóstico de ciberseguridad de Formind."}
                     </p>
                     <div className={"pv1-next_cta"}>
                       <div className={"home-button is-light"}>
                         <div className={"home-button_text"}>
-                          {"Voir le projet"}
+                          {"Ver el proyecto"}
                         </div>
-                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flèche noire pointant vers le coin supérieur droit."} className={"home-button_icon"} />
+                        <img src={"/assets/6af47f85602df3af968fc5bb_icon-arrow-dark.svg"} loading={"lazy"} alt={"Flecha negra que apunta a la esquina superior derecha."} className={"home-button_icon"} />
                       </div>
                     </div>
                     <div className={"pv1-data pv1-next_ordre"}>

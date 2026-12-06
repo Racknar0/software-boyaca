@@ -14,6 +14,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 - Proyecto Next.js independiente en `front/`, con App Router, React, JavaScript/JSX y SCSS. No usar TypeScript, Tailwind, Bootstrap ni otra librería de estilos.
 - La primera etapa reproduce la referencia `https://www.askane.agency/`: conservar composición, tipografías, recursos, contenido, movimiento e interacciones antes de introducir cambios de marca o diseño.
+- El idioma de la web es español por petición del usuario. Mantener en español los textos visibles, metadatos, accesibilidad y mensajes que genera el runtime; conservar marcas, nombres propios, identificadores y rutas técnicas. No restaurar el contenido francés al reutilizar los insumos de la referencia.
 - No modificar los proyectos hermanos `front_next/`, `backend/` ni sus configuraciones, procesos o despliegues.
 - La creación inicial y las dependencias necesarias para la réplica están autorizadas. Para incorporaciones posteriores ajenas al alcance, solicitar autorización antes de instalar dependencias o cambiar `package.json`.
 - No refactorizar fuera del alcance, crear archivos vacíos, carpetas placeholder ni `.gitkeep`.

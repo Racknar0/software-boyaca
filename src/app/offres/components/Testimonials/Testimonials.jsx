@@ -5,13 +5,13 @@ export default function Testimonials() {
       <div className={"offres-tm_container"}>
         <div className={"offres-tm_header"}>
           <div data-end-in={""} className={"offres-tm_eyebrow"}>
-            {"Témoignages"}
+            {"Opiniones"}
           </div>
           <h2 data-end-in={""} className={"offres-tm_title"}>
-            {"Ils en parlent mieux que"}
+            {"Lo cuentan mejor que"}
             <span className={"offres-tm_accent"}>
               <span className={"span-h2-script"}>
-                {"nous."}
+                {"nosotros."}
               </span>
             </span>
           </h2>
@@ -30,18 +30,18 @@ export default function Testimonials() {
                     <div className={"offres-tm_side"}>
                       <img src={"/assets/6af60d26f9bcfb476f254f62_6af60cf6515969a1c8eefd4c_cms-soredis.avif"} loading={"lazy"} alt={"Soredis"} className={"offres-tm_thumb"} />
                       <p className={"offres-tm_side-quote"}>
-                        {"« Notre choix s’est porté sur l’agence Askane avant tout pour leur créativité. »"}
+                        {"«Elegimos la agencia Askane, sobre todo, por su creatividad.»"}
                       </p>
                       <div className={"offres-tm_side-name"}>
                         {"Jules Blaise"}
                       </div>
                       <div className={"offres-tm_side-role"}>
-                        {"Head of Marketing, Soredis"}
+                        {"Responsable de marketing, Soredis"}
                       </div>
                     </div>
                     <div className={"offres-tm_full"}>
                       <p className={"offres-tm_quote"}>
-                        {"« Notre choix s’est porté sur l’agence Askane avant tout pour leur créativité. »"}
+                        {"«Elegimos la agencia Askane, sobre todo, por su creatividad.»"}
                       </p>
                       <div className={"offres-tm_author"}>
                         <div data-tm-initials={""} className={"offres-tm_initials"}>
@@ -52,7 +52,7 @@ export default function Testimonials() {
                             {"Jules Blaise"}
                           </div>
                           <div className={"offres-tm_role"}>
-                            {"Head of Marketing, Soredis"}
+                            {"Responsable de marketing, Soredis"}
                           </div>
                         </div>
                       </div>
@@ -73,18 +73,18 @@ export default function Testimonials() {
                     <div className={"offres-tm_side"}>
                       <img src={"/assets/6af60d26f9bcfb476f254f43_6af60cb17b1cccce236a698f_cms-joko.avif"} loading={"lazy"} alt={"Joko"} className={"offres-tm_thumb"} />
                       <p className={"offres-tm_side-quote"}>
-                        {"« The website looks absolutely fire, and I’d work with you again with my eyes closed. »"}
+                        {"«La web ha quedado espectacular y volvería a trabajar con vosotros con los ojos cerrados.»"}
                       </p>
                       <div className={"offres-tm_side-name"}>
                         {"Isabelle Lejeune"}
                       </div>
                       <div className={"offres-tm_side-role"}>
-                        {"CMO, Joko"}
+                        {"Responsable de marketing, Joko"}
                       </div>
                     </div>
                     <div className={"offres-tm_full"}>
                       <p className={"offres-tm_quote"}>
-                        {"« The website looks absolutely fire, and I’d work with you again with my eyes closed. »"}
+                        {"«La web ha quedado espectacular y volvería a trabajar con vosotros con los ojos cerrados.»"}
                       </p>
                       <div className={"offres-tm_author"}>
                         <div data-tm-initials={""} className={"offres-tm_initials"}>
@@ -95,7 +95,7 @@ export default function Testimonials() {
                             {"Isabelle Lejeune"}
                           </div>
                           <div className={"offres-tm_role"}>
-                            {"CMO, Joko"}
+                            {"Responsable de marketing, Joko"}
                           </div>
                         </div>
                       </div>
@@ -116,18 +116,18 @@ export default function Testimonials() {
                     <div className={"offres-tm_side"}>
                       <img src={"/assets/6af60d26f9bcfb476f254f57_6af60cf7515969a1c8eefdb7_cms-capture-decran-2026-11-04-a-15.53.14.avif"} loading={"lazy"} alt={"SupplyGroup"} className={"offres-tm_thumb"} />
                       <p className={"offres-tm_side-quote"}>
-                        {"« I really appreciated their reactivity, their creativity, and the human side throughout the work process. »"}
+                        {"«Valoré mucho su capacidad de respuesta, su creatividad y el trato humano durante todo el proceso.»"}
                       </p>
                       <div className={"offres-tm_side-name"}>
                         {"Benoît Duhamel"}
                       </div>
                       <div className={"offres-tm_side-role"}>
-                        {"CEO & Founder, SupplyGroup"}
+                        {"Director general y fundador, SupplyGroup"}
                       </div>
                     </div>
                     <div className={"offres-tm_full"}>
                       <p className={"offres-tm_quote"}>
-                        {"« I really appreciated their reactivity, their creativity, and the human side throughout the work process. »"}
+                        {"«Valoré mucho su capacidad de respuesta, su creatividad y el trato humano durante todo el proceso.»"}
                       </p>
                       <div className={"offres-tm_author"}>
                         <div data-tm-initials={""} className={"offres-tm_initials"}>
@@ -138,7 +138,7 @@ export default function Testimonials() {
                             {"Benoît Duhamel"}
                           </div>
                           <div className={"offres-tm_role"}>
-                            {"CEO & Founder, SupplyGroup"}
+                            {"Director general y fundador, SupplyGroup"}
                           </div>
                         </div>
                       </div>
@@ -159,18 +159,18 @@ export default function Testimonials() {
                     <div className={"offres-tm_side"}>
                       <img src={"/assets/6af60d26f9bcfb476f254f65_6af60cb11f7cde5be5700089_cms-sentinel.avif"} loading={"lazy"} alt={"Sifflet Data"} className={"offres-tm_thumb"} />
                       <p className={"offres-tm_side-quote"}>
-                        {"« Je ne peux que recommander Askane si vous cherchez un partenaire de confiance. »"}
+                        {"«Recomiendo Askane sin dudarlo si buscas un colaborador de confianza.»"}
                       </p>
                       <div className={"offres-tm_side-name"}>
                         {"Lindsay King"}
                       </div>
                       <div className={"offres-tm_side-role"}>
-                        {"Head of Integrated Marketing & Brand Strategy, Sifflet Data"}
+                        {"Responsable de marketing integrado y estrategia de marca, Sifflet Data"}
                       </div>
                     </div>
                     <div className={"offres-tm_full"}>
                       <p className={"offres-tm_quote"}>
-                        {"« Je ne peux que recommander Askane si vous cherchez un partenaire de confiance. »"}
+                        {"«Recomiendo Askane sin dudarlo si buscas un colaborador de confianza.»"}
                       </p>
                       <div className={"offres-tm_author"}>
                         <div data-tm-initials={""} className={"offres-tm_initials"}>
@@ -181,7 +181,7 @@ export default function Testimonials() {
                             {"Lindsay King"}
                           </div>
                           <div className={"offres-tm_role"}>
-                            {"Head of Integrated Marketing & Brand Strategy, Sifflet Data"}
+                            {"Responsable de marketing integrado y estrategia de marca, Sifflet Data"}
                           </div>
                         </div>
                       </div>
@@ -199,10 +199,10 @@ export default function Testimonials() {
               </div>
             </div>
           </div>
-          <div data-tm-prev={""} aria-label={"Témoignage précédent"} tabIndex={"0"} role={"button"} className={"offres-tm_arrow-prev"}>
+          <div data-tm-prev={""} aria-label={"Opinión anterior"} tabIndex={"0"} role={"button"} className={"offres-tm_arrow-prev"}>
             <div className={"offres-tm_chevron"}></div>
           </div>
-          <div data-tm-next={""} aria-label={"Témoignage suivant"} tabIndex={"0"} role={"button"} className={"offres-tm_arrow-next"}>
+          <div data-tm-next={""} aria-label={"Opinión siguiente"} tabIndex={"0"} role={"button"} className={"offres-tm_arrow-next"}>
             <div className={"offres-tm_chevron"}></div>
           </div>
           <div data-tm-tabs={""} role={"tablist"} className={"offres-tm_tabs"}></div>

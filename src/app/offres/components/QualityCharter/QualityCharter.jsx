@@ -8,31 +8,31 @@ export default function QualityCharter() {
         <div className={"offres-ch_halo-plum"}></div>
         <div className={"offres-ch_header"}>
           <div data-ch-in={""} className={"offres-ch_eyebrow"}>
-            {"Charte IA"}
+            {"Compromiso con la IA"}
           </div>
           <h2 className={"offres-ch_title"}>
             <span className={"offres-ch_line"}>
               <span data-ch-in={""} className={"offres-ch_line-inner"}>
-                {"Nous créons."}
+                {"Nosotros creamos."}
               </span>
             </span>
             <span className={"offres-ch_line"}>
               <span data-ch-in={""} className={"offres-ch_line-accent"}>
-                {"L’IA"}
+                {"La IA"}
                 <span className={"offres-ch_accent"}>
                   <span className={"span-h2-script"}>
-                    {"décline."}
+                    {"adapta."}
                   </span>
                 </span>
               </span>
             </span>
           </h2>
           <p data-ch-in={""} className={"offres-ch_subtitle"}>
-            {"Créer doit rester la base fondamentale de notre existance. Et, si la création reste au centre de notre engagement, la productivité, elle, doit être aussi alignée avec ce dernier."}
+            {"Crear debe seguir siendo nuestra razón de ser. Si la creatividad está en el centro de nuestro compromiso, la productividad también debe estar a su altura."}
             <br />
             {"‍"}
             <br />
-            {"On nous apprend depuis toujours que la qualité ne peut être crée en quantité et la quantité se fait sans qualité. Aujourd'hui, ce n'est plus le cas. La qualité de l'idée, de la création, de l'expertise design accumulée depuis plus de 10 ans s'associe avec la productivité des outils d'intelligence artificielle pour produire de la qualité en quantité."}
+            {"Siempre nos han dicho que la calidad y la cantidad no pueden ir de la mano. Hoy ya no es así. La calidad de las ideas, la creatividad y más de 10 años de experiencia en diseño se combinan con la productividad de la inteligencia artificial para crear más sin renunciar a la calidad."}
             <br />
           </p>
         </div>
@@ -42,10 +42,10 @@ export default function QualityCharter() {
               <div className={"offres-ch_glare"}></div>
               <div className={"offres-ch_model"}>
                 <div className={"offres-ch_kicker-orange"}>
-                  {"Le modèle Askane"}
+                  {"El modelo Askane"}
                 </div>
                 <h3 className={"offres-ch_card-title"}>
-                  {"Trois couches, dans cet ordre. Toujours."}
+                  {"Tres capas, en este orden. Siempre."}
                 </h3>
                 <div className={"offres-ch_illu"}>
                   <div className={"offres-ch_beam"}></div>
@@ -58,10 +58,10 @@ export default function QualityCharter() {
                       </div>
                       <div className={"offres-ch_layer-text"}>
                         <h3 className={"offres-ch_layer-title"}>
-                          {"Créativité humaine"}
+                          {"Creatividad humana"}
                         </h3>
                         <p className={"offres-ch_layer-desc"}>
-                          {"Inspirations, concepts, direction artistique, designs et rendu visuels. Par nous, avec vous."}
+                          {"Inspiración, conceptos, dirección artística, diseños y acabados visuales. Por nosotros, contigo."}
                         </p>
                       </div>
                     </div>
@@ -73,13 +73,13 @@ export default function QualityCharter() {
                       </div>
                       <div className={"offres-ch_layer-text"}>
                         <h3 className={"offres-ch_layer-title"}>
-                          {"Production par l’"}
+                          {"Producción con "}
                           <span className={"offres-ch_grad"}>
                             {"IA"}
                           </span>
                         </h3>
                         <p className={"offres-ch_layer-desc"}>
-                          {"Déclinaisons, duplications, répétitions. Vite et en volume."}
+                          {"Adaptaciones, duplicados y tareas repetitivas. Rápido y a escala."}
                         </p>
                       </div>
                     </div>
@@ -91,10 +91,10 @@ export default function QualityCharter() {
                       </div>
                       <div className={"offres-ch_layer-text"}>
                         <h3 className={"offres-ch_layer-title"}>
-                          {"Contrôle humain"}
+                          {"Revisión humana"}
                         </h3>
                         <p className={"offres-ch_layer-desc"}>
-                          {"Chaque livrable relu, ajusté et validé à la main avant de partir."}
+                          {"Cada entrega se revisa, ajusta y valida personalmente antes de enviarla."}
                         </p>
                       </div>
                     </div>
@@ -107,20 +107,20 @@ export default function QualityCharter() {
               <div className={"offres-ch_list"}>
                 <div className={"offres-ch_list-head"}>
                   <div className={"offres-ch_kicker-green"}>
-                    {"Ce que fait l’IA"}
+                    {"Lo que hace la IA"}
                   </div>
                   <h3 className={"offres-ch_list-title"}>
-                    {"La production, pas la création."}
+                    {"La producción, no la creación."}
                   </h3>
                 </div>
                 <div data-ch-row={""} className={"offres-ch_does-row"}>
                   <div className={"offres-ch_icon-check"}></div>
                   <div className={"offres-ch_does-text"}>
                     <h4 className={"offres-ch_does-title"}>
-                      {"Décliner"}
+                      {"Adaptar"}
                     </h4>
                     <p className={"offres-ch_does-desc"}>
-                      {"Un visuel validé devient tous les formats dont vous avez besoin : réseaux, tailles, langues."}
+                      {"Un diseño validado se convierte en los formatos que necesitas: redes, tamaños e idiomas."}
                     </p>
                   </div>
                 </div>
@@ -128,10 +128,10 @@ export default function QualityCharter() {
                   <div className={"offres-ch_icon-check"}></div>
                   <div className={"offres-ch_does-text"}>
                     <h4 className={"offres-ch_does-title"}>
-                      {"Dupliquer"}
+                      {"Duplicar"}
                     </h4>
                     <p className={"offres-ch_does-desc"}>
-                      {"Pages, écrans et composants produits à partir d’un système que nous avons conçu et validé."}
+                      {"Páginas, pantallas y componentes creados a partir de un sistema que hemos diseñado y validado."}
                     </p>
                   </div>
                 </div>
@@ -139,10 +139,10 @@ export default function QualityCharter() {
                   <div className={"offres-ch_icon-check"}></div>
                   <div className={"offres-ch_does-text"}>
                     <h4 className={"offres-ch_does-title"}>
-                      {"Accélérer les répétitions"}
+                      {"Agilizar tareas repetitivas"}
                     </h4>
                     <p className={"offres-ch_does-desc"}>
-                      {"Détourage, sous-titres, retouches, exports : les tâches sans valeur créative, faites en minutes."}
+                      {"Recortes, subtítulos, retoques y exportaciones: tareas sin valor creativo resueltas en minutos."}
                     </p>
                   </div>
                 </div>
@@ -150,10 +150,10 @@ export default function QualityCharter() {
                   <div className={"offres-ch_icon-check"}></div>
                   <div className={"offres-ch_does-text"}>
                     <h4 className={"offres-ch_does-title"}>
-                      {"Préparer"}
+                      {"Preparar"}
                     </h4>
                     <p className={"offres-ch_does-desc"}>
-                      {"Comptes rendus de réunion, synthèse de vos documents, organisation des fichiers."}
+                      {"Actas de reuniones, resúmenes de tus documentos y organización de archivos."}
                     </p>
                   </div>
                 </div>
@@ -166,20 +166,20 @@ export default function QualityCharter() {
               <div className={"offres-ch_list"}>
                 <div className={"offres-ch_list-head"}>
                   <div className={"offres-ch_kicker-pink"}>
-                    {"Ce qu’elle ne fera jamais"}
+                    {"Lo que nunca hará"}
                   </div>
                   <h3 className={"offres-ch_list-title"}>
-                    {"Les idées et les décisions."}
+                    {"Las ideas y las decisiones."}
                   </h3>
                 </div>
                 <div data-ch-row={""} className={"offres-ch_never-row"}>
                   <div className={"offres-ch_icon-cross"}></div>
                   <div className={"offres-ch_never-text"}>
                     <h4 className={"offres-ch_never-title"}>
-                      {"Avoir les idées"}
+                      {"Tener las ideas"}
                     </h4>
                     <p className={"offres-ch_never-desc"}>
-                      {"Concepts, inspirations et direction artistique viennent de nous."}
+                      {"Los conceptos, la inspiración y la dirección artística parten de nosotros."}
                     </p>
                   </div>
                 </div>
@@ -187,10 +187,10 @@ export default function QualityCharter() {
                   <div className={"offres-ch_icon-cross"}></div>
                   <div className={"offres-ch_never-text"}>
                     <h4 className={"offres-ch_never-title"}>
-                      {"Créer sans intervention humaine"}
+                      {"Crear sin intervención humana"}
                     </h4>
                     <p className={"offres-ch_never-desc"}>
-                      {"Chaque visuel est créé par nos soins"}
+                      {"Cada imagen la creamos nosotros"}
                     </p>
                   </div>
                 </div>
@@ -198,10 +198,10 @@ export default function QualityCharter() {
                   <div className={"offres-ch_icon-cross"}></div>
                   <div className={"offres-ch_never-text"}>
                     <h4 className={"offres-ch_never-title"}>
-                      {"Livrer sans relecture"}
+                      {"Entregar sin revisar"}
                     </h4>
                     <p className={"offres-ch_never-desc"}>
-                      {"Rien ne part sans validation humaine."}
+                      {"Nada se entrega sin validación humana."}
                     </p>
                   </div>
                 </div>
@@ -209,10 +209,10 @@ export default function QualityCharter() {
                   <div className={"offres-ch_icon-cross"}></div>
                   <div className={"offres-ch_never-text"}>
                     <h4 className={"offres-ch_never-title"}>
-                      {"Utiliser vos données"}
+                      {"Usar tus datos"}
                     </h4>
                     <p className={"offres-ch_never-desc"}>
-                      {"Aucun fichier client dans un outil qui s’entraîne dessus."}
+                      {"Ningún archivo de clientes se introduce en herramientas que lo usen para entrenarse."}
                     </p>
                   </div>
                 </div>
@@ -222,43 +222,43 @@ export default function QualityCharter() {
               <div className={"offres-ch_glare"}></div>
               <div className={"offres-ch_criteria"}>
                 <div className={"offres-ch_kicker-orange"}>
-                  {"Vos critères d’abord"}
+                  {"Tus criterios, primero"}
                 </div>
                 <h3 className={"offres-ch_crit-title"}>
-                  {"Votre brief, pas celui d’un algorithme."}
+                  {"Tu proyecto, no el de un algoritmo."}
                 </h3>
                 <div data-ch-crit={""} className={"offres-ch_crit"}>
                   <div className={"offres-ch_icon-crit"}></div>
                   <div className={"offres-ch_crit-text"}>
-                    {"Charte graphique"}
+                    {"Manual de marca"}
                   </div>
                 </div>
                 <div data-ch-crit={""} className={"offres-ch_crit"}>
                   <div className={"offres-ch_icon-crit"}></div>
                   <div className={"offres-ch_crit-text"}>
-                    {"Ton de marque"}
+                    {"Tono de marca"}
                   </div>
                 </div>
                 <div data-ch-crit={""} className={"offres-ch_crit"}>
                   <div className={"offres-ch_icon-crit"}></div>
                   <div className={"offres-ch_crit-text"}>
-                    {"Contraintes légales"}
+                    {"Requisitos legales"}
                   </div>
                 </div>
                 <div data-ch-crit={""} className={"offres-ch_crit"}>
                   <div className={"offres-ch_icon-crit"}></div>
                   <div className={"offres-ch_crit-text"}>
-                    {"Accessibilité"}
+                    {"Accesibilidad"}
                   </div>
                 </div>
                 <div data-ch-crit={""} className={"offres-ch_crit"}>
                   <div className={"offres-ch_icon-crit"}></div>
                   <div className={"offres-ch_crit-text"}>
-                    {"Cibles et marchés"}
+                    {"Públicos y mercados"}
                   </div>
                 </div>
                 <p className={"offres-ch_note"}>
-                  {"Chaque production est vérifiée contre ces critères avant de vous être montrée."}
+                  {"Comprobamos cada pieza con estos criterios antes de enseñártela."}
                 </p>
               </div>
             </div>
@@ -268,11 +268,11 @@ export default function QualityCharter() {
               <div className={"offres-ch_glare"}></div>
               <div className={"offres-ch_low-light"}></div>
               <div className={"offres-ch_mf-halo"}></div>
-              <img src={"/assets/6aeb13a365f4c15747da5c89_offres-charte-hugo.avif"} loading={"lazy"} sizes={"(max-width: 479px) 92vw, (max-width: 767px) 95vw, (max-width: 991px) 92vw, 100vw"} srcSet={"/assets/6aeb13a365f4c15747da5c89_offres-charte-hugo-p-500.avif 500w, /assets/6aeb13a365f4c15747da5c89_offres-charte-hugo-p-800.avif 800w, /assets/6aeb13a365f4c15747da5c89_offres-charte-hugo.avif 840w"} alt={"Hugo, fondateur d’Askane"} className={"offres-ch_photo"} />
+              <img src={"/assets/6aeb13a365f4c15747da5c89_offres-charte-hugo.avif"} loading={"lazy"} sizes={"(max-width: 479px) 92vw, (max-width: 767px) 95vw, (max-width: 991px) 92vw, 100vw"} srcSet={"/assets/6aeb13a365f4c15747da5c89_offres-charte-hugo-p-500.avif 500w, /assets/6aeb13a365f4c15747da5c89_offres-charte-hugo-p-800.avif 800w, /assets/6aeb13a365f4c15747da5c89_offres-charte-hugo.avif 840w"} alt={"Hugo, fundador de Askane"} className={"offres-ch_photo"} />
               <div className={"offres-ch_manifesto"}>
                 <p className={"offres-ch_quote"}>
                   <span className={"span-h2-script"}>
-                    {"Je ne veux pas que le design soit remplacé par l’IA. Le design vient de la pensée et de l’esprit. Il ne faut pas remplacer l’artisanat par la machine. Il faut travailler avec elle."}
+                    {"No quiero que la IA sustituya al diseño. El diseño nace del pensamiento y de la imaginación. No debemos sustituir el trabajo artesanal por una máquina: debemos trabajar con ella."}
                   </span>
                 </p>
               </div>
@@ -281,13 +281,13 @@ export default function QualityCharter() {
               <div className={"offres-ch_glare"}></div>
               <div className={"offres-ch_journal"}>
                 <div className={"offres-ch_kicker-orange"}>
-                  {"Transparence"}
+                  {"Transparencia"}
                 </div>
                 <h3 className={"offres-ch_journal-title"}>
-                  {"Un journal IA à chaque livraison."}
+                  {"Un registro de IA en cada entrega."}
                 </h3>
                 <p className={"offres-ch_journal-desc"}>
-                  {"Où elle a servi, où non, et qui a validé. Et vous possédez tout ce qu’on livre."}
+                  {"Dónde se ha usado, dónde no y quién ha validado el trabajo. Todo lo que entregamos es tuyo."}
                 </p>
               </div>
             </div>
