@@ -10,8 +10,8 @@ import "./Offers.scss";
 
 export const metadata = pageMetadata({
   path: "/offres",
-  title: "Desarrollo web, apps e IA para empresas",
-  description: "Explora servicios de desarrollo web y móvil, automatización, IA, infraestructura y soporte en Duitama, Sogamoso, Tunja y otros municipios de Boyacá.",
+  title: "Páginas web, tiendas virtuales y apps",
+  description: "Servicios de diseño de páginas web, tiendas virtuales, desarrollo de apps y automatización con IA para empresas de Duitama, Sogamoso y Tunja, Boyacá.",
 });
 
 export default function Page() {

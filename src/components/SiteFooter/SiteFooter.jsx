@@ -6,7 +6,7 @@ const footerGroups = [
     label: "Servicios",
     links: [
       ["Software a la medida", "/offres#software"],
-      ["Desarrollo web", "/offres#web"],
+      ["Diseño de páginas web", "/offres#web"],
       ["Aplicaciones móviles", "/offres#movil"],
       ["IA y automatización", "/offres#ia"],
       ["Infraestructura", "/offres#infraestructura"],

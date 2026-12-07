@@ -15,8 +15,8 @@ import { pageMetadata, serviceArea, siteLogo, siteName, siteUrl } from "./site-m
 
 export const metadata = pageMetadata({
   path: "/",
-  title: "Desarrollo de software a la medida",
-  description: `Creamos software a la medida, sitios web y apps para empresas de ${serviceArea}. Cuéntanos tu proyecto por WhatsApp.`,
+  title: "Diseño de páginas web en Boyacá",
+  description: `Diseñamos páginas web, tiendas virtuales y apps móviles en ${serviceArea}. También desarrollamos software a la medida para empresas.`,
 });
 
 const siteUrlRoot = siteUrl("/");

@@ -12,8 +12,8 @@ export const services = [
   },
   {
     id: "web",
-    title: "Desarrollo web y comercio electrónico",
-    description: "Sitios corporativos, tiendas y portales de autoservicio que conectan a tu empresa con sus clientes.",
+    title: "Diseño de páginas web y tiendas virtuales",
+    description: "Creamos páginas web para empresas, tiendas virtuales y portales de autoservicio para tus clientes.",
     example: "Publicar un catálogo en el que los clientes armen un pedido y lo consulten desde su cuenta.",
     deliverables: [
       "Diseño adaptable a celulares, tabletas y computadores.",

@@ -15,9 +15,9 @@ export default function HomeHero() {
       <div className="sb-shell sb-hero_layout">
         <div className="sb-hero_content">
           <p className="sb-hero_location"><span aria-hidden="true" /> Desde Boyacá, Colombia</p>
-          <h1>Desarrollo de software <em>a la medida.</em></h1>
+          <h1>Páginas web y <em>software a la medida.</em></h1>
           <p className="sb-hero_lead">
-            Creamos sitios web, aplicaciones móviles y sistemas para empresas. Conectamos tus herramientas y automatizamos tareas con IA. Atendemos proyectos en <strong>{serviceArea}</strong>.
+            Creamos páginas web, tiendas virtuales y apps móviles para empresas. Desarrollamos software a la medida y automatizamos procesos con IA en <strong>{serviceArea}</strong>.
           </p>
           <div className="sb-hero_actions">
             <a className="sb-button sb-button--primary" href={whatsappUrl} target="_blank" rel="noopener noreferrer">
