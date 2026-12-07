@@ -11,15 +11,49 @@ import Method from "./components/Method/Method";
 import Operations from "./components/Team/Team";
 import Questions from "./components/Reviews/Reviews";
 import Contact from "./components/Contact/Contact";
+import { pageMetadata, serviceArea, siteName, siteUrl } from "./site-metadata";
 
-export const metadata = {
-  title: { absolute: "Software Boyacá | Desarrollo de software a la medida" },
-  description: "Creamos sitios web, apps móviles y sistemas para empresas. Integración de APIs, inteligencia artificial e infraestructura desde Boyacá, Colombia.",
+export const metadata = pageMetadata({
+  path: "/",
+  title: "Desarrollo de software a la medida",
+  description: `Desarrollo web, apps móviles y software a la medida en ${serviceArea}. Integramos tus herramientas y automatizamos tareas.`,
+});
+
+const siteUrlRoot = siteUrl("/");
+const organizationId = siteUrl("/#organizacion");
+const structuredData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": organizationId,
+      name: siteName,
+      url: siteUrlRoot,
+      description: metadata.description,
+      areaServed: [
+        { "@type": "City", name: "Duitama" },
+        { "@type": "City", name: "Sogamoso" },
+        { "@type": "City", name: "Tunja" },
+        { "@type": "AdministrativeArea", name: "Boyacá" },
+      ],
+    },
+    {
+      "@type": "WebSite",
+      name: siteName,
+      url: siteUrlRoot,
+      inLanguage: "es-CO",
+      publisher: { "@id": organizationId },
+    },
+  ],
 };
 
 export default function Page() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }}
+      />
       <SiteHeader />
       <HomeBackdrop>
         <main>

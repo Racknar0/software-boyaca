@@ -1,12 +1,14 @@
 import SiteHeader from "@/components/SiteHeader/SiteHeader";
 import SiteFooter from "@/components/SiteFooter/SiteFooter";
+import { pageMetadata } from "../site-metadata";
 import ProjectList from "./components/ProjectList/ProjectList";
 import "./Solutions.scss";
 
-export const metadata = {
+export const metadata = pageMetadata({
+  path: "/projets",
   title: "Soluciones de software",
-  description: "Ejemplos de desarrollo web y móvil, software a la medida, automatización, IA, infraestructura y analítica para empresas.",
-};
+  description: "Explora ejemplos de software para empresas: tiendas conectadas al inventario, aplicaciones de trabajo en campo, automatización y asistentes con IA.",
+});
 
 export default function SolutionsPage() {
   return (

@@ -34,7 +34,7 @@ export default function SiteFooter({ home = false }) {
               <span className="sb-brand_mark" aria-hidden="true"><span /></span>
               <span>Software <strong>Boyacá</strong></span>
             </a>
-            <p>Desarrollamos aplicaciones y sistemas para empresas. Desde Boyacá, Colombia.</p>
+            <p>Desarrollamos aplicaciones y sistemas para empresas de Duitama, Sogamoso, Tunja y otros municipios de Boyacá.</p>
             {!home && (
               <a className="sb-button sb-button--primary" href="/#contact">
                 Cuéntanos tu proyecto <span aria-hidden="true">↗</span>

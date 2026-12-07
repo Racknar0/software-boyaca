@@ -21,6 +21,6 @@ npm start
 
 El catálogo mantiene la ruta `/offres` y las soluciones mantienen `/projets`. Los casos anteriores redirigen al portafolio. Los ejemplos explican posibles proyectos y las marcas de clientes aparecen en la portada.
 
-El formulario genera un resumen local que se puede copiar. Está pendiente definir el canal que recibirá las solicitudes. Esta versión se revisa localmente y todavía no tiene destino de despliegue configurado.
+El formulario genera un resumen local que se puede copiar. Está pendiente definir el canal que recibirá las solicitudes. La web se publica en [software-boyaca.com](https://software-boyaca.com/). El procedimiento de publicación en MultiVPS está en [AGENTS.md](./AGENTS.md).
 
 La investigación visual previa está en `../askane-rea/`. El sitio usa sus recursos activos desde `public/` y `src/`. Las directrices del repositorio están en [AGENTS.md](./AGENTS.md).

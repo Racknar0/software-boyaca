@@ -1,11 +1,12 @@
 import "@/styles/globals.scss";
+import { siteName, siteOrigin } from "./site-metadata";
 
 export const metadata = {
-  title: { default: "Software Boyacá", template: "%s | Software Boyacá" },
-  description: "Desarrollo de software a la medida, aplicaciones web y móviles, automatización e infraestructura desde Boyacá, Colombia.",
-  applicationName: "Software Boyacá",
+  metadataBase: new URL(siteOrigin),
+  title: siteName,
+  applicationName: siteName,
   icons: { icon: "/assets/software-boyaca-icon.png" },
-  openGraph: { siteName: "Software Boyacá", locale: "es_CO", type: "website" },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({ children }) {

@@ -1,3 +1,4 @@
+import { serviceArea } from "../../site-metadata";
 import "./HomeHero.scss";
 
 export default function HomeHero() {
@@ -13,7 +14,7 @@ export default function HomeHero() {
       />
       <div className="sb-shell sb-hero_layout">
         <div className="sb-hero_content">
-          <p className="sb-hero_location"><span aria-hidden="true" /> Desde Boyacá, Colombia</p>
+          <p className="sb-hero_location"><span aria-hidden="true" /> {serviceArea}</p>
           <h1>Desarrollo de software <em>a la medida.</em></h1>
           <p className="sb-hero_lead">
             Creamos sitios web, aplicaciones móviles y sistemas para empresas. Conectamos tus herramientas y automatizamos tareas con IA.

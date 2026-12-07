@@ -5,5 +5,5 @@
 - Los ejemplos de soluciones son escenarios ilustrativos. Los clientes confirmados por el usuario son Biozonos, Los Rones y STL-Gratis. Sus logos se sirven como archivos locales en `public/assets/clientes/`.
 - El hero muestra una interpretación en marfil del Monumento a los Lanceros del Pantano de Vargas. `SiteRuntime` carga las partículas y la lente en dispositivos compatibles. La imagen estática sirve de alternativa.
 - El formulario prepara un resumen en el navegador. Falta confirmar el canal de contacto antes de habilitar el envío. Se retiraron el calendario, los enlaces y el contenido comercial de la referencia.
-- Git local en `master` sin remoto ni destino de despliegue configurados. El usuario mostró el dominio `software-boyaca.com` en su panel de dominios.
+- Remoto `Racknar0/software-boyaca`, rama `master`. Producción en `ssh losrones`, `/srv/software-boyaca/front`, PM2 `software-boyaca-front` y puerto de loopback 3300. Nginx Proxy Manager termina TLS. Hostinger registra el dominio y la zona DNS se gestiona en Cloudflare. Consulta `AGENTS.md` para publicar y recuperar una versión.
 - Vista de desarrollo en `127.0.0.1:3100`. Usar `--webpack` si Turbopack falla con el acceso a G: en el entorno aislado de Windows.

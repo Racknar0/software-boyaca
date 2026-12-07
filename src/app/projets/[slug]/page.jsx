@@ -1,6 +1,7 @@
 import { notFound, redirect } from "next/navigation";
 import SiteHeader from "@/components/SiteHeader/SiteHeader";
 import SiteFooter from "@/components/SiteFooter/SiteFooter";
+import { pageMetadata } from "../../site-metadata";
 import { solutions } from "../solutions";
 import "../Solutions.scss";
 
@@ -26,7 +27,13 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   const solution = solutions.find((item) => item.slug === slug);
-  return solution ? { title: solution.title, description: solution.summary } : {};
+  if (!solution) return {};
+
+  return pageMetadata({
+    path: `/projets/${solution.slug}`,
+    title: solution.title,
+    description: solution.summary,
+  });
 }
 
 export default async function SolutionPage({ params }) {
