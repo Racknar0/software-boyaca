@@ -1,5 +1,8 @@
 # Decisiones de la réplica
 
+- Ubicación actual: `G:/MultiVPS/SoftwareBoyaca/front`; referencias temporales en la carpeta hermana `../askane-rea`. Trasladado desde STLHUB por petición del usuario.
+- El hero sustituye el busto por una interpretación del Pantano de Vargas en marfil. La imagen está reflejada para apuntar hacia el interior desde la derecha; la lente y las partículas son efectos reales del runtime. Recurso final: `public/assets/pantano-vargas-marfil-inward.png`.
+
 - Base de referencia: `https://www.askane.agency/`, observada el 6 de diciembre de 2026 mediante REA. Esta primera etapa conserva contenido y diseño; los cambios de marca quedan para después.
 - Idioma del sitio: español por petición posterior del usuario. La traducción incluye JSX, metadatos, accesibilidad, SVG con texto editable y textos dinámicos del runtime; mantiene marcas, slugs y contenido gráfico de los casos de estudio. Fechas del calendario con configuración española.
 - Proyecto independiente Next.js 16.5 / React 19.3.1, JavaScript y SCSS. Se recuperaron 16 rutas y se convirtió su estructura a componentes JSX de servidor.

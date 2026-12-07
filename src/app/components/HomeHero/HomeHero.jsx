@@ -1,8 +1,17 @@
+import "./HomeHero.scss";
+
 // Estructura JSX recuperada de la referencia; recursos locales y comportamiento en SiteRuntime.
 export default function HomeHero() {
   return (
-    <section id={"hero"} className={"home-hero_component"}>
-      <img src={"/assets/6af47f847b5e385c47411010_home-hero-buste.avif"} loading={"lazy"} sizes={"(max-width: 3024px) 100vw, 3024px"} srcSet={"/assets/6af47f847b5e385c47411010_home-hero-buste-p-500.avif 500w, /assets/6af47f847b5e385c47411010_home-hero-buste-p-800.avif 800w, /assets/6af47f847b5e385c47411010_home-hero-buste-p-1080.avif 1080w, /assets/6af47f847b5e385c47411010_home-hero-buste-p-1600.avif 1600w, /assets/6af47f847b5e385c47411010_home-hero-buste-p-2000.avif 2000w, /assets/6af47f847b5e385c47411010_home-hero-buste-p-2600.avif 2600w, /assets/6af47f847b5e385c47411010_home-hero-buste.avif 3024w"} alt={"Estatua griega realzada con inteligencia artificial."} className={"home-hero_render"} />
+    <section id={"hero"} className={"home-hero_component home-hero_component--monument"}>
+      <img
+        src="/assets/pantano-vargas-marfil-inward.png"
+        width={1536}
+        height={1024}
+        fetchPriority="high"
+        alt="Interpretación en mármol marfil del monumento a los Lanceros del Pantano de Vargas, en Boyacá, orientado hacia el centro de la página."
+        className="home-hero_render"
+      />
       <div className={"home-hero_content"}>
         <div className={"home-hero_head"}>
           <p className={"home-hero_kicker"}>

@@ -1,0 +1,46 @@
+.home-hero_component--monument {
+  .home-hero_render {
+    inset: auto;
+    left: 69%;
+    top: 55%;
+    width: 60%;
+    height: auto;
+    max-height: 84%;
+    object-fit: contain;
+    object-position: center;
+    transform: translate(-50%, -50%);
+    mix-blend-mode: lighten;
+  }
+
+  @media (min-width: 768px) and (max-width: 991px) {
+    .home-hero_content {
+      width: 38%;
+    }
+
+    .home-hero_title {
+      font-size: 6.217vw;
+    }
+
+    .home-hero_text {
+      width: 100%;
+    }
+
+    .home-hero_render {
+      left: 75%;
+      top: 57%;
+      width: 52%;
+    }
+  }
+
+  @media (max-width: 767px) {
+    .home-hero_content {
+      padding-bottom: calc(66.6667vw + 112px);
+    }
+
+    .home-hero_render {
+      left: 50%;
+      top: 79%;
+      width: 94%;
+    }
+  }
+}
