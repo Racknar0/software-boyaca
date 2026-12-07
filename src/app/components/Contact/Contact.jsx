@@ -51,7 +51,7 @@ export default function Contact() {
       <div className="sb-shell sb-contact_layout">
         <div className="sb-contact_intro">
           <h2 id="contact-title">Hablemos de tu <em>proyecto.</em></h2>
-          <p>Prepara un resumen de lo que quieres construir, automatizar o mejorar. Incluye quién usará la solución y qué esperas poder hacer con ella.</p>
+          <p>Atendemos empresas de Duitama, Sogamoso, Tunja y otros municipios de Boyacá. Prepara un resumen de lo que quieres construir, automatizar o mejorar.</p>
           <ol>
             <li>Describe el proceso actual y dónde se atasca.</li>
             <li>Menciona las herramientas que ya usas y deben seguir conectadas.</li>

@@ -19,7 +19,7 @@ export default function SolutionsPage() {
           <header className="solutions-intro">
             <p className="solutions-kicker">Portafolio de soluciones</p>
             <h1>Software para problemas concretos.</h1>
-            <p>Explora cómo podría funcionar una tienda conectada al inventario, una app de trabajo en campo o un asistente que consulte tus documentos.</p>
+            <p>Explora soluciones para empresas de Duitama, Sogamoso, Tunja y otros municipios de Boyacá. Encuentra ejemplos de tiendas conectadas al inventario, apps de trabajo en campo y asistentes con IA.</p>
             <a className="sb-button sb-button--primary" href="#liste">Ver ejemplos <span aria-hidden="true">↓</span></a>
           </header>
 

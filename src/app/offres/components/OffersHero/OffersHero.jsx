@@ -6,8 +6,8 @@ export default function OffersHero() {
           <p className="sb-offers-label">Servicios de desarrollo</p>
           <h1 id="servicios-titulo">Software para hacer que tu empresa <em>funcione mejor.</em></h1>
           <p className="sb-offers-hero__description">
-            Construimos aplicaciones y conectamos los sistemas que usa tu equipo. También
-            nos ocupamos de la infraestructura y de las mejoras que llegan después del lanzamiento.
+            Desarrollamos software para empresas de Duitama, Sogamoso, Tunja y otros municipios de Boyacá.
+            Creamos aplicaciones, conectamos sistemas y preparamos la infraestructura para operar.
           </p>
           <div className="sb-offers-actions">
             <a className="sb-button sb-button--primary" href="#services">Explorar servicios <span aria-hidden="true">↓</span></a>

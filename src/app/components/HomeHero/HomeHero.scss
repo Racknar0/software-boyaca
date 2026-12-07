@@ -82,6 +82,10 @@
     margin: 26px 0;
     color: var(--sb-muted);
     font-size: clamp(1rem, 1.5vw, 1.23rem);
+
+    strong {
+      color: var(--sb-ink);
+    }
   }
 
   &_actions {

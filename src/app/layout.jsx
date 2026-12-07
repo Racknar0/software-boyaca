@@ -1,11 +1,11 @@
 import "@/styles/globals.scss";
-import { siteLogo, siteName, siteOrigin } from "./site-metadata";
+import { siteIcon, siteName, siteOrigin } from "./site-metadata";
 
 export const metadata = {
   metadataBase: new URL(siteOrigin),
   title: siteName,
   applicationName: siteName,
-  icons: { icon: { url: siteLogo, type: "image/png" } },
+  icons: { icon: { url: siteIcon, type: "image/png" } },
   twitter: { card: "summary_large_image" },
 };
 
