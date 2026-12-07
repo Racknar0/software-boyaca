@@ -28,10 +28,6 @@
     font-size: clamp(18px, 2.1vw, 26px);
     line-height: 1.5;
   }
-
-  .sb-button {
-    margin-top: 31px;
-  }
 }
 
 .solutions-kicker {
@@ -53,29 +49,6 @@
   letter-spacing: -0.05em;
 }
 
-.solutions-examples {
-  margin-bottom: clamp(60px, 10vw, 145px);
-  scroll-margin-top: 92px;
-}
-
-.solutions-section-heading {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(230px, 37%);
-  align-items: end;
-  gap: 15px 36px;
-  margin-bottom: 29px;
-}
-
-.solutions-section-heading p,
-.solutions-next p {
-  max-width: 50ch;
-  margin: 0;
-  color: var(--sb-muted);
-  font-size: clamp(16px, 1.5vw, 21px);
-  line-height: 1.5;
-}
-
-.solutions-next,
 .solution-pilot {
   border: 1px solid var(--sb-line);
   border-radius: 14px;
@@ -83,7 +56,6 @@
   background: var(--sb-surface);
 }
 
-.solutions-next p,
 .solution-pilot p {
   margin-top: 18px;
 }
@@ -217,7 +189,6 @@
     padding-top: 48px;
   }
 
-  .solutions-section-heading,
   .solution-context,
   .solution-detail-flow,
   .solution-scope div {

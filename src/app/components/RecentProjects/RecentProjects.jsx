@@ -254,12 +254,6 @@ export default function RecentProjects() {
           </div>
         </div>
       </div>
-
-      <div className="sb-shell">
-        <a className="sb-button home-solutions_link" href="/projets">
-          Explorar las soluciones <span aria-hidden="true">↗</span>
-        </a>
-      </div>
     </section>
   );
 }

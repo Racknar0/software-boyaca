@@ -15,7 +15,6 @@ const footerGroups = [
   {
     label: "Software Boyacá",
     links: [
-      ["Soluciones", "/projets"],
       ["Cómo trabajamos", "/#metodo"],
       ["Marcas", "/#clientes"],
       ["Preguntas frecuentes", "/#preguntas"],

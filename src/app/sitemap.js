@@ -5,7 +5,6 @@ export default function sitemap() {
   const paths = [
     "/",
     "/offres",
-    "/projets",
     "/mentions-legales",
     ...solutions.map(({ slug }) => `/projets/${slug}`),
   ];

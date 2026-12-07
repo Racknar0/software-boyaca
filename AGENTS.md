@@ -14,7 +14,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 - Repositorio independiente en `G:/MultiVPS/SoftwareBoyaca/front`. Remoto `https://github.com/Racknar0/software-boyaca.git` y rama de despliegue `master`.
 - Next.js App Router, React, JavaScript/JSX y SCSS. Conserva el español de Colombia en la interfaz, los metadatos, los textos de accesibilidad y los mensajes dinámicos.
-- Conserva las rutas `/offres` y `/projets` y sus enlaces existentes. Los ejemplos del portafolio ilustran posibles soluciones.
+- El catálogo usa `/offres`. El carrusel de ejemplos vive en `/#projets` y enlaza a las fichas `/projets/:slug`. `/projets` redirige de forma permanente a la sección de portada.
 - Los recursos de uso público viven en `public/`. El material de referencia en `../askane-rea/` queda fuera del repositorio y del despliegue.
 - La portada carga el monumento, la lente y los puntos desde recursos locales. Mantén la navegación con teclado y las alternativas para pantallas táctiles y para movimiento reducido.
 - La sección `#contact` de la portada recibe los enlaces existentes a contacto. El botón abre el WhatsApp oficial con un mensaje inicial editable que la persona puede revisar y enviar allí. Centraliza el número y el mensaje en el código. Guarda credenciales y claves fuera de Git.
@@ -71,15 +71,16 @@ npm run build
 ```
 
 4. Cuando el build termine, mueve la carpeta activa a `front-previo` dentro del mismo directorio temporal de esta publicación y pon la nueva `front` en `/srv/software-boyaca/front`. Reinicia exclusivamente `pm2 restart software-boyaca-front`. Realiza una publicación a la vez.
-5. Comprueba que el SHA activo sea el previsto y que respondan la portada, el catálogo y el portafolio desde el puerto interno y mediante HTTPS. Confirma que WWW redirija al dominio raíz. Después de verificar, guarda la lista de procesos con `pm2 save`.
+5. Comprueba que el SHA activo sea el previsto y que respondan la portada, el catálogo y una ficha de soluciones. Verifica que `/projets` devuelva 308 con destino `/#projets` y que WWW redirija al dominio raíz. Después de verificar, guarda la lista de procesos con `pm2 save`.
 
 ```bash
 git -C /srv/software-boyaca/front rev-parse HEAD
 pm2 describe software-boyaca-front
 curl --retry 8 --retry-connrefused -fsS -o /dev/null http://127.0.0.1:3300/
-for route in / /offres /projets; do
+for route in / /offres /projets/comercio-e-inventario; do
   curl -fsS -o /dev/null "https://software-boyaca.com$route"
 done
+curl -sSI https://software-boyaca.com/projets
 curl -sSI https://www.software-boyaca.com/
 ```
 

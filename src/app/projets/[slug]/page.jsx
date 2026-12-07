@@ -38,7 +38,7 @@ export async function generateMetadata({ params }) {
 
 export default async function SolutionPage({ params }) {
   const { slug } = await params;
-  if (formerProjectSlugs.has(slug)) redirect("/projets");
+  if (formerProjectSlugs.has(slug)) redirect("/#projets");
 
   const solutionIndex = solutions.findIndex((item) => item.slug === slug);
   if (solutionIndex === -1) notFound();
@@ -52,7 +52,7 @@ export default async function SolutionPage({ params }) {
       <main className="solutions-content solution-detail">
         <div className="sb-shell">
           <header className="solutions-intro">
-            <a className="solutions-text-link solution-back" href="/projets"><span aria-hidden="true">←</span> Todas las soluciones</a>
+            <a className="solutions-text-link solution-back" href="/#projets"><span aria-hidden="true">←</span> Volver a los ejemplos</a>
             <p className="solutions-kicker">Ejemplo de aplicación <span aria-hidden="true">/</span> {solution.category}</p>
             <h1>{solution.title}</h1>
             <p>{solution.summary}</p>

@@ -19,7 +19,7 @@ npm run build
 npm start
 ```
 
-El catálogo mantiene la ruta `/offres` y las soluciones mantienen `/projets`. Los casos anteriores redirigen al portafolio. Los ejemplos explican posibles proyectos y las marcas de clientes aparecen en la portada.
+El catálogo está en `/offres`. El carrusel `/#projets` muestra ejemplos y enlaza a sus fichas en `/projets/:slug`. Los casos anteriores y `/projets` redirigen al carrusel. Las marcas de clientes aparecen en la portada.
 
 El contacto abre WhatsApp con un mensaje inicial editable. La web se publica en [software-boyaca.com](https://software-boyaca.com/). El procedimiento de publicación en MultiVPS está en [AGENTS.md](./AGENTS.md).
 

@@ -6,7 +6,7 @@ export const metadata = {
   metadataBase: new URL(siteOrigin),
   title: siteName,
   applicationName: siteName,
-  icons: { icon: { url: siteIcon, type: "image/png" } },
+  icons: { icon: { url: siteIcon, type: "image/png", sizes: "256x256" } },
   twitter: { card: "summary_large_image" },
 };
 

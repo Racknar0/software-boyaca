@@ -12,7 +12,6 @@ export default function OffersProjects() {
           </div>
           <div className="sb-offers-actions">
             <a className="sb-button sb-button--primary" href="/#contact">Hablemos de tu proyecto <span aria-hidden="true">↗</span></a>
-            <a className="sb-button" href="/projets">Ver soluciones <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </div>

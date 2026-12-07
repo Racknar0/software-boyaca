@@ -7,7 +7,6 @@ import "./SiteHeader.scss";
 
 const navigation = [
   { id: "offers", href: "/offres", label: "Servicios" },
-  { id: "projects", href: "/projets", label: "Soluciones" },
   { id: "method", href: "/#metodo", label: "Cómo trabajamos" },
 ];
 
