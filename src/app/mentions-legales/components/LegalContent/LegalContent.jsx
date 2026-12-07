@@ -8,9 +8,9 @@ export default function LegalContent() {
         <h2 id="sitio">Acerca de Software Boyacá</h2>
         <p>Esta vista previa presenta servicios y ejemplos de soluciones de Software Boyacá. Las funciones, entregas, plazos y costos de cada proyecto se definen en una propuesta según su alcance.</p>
       </section>
-      <section aria-labelledby="resumen">
-        <h2 id="resumen">Resumen de tu proyecto</h2>
-        <p>El formulario de la portada procesa tus respuestas en el navegador. Al pulsar <strong>Copiar resumen</strong>, el texto se guarda en el portapapeles de tu dispositivo. Esta vista previa no recibe el contenido del formulario ni crea reservas.</p>
+      <section aria-labelledby="contacto">
+        <h2 id="contacto">Contacto por WhatsApp</h2>
+        <p>Los enlaces de contacto abren una conversación en WhatsApp con un mensaje inicial. Puedes editarlo y decidir si lo envías. WhatsApp gestiona la conversación según sus condiciones y su política de privacidad.</p>
         <p>Para describir una idea o un flujo de trabajo basta con información general. Evita incluir contraseñas, claves de acceso o información privada de otras personas.</p>
       </section>
       <section aria-labelledby="marcas">

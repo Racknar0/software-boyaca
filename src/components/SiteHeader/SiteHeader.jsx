@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
+import { whatsappUrl } from "@/app/site-metadata";
 import SiteBrand from "../SiteBrand/SiteBrand";
 import "./SiteHeader.scss";
 
@@ -46,7 +47,7 @@ export default function SiteHeader({ active = "home" }) {
               {label}
             </a>
           ))}
-          <a className="sb-header_contact" href="/#contact" onClick={() => setExpanded(false)}>
+          <a className="sb-header_contact" href={whatsappUrl} target="_blank" rel="noopener noreferrer" onClick={() => setExpanded(false)}>
             Hablemos <span aria-hidden="true">↗</span>
           </a>
         </nav>

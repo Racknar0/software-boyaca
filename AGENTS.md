@@ -17,7 +17,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 - Conserva las rutas `/offres` y `/projets` y sus enlaces existentes. Los ejemplos del portafolio ilustran posibles soluciones.
 - Los recursos de uso público viven en `public/`. El material de referencia en `../askane-rea/` queda fuera del repositorio y del despliegue.
 - La portada carga el monumento, la lente y los puntos desde recursos locales. Mantén la navegación con teclado y las alternativas para pantallas táctiles y para movimiento reducido.
-- El formulario prepara un resumen en el navegador. Conecta un canal de envío cuando se haya definido el destinatario. Guarda credenciales y claves fuera de Git.
+- La sección `#contact` de la portada recibe los enlaces existentes a contacto. El botón abre el WhatsApp oficial con un mensaje inicial editable que la persona puede revisar y enviar allí. Centraliza el número y el mensaje en el código. Guarda credenciales y claves fuera de Git.
 
 ## Entorno local
 

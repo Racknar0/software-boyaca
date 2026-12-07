@@ -1,4 +1,4 @@
-import { serviceArea } from "../../site-metadata";
+import { serviceArea, whatsappUrl } from "../../site-metadata";
 import "./HomeHero.scss";
 
 export default function HomeHero() {
@@ -20,8 +20,8 @@ export default function HomeHero() {
             Creamos sitios web, aplicaciones móviles y sistemas para empresas. Conectamos tus herramientas y automatizamos tareas con IA. Atendemos proyectos en <strong>{serviceArea}</strong>.
           </p>
           <div className="sb-hero_actions">
-            <a className="sb-button sb-button--primary" href="#contact">
-              Cuéntanos tu proyecto <span aria-hidden="true">↗</span>
+            <a className="sb-button sb-button--primary" href={whatsappUrl} target="_blank" rel="noopener noreferrer">
+              Escríbenos por WhatsApp <span aria-hidden="true">↗</span>
             </a>
             <a className="sb-button" href="/offres">
               Ver servicios <span aria-hidden="true">→</span>

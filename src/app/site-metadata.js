@@ -3,6 +3,8 @@ export const siteOrigin = "https://software-boyaca.com";
 export const siteLogo = "/assets/software-boyaca-vertical.png";
 export const siteIcon = "/assets/software-boyaca-map-icon.png";
 export const serviceArea = "Duitama, Sogamoso, Tunja y Boyacá";
+const whatsappMessage = "Hola, vengo de la web de Software Boyacá y quiero contarles sobre mi proyecto.";
+export const whatsappUrl = `https://wa.me/573132588093?text=${encodeURIComponent(whatsappMessage)}`;
 
 export function siteUrl(path) {
   if (path === "/") return siteOrigin;

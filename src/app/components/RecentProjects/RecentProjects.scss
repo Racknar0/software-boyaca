@@ -86,7 +86,8 @@
   }
 
   .home-solutions_nav {
-    width: min(calc(100% - var(--sb-gutter) * 2), 66rem);
+    // Keep the arrows clear of the floating contact link while the stage is pinned.
+    width: min(calc(100% - max(var(--sb-gutter), 88px) * 2), 66rem);
   }
 }
 

@@ -1,4 +1,5 @@
 import "@/styles/globals.scss";
+import WhatsAppFloat from "@/components/WhatsAppFloat/WhatsAppFloat";
 import { siteIcon, siteName, siteOrigin } from "./site-metadata";
 
 export const metadata = {
@@ -12,7 +13,10 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="es-CO">
-      <body>{children}</body>
+      <body>
+        {children}
+        <WhatsAppFloat />
+      </body>
     </html>
   );
 }
