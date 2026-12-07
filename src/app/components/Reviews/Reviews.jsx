@@ -1,101 +1,40 @@
-// Estructura JSX recuperada de la referencia; recursos locales y comportamiento en SiteRuntime.
-export default function Reviews() {
+import "./Reviews.scss";
+
+const questions = [
+  {
+    title: "¿Qué debería traer a la primera conversación?",
+    answer: "Cuéntanos qué proceso quieres mejorar, quién lo realiza y qué herramientas usa hoy. Un ejemplo de un día normal de trabajo, una captura o un archivo de muestra nos ayuda a entender el contexto.",
+  },
+  {
+    title: "¿Pueden trabajar con el software que ya usamos?",
+    answer: "Sí. Revisamos la documentación y los accesos disponibles para decidir si conviene integrar, modernizar por partes o reemplazar un módulo. Si la plataforma tiene una API, podemos evaluar el intercambio de datos con las demás herramientas.",
+  },
+  {
+    title: "¿Y si todavía estamos definiendo la idea?",
+    answer: "Podemos empezar con un prototipo del flujo principal. Tu equipo lo prueba y con esa retroalimentación definimos qué necesita la primera versión y qué puede esperar.",
+  },
+  {
+    title: "¿Cómo se manejan los datos si el proyecto usa IA?",
+    answer: "Primero acordamos qué información necesita la herramienta, quién puede consultarla y dónde se procesa. Para tareas sensibles, también definimos cuándo una persona debe revisar el resultado.",
+  },
+];
+
+export default function ProjectQuestions() {
   return (
-    <section id={"temoignages"} className={"home-reviews_component"}>
-      <div className={"home-container"}>
-        <h2 className={"home-reviews_title"}>
-          {"¡Nuestros clientes te lo cuentan "}
-          <span className={"home-reviews_title-em"}>
-            {"mejor que nosotros!"}
-          </span>
-        </h2>
-        <div className={"home-reviews_grid"}>
-          <article className={"home-reviews_card is-wide"}>
-            <div className={"home-reviews_visual"}>
-              <img src={"/assets/6af4c8c33f34dee0a8f5efba_temoignage-sifflet.avif"} loading={"lazy"} sizes={"(max-width: 1200px) 100vw, 1200px"} srcSet={"/assets/6af4c8c33f34dee0a8f5efba_temoignage-sifflet-p-500.avif 500w, /assets/6af4c8c33f34dee0a8f5efba_temoignage-sifflet-p-800.avif 800w, /assets/6af4c8c33f34dee0a8f5efba_temoignage-sifflet-p-1080.avif 1080w, /assets/6af4c8c33f34dee0a8f5efba_temoignage-sifflet.avif 1200w"} alt={"Interfaz de Sentinel que detecta anomalías en los pedidos diarios, con alertas sobre distribución, métricas, actualización de datos y cambios de esquema, además de supervisión automática de valores nulos y variaciones de correlación."} className={"home-reviews_visual-img"} />
-              <div className={"home-reviews_fade"}></div>
-            </div>
-            <div className={"home-reviews_card-inner is-wide"}>
-              <p className={"home-reviews_quote is-wide"}>
-                {"«"}
-                {" "}
-                {"Recomiendo Askane sin dudarlo si buscas un colaborador de confianza."}
-                {" "}
-                {"»"}
-              </p>
-              <div className={"home-reviews_who"}>
-                <div className={"home-reviews_name"}>
-                  {"Lindsay King"}
-                </div>
-                <div className={"home-reviews_role"}>
-                  {"Responsable de marketing integrado "}
-                  {"y"}
-                  {" estrategia de marca, Sifflet Data"}
-                </div>
-              </div>
-              <img src={"/assets/6af4c8c4778020294b0fd3ec_temoignage-logo-sifflet.avif"} loading={"lazy"} alt={"Sifflet Data"} className={"home-reviews_logo"} />
-            </div>
-          </article>
-          <article className={"home-reviews_card"}>
-            <div className={"home-reviews_card-inner"}>
-              <p className={"home-reviews_quote"}>
-                {"«"}
-                {" "}
-                {"Valoré mucho su capacidad de respuesta, su creatividad y el trato humano durante todo el proceso."}
-                {" "}
-                {"»"}
-              </p>
-              <div className={"home-reviews_who"}>
-                <div className={"home-reviews_name"}>
-                  {"Benoît Duhamel"}
-                </div>
-                <div className={"home-reviews_role"}>
-                  {"Director general "}
-                  {"y"}
-                  {" fundador, S"}
-                </div>
-              </div>
-            </div>
-          </article>
-          <article className={"home-reviews_card"}>
-            <div className={"home-reviews_card-inner"}>
-              <p className={"home-reviews_quote"}>
-                {"«"}
-                {" "}
-                {"La web ha quedado espectacular y volvería a trabajar con vosotros con los ojos cerrados."}
-                {" "}
-                {"»"}
-              </p>
-              <div className={"home-reviews_who"}>
-                <div className={"home-reviews_name"}>
-                  {"Isabelle Lejeune"}
-                </div>
-                <div className={"home-reviews_role"}>
-                  {"Responsable de marketing, Joko"}
-                </div>
-              </div>
-              <img src={"/assets/6af4c8c4caf991bd0b1d6699_temoignage-logo-joko.avif"} loading={"lazy"} alt={"Joko"} className={"home-reviews_logo"} />
-            </div>
-          </article>
-          <article className={"home-reviews_card is-wide"}>
-            <div className={"home-reviews_visual"}>
-              <img src={"/assets/6af65b1e85943eaa9628aa2a_4%20%C2%B7%202_1.avif"} loading={"lazy"} sizes={"(max-width: 3200px) 100vw, 3200px"} srcSet={"/assets/6af65b1e85943eaa9628aa2a_4%20%C2%B7%202_1-p-500.png 500w, /assets/6af65b1e85943eaa9628aa2a_4%20%C2%B7%202_1-p-800.png 800w, /assets/6af65b1e85943eaa9628aa2a_4%20%C2%B7%202_1.avif 3200w"} alt={"Interfaz web de Smart Property con una galería de imágenes y vídeos, filtros de marketing y comunicación, y opciones para editar, duplicar, desactivar o descargar. Un panel lateral permite configurar fechas, horarios, temperatura y previsión meteorológica."} className={"home-reviews_visual-img"} />
-              <div className={"home-reviews_fade"}></div>
-            </div>
-            <div className={"home-reviews_card-inner is-wide"}>
-              <p className={"home-reviews_quote is-wide"}>
-                {"¡La mejor agencia! Buen ambiente y un gran resultado final, desde hace ya 5 años."}
-              </p>
-              <div className={"home-reviews_who"}>
-                <div className={"home-reviews_name"}>
-                  {"Oussama Abbou"}
-                </div>
-                <div className={"home-reviews_role"}>
-                  {"Director general y fundador, SmartProspective"}
-                </div>
-              </div>
-            </div>
-          </article>
+    <section id="preguntas" className="sb-questions" aria-labelledby="preguntas-titulo">
+      <div className="sb-questions-inner">
+        <div className="sb-questions-intro">
+          <h2 id="preguntas-titulo">Antes de empezar</h2>
+          <p>Ya sea que tengas una idea por definir o un sistema en uso, podemos ayudarte a decidir el siguiente paso.</p>
+          <a href="#contact">Conversemos sobre tu proyecto <span aria-hidden="true">↗</span></a>
+        </div>
+        <div className="sb-questions-list">
+          {questions.map((question) => (
+            <details key={question.title}>
+              <summary>{question.title}<span aria-hidden="true"></span></summary>
+              <p>{question.answer}</p>
+            </details>
+          ))}
         </div>
       </div>
     </section>

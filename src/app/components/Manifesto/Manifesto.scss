@@ -1,0 +1,70 @@
+.sb-positioning {
+  background: var(--sb-bg, #101011);
+  color: var(--sb-ink, #f6f2e8);
+  padding-block: clamp(80px, 10vw, 158px);
+}
+
+.sb-positioning-inner {
+  --positioning-gutter: var(--sb-gutter, clamp(20px, 5vw, 76px));
+  width: min(calc(100% - var(--positioning-gutter) - var(--positioning-gutter)), var(--sb-max, 1440px));
+  margin-inline: auto;
+  padding-inline-start: clamp(22px, 4vw, 56px);
+  border-inline-start: 1px solid var(--sb-accent, #e6ff83);
+}
+
+.sb-positioning-origin {
+  margin: 0 0 clamp(16px, 3vw, 38px);
+  color: var(--sb-muted, #b7b3ae);
+  font-size: 0.9rem;
+}
+
+.sb-positioning h2 {
+  max-width: 19ch;
+  margin: 0;
+  font-size: clamp(2.35rem, 6.6vw, 6.5rem);
+  font-weight: 540;
+  line-height: 1.02;
+  letter-spacing: -0.065em;
+  text-wrap: balance;
+}
+
+.sb-positioning h2 em {
+  display: block;
+  color: var(--sb-accent, #e6ff83);
+  font-style: normal;
+}
+
+.sb-positioning-detail {
+  max-width: 55ch;
+  margin: clamp(22px, 3.3vw, 48px) 0 0;
+  color: var(--sb-muted, #b7b3ae);
+  font-size: clamp(1.05rem, 1.45vw, 1.3rem);
+  line-height: 1.6;
+}
+
+@supports (animation-timeline: view()) and (animation-range: cover 0% cover 100%) {
+  @media screen and (prefers-reduced-motion: no-preference) {
+    .sb-positioning-inner {
+      view-timeline: --sb-positioning-focus block;
+    }
+
+    .sb-positioning-word {
+      display: inline-block;
+      animation: sb-positioning-focus ease-out both;
+      animation-timeline: --sb-positioning-focus;
+      animation-range: cover var(--focus-start) cover calc(var(--focus-start) + 15%);
+    }
+  }
+}
+
+@keyframes sb-positioning-focus {
+  from {
+    filter: blur(clamp(0.24rem, 0.075em, 0.55rem));
+    opacity: 0.36;
+  }
+
+  to {
+    filter: blur(0);
+    opacity: 1;
+  }
+}

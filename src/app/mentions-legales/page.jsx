@@ -1,14 +1,18 @@
-import SiteRuntime from "@/components/SiteRuntime/SiteRuntime";
-import "@/styles/reference/mentions-legales.css";
+import SiteHeader from "@/components/SiteHeader/SiteHeader";
+import SiteFooter from "@/components/SiteFooter/SiteFooter";
 import LegalContent from "./components/LegalContent/LegalContent";
 
-export const metadata = {"title": "Aviso legal · Askane", "description": "Aviso legal de Askane: presentación del sitio, condiciones de uso, propiedad intelectual, gestión de datos personales y cookies."};
+export const metadata = {
+  title: "Acerca de este sitio y privacidad",
+  description: "Información sobre la vista previa de Software Boyacá y el funcionamiento del resumen de proyecto.",
+};
 
 export default function Page() {
   return (
-    <div className={"page-wrapper"}>
+    <>
+      <SiteHeader active="legal" />
       <LegalContent />
-      <SiteRuntime page="legal" pageId="695fe687dbf5be68d4c14a4d" />
-    </div>
+      <SiteFooter />
+    </>
   );
 }

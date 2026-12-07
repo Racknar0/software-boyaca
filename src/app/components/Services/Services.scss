@@ -1,0 +1,142 @@
+.sb-home-services {
+  padding-block: clamp(3.75rem, 8vw, 8rem);
+  scroll-margin-top: 5rem;
+  background: var(--sb-bg, #101011);
+  color: var(--sb-ink, #f6f2e8);
+
+  h2, h3, p {
+    margin: 0;
+    color: inherit;
+  }
+
+  a:focus-visible {
+    outline: 2px solid var(--sb-accent, #e6ff83);
+    outline-offset: 0.25rem;
+  }
+}
+
+.sb-home-services__header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.6fr);
+  gap: clamp(0.85rem, 4vw, 4rem);
+  align-items: end;
+  margin-bottom: clamp(1.6rem, 4vw, 3rem);
+
+  > p {
+    max-width: 24rem;
+    color: var(--sb-muted, #b7b3ae);
+    font-size: clamp(1rem, 1.25vw, 1.15rem);
+    line-height: 1.6;
+  }
+
+  h2 {
+    max-width: 19ch;
+    font-size: clamp(2.4rem, 5.35vw, 5.3rem);
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.045em;
+    text-wrap: balance;
+  }
+
+  .sb-home-services__label {
+    margin: 0 0 0.8rem;
+    font-size: 0.875rem;
+    font-weight: 650;
+    color: var(--sb-accent, #e6ff83);
+  }
+}
+
+.sb-home-services__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.7rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.sb-home-services__card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  height: 100%;
+  gap: 0.65rem;
+  min-height: clamp(12rem, 16vw, 16rem);
+  padding: clamp(1.1rem, 1.9vw, 1.75rem);
+  border: 1px solid var(--sb-line, #ffffff20);
+  border-radius: 0.7rem;
+  color: var(--sb-ink, #f6f2e8);
+  background: var(--sb-surface, #19191c);
+  text-decoration: none;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+
+  &:hover {
+    border-color: var(--sb-accent, #e6ff83);
+    background: #222428;
+  }
+
+  h3 {
+    font-size: clamp(1.3rem, 2vw, 2rem);
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+    text-wrap: balance;
+  }
+
+  p {
+    color: var(--sb-muted, #b7b3ae);
+    font-size: 0.96rem;
+    line-height: 1.5;
+  }
+}
+
+.sb-home-services__grid li:first-child .sb-home-services__card {
+  background: linear-gradient(125deg, #e6ff8321, transparent 85%), var(--sb-surface, #19191c);
+}
+
+.sb-home-services__arrow {
+  align-self: flex-end;
+  margin-bottom: auto;
+  color: var(--sb-accent, #e6ff83);
+  font-size: 1.3rem;
+  line-height: 1;
+}
+
+.sb-home-services__all {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 1.6rem;
+  color: var(--sb-accent, #e6ff83);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25em;
+  font-weight: 650;
+}
+
+@media (max-width: 1050px) {
+  .sb-home-services__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .sb-home-services__header {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 530px) {
+  .sb-home-services__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .sb-home-services__card {
+    min-height: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sb-home-services__card {
+    transition: none;
+  }
+}

@@ -1,13 +1,24 @@
-// Estructura JSX recuperada de la referencia; recursos locales y comportamiento en SiteRuntime.
-export default function ProjectList() {
+import { solutions } from "../../solutions";
+import "./ProjectList.scss";
+
+export default function ProjectList({ compact = false }) {
   return (
-    <section id={"liste"} className={"prj-list"}>
-      <div className={"home-container"}>
-        <h2 className={"prj-list_title"}>
-          {"Todos los proyectos, en una lista"}
-        </h2>
-        <ul role={"list"} className={"prj-list_grid"}></ul>
-      </div>
-    </section>
+    <ul className={compact ? "solution-grid solution-grid--compact" : "solution-grid"} role="list">
+      {solutions.map(({ slug, category, title, summary, flow }) => (
+        <li key={slug}>
+          <a href={`/projets/${slug}`} className="solution-card">
+            <p className="solution-card_category">{category}</p>
+            <h3>{title}</h3>
+            <p className="solution-card_summary">{summary}</p>
+            {!compact && (
+              <ul className="solution-card_flow" aria-label="Flujo propuesto" role="list">
+                {flow.map(([step]) => <li key={step}>{step}</li>)}
+              </ul>
+            )}
+            <span className="solution-card_arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+      ))}
+    </ul>
   );
 }

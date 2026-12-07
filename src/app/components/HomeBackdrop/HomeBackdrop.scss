@@ -1,0 +1,55 @@
+.sb-home-backdrop {
+  --sb-dot-spacing: 19px;
+  --sb-spot-size: 420px;
+  --sb-spot-opacity: 0;
+
+  &[data-pointer-active] {
+    --sb-spot-opacity: 0.88;
+  }
+
+  > main > section:not(.home-hero_component),
+  > footer {
+    --sb-dot-color: #ecefe019;
+    --sb-spot-color: #e6ff837a;
+    --sb-dot-offset-x: 0px;
+    --sb-dot-offset-y: 0px;
+
+    position: relative;
+    isolation: isolate;
+
+    &::before,
+    &::after {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background-size: var(--sb-dot-spacing) var(--sb-dot-spacing);
+      background-position: calc(-1 * var(--sb-dot-offset-x)) calc(-1 * var(--sb-dot-offset-y));
+    }
+
+    &::before {
+      content: "";
+      background-image: radial-gradient(circle, var(--sb-dot-color) 0.5px, transparent 1px);
+    }
+
+    @media (any-hover: hover) and (any-pointer: fine) and (prefers-reduced-motion: no-preference) {
+      &::after {
+        content: "";
+        background-image: radial-gradient(circle, var(--sb-spot-color) 0.7px, transparent 1.2px);
+        mask-image: radial-gradient(circle, #000 0%, #0009 39%, transparent 71%);
+        mask-size: var(--sb-spot-size) var(--sb-spot-size);
+        mask-position:
+          calc(var(--sb-pointer-x, 0px) - var(--sb-dot-offset-x) - var(--sb-spot-size) / 2)
+          calc(var(--sb-pointer-y, 0px) - var(--sb-dot-offset-y) - var(--sb-spot-size) / 2);
+        mask-repeat: no-repeat;
+        opacity: var(--sb-spot-opacity);
+        transition: opacity 200ms ease;
+      }
+    }
+  }
+
+  > main > section:is(.sb-method, .sb-questions) {
+    --sb-dot-color: #22282019;
+    --sb-spot-color: #414c2670;
+  }
+}

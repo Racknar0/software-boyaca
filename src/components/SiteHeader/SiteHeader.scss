@@ -1,0 +1,148 @@
+.sb-header {
+  position: relative;
+  z-index: 4;
+  border-bottom: 1px solid var(--sb-line);
+  background: var(--sb-bg);
+
+  &_inner {
+    width: min(calc(100% - var(--sb-gutter) * 2), var(--sb-max));
+    min-height: 76px;
+    margin-inline: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+
+  &_nav {
+    display: flex;
+    gap: clamp(20px, 3vw, 48px);
+    align-items: center;
+    font-size: 0.94rem;
+    font-weight: 600;
+
+    a {
+      color: var(--sb-muted);
+      text-decoration: none;
+
+      &:hover,
+      &[aria-current="page"] {
+        color: var(--sb-ink);
+      }
+    }
+
+    .sb-header_contact {
+      display: inline-flex;
+      align-items: center;
+      gap: 16px;
+      padding: 10px 15px;
+      border: 1px solid var(--sb-line);
+      border-radius: 8px;
+      color: var(--sb-ink);
+
+      span {
+        color: var(--sb-accent);
+      }
+
+      &:hover {
+        border-color: var(--sb-accent);
+      }
+    }
+  }
+
+  &_toggle {
+    display: none;
+  }
+
+  @media (max-width: 760px) {
+    &_inner {
+      min-height: 66px;
+    }
+
+    &_toggle {
+      display: inline-flex;
+      gap: 10px;
+      align-items: center;
+      padding: 8px 11px;
+      color: var(--sb-ink);
+      background: transparent;
+      border: 1px solid var(--sb-line);
+      border-radius: 8px;
+
+      span {
+        color: var(--sb-accent);
+        line-height: 1;
+      }
+    }
+
+    &_nav {
+      position: absolute;
+      inset: 100% 0 auto;
+      display: none;
+      align-items: stretch;
+      gap: 0;
+      padding: 8px var(--sb-gutter) 24px;
+      background: var(--sb-bg);
+      border-bottom: 1px solid var(--sb-line);
+
+      &[data-open="true"] {
+        display: grid;
+      }
+
+      > a {
+        padding-block: 13px;
+      }
+
+      .sb-header_contact {
+        justify-self: start;
+        margin-top: 7px;
+      }
+    }
+  }
+}
+
+.sb-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--sb-ink);
+  text-decoration: none;
+  font-size: clamp(0.98rem, 2.6vw, 1.22rem);
+  font-weight: 500;
+  letter-spacing: -0.045em;
+  white-space: nowrap;
+
+  strong {
+    font-weight: 700;
+  }
+
+  &_mark {
+    position: relative;
+    flex: none;
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background: var(--sb-accent);
+    color: var(--sb-bg);
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 12px;
+      left: 8px;
+      width: 9px;
+      height: 9px;
+      border-top: 2px solid;
+      border-right: 2px solid;
+      transform: rotate(45deg);
+    }
+
+    > span {
+      position: absolute;
+      top: 21px;
+      left: 19px;
+      width: 8px;
+      border-top: 2px solid;
+    }
+  }
+}

@@ -1,0 +1,108 @@
+.sb-method {
+  background: #f2eee4;
+  color: #191b15;
+  padding-block: clamp(64px, 9vw, 130px);
+  scroll-margin-top: 6rem;
+}
+
+.sb-method-inner {
+  --method-gutter: var(--sb-gutter, clamp(20px, 5vw, 76px));
+  width: min(calc(100% - var(--method-gutter) - var(--method-gutter)), var(--sb-max, 1440px));
+  margin-inline: auto;
+}
+
+.sb-method-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 30rem);
+  align-items: end;
+  gap: 1.3rem 3rem;
+  margin-bottom: clamp(25px, 4vw, 62px);
+}
+
+.sb-method-header h2 {
+  margin: 0;
+  font-size: clamp(2.35rem, 5vw, 5rem);
+  font-weight: 550;
+  line-height: 1;
+  letter-spacing: -0.06em;
+}
+
+.sb-method-header p {
+  margin: 0;
+  color: #464b39;
+  font-size: clamp(1.05rem, 1.55vw, 1.3rem);
+  line-height: 1.5;
+}
+
+.sb-method-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(10px, 1.7vw, 24px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sb-method-step {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(20px, 3vw, 40px);
+  min-width: 0;
+  margin: 0;
+  padding: clamp(20px, 2.7vw, 42px);
+  border: 1px solid #d9d7c8;
+  border-radius: 12px;
+  background: #f9f7ef;
+}
+
+.sb-method-step-number {
+  width: 2.45rem;
+  height: 2.45rem;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #252c15;
+  background: var(--sb-accent, #e6ff83);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.sb-method-step h3 {
+  margin: 0 0 0.65rem;
+  font-size: clamp(1.3rem, 2.25vw, 2.15rem);
+  font-weight: 580;
+  letter-spacing: -0.04em;
+  line-height: 1.12;
+}
+
+.sb-method-step-content p,
+.sb-method-deliverable {
+  margin: 0;
+  color: #424536;
+  font-size: 0.98rem;
+  line-height: 1.55;
+}
+
+.sb-method-deliverable {
+  margin-top: auto;
+  padding-top: 0.9rem;
+  border-top: 1px solid #d9d7c8;
+}
+
+.sb-method-deliverable strong {
+  display: block;
+  margin-block-end: 0.3rem;
+  color: #262d18;
+  font-size: 0.84rem;
+}
+
+@media (max-width: 780px) {
+  .sb-method-header,
+  .sb-method-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .sb-method-header p {
+    max-width: 50ch;
+  }
+}

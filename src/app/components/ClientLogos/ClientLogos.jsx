@@ -1,66 +1,63 @@
-// Estructura JSX recuperada de la referencia; recursos locales y comportamiento en SiteRuntime.
+"use client";
+
+import Image from "next/image";
+import { useState } from "react";
+import "./ClientLogos.scss";
+
+const logos = [
+  { name: "Biozonos", src: "/assets/clientes/biozonos.png", width: 424, height: 190 },
+  { name: "Los Rones", src: "/assets/clientes/los-rones.png", width: 3375, height: 3375 },
+  { name: "STL-Gratis", src: "/assets/clientes/stl-gratis.png", width: 1672, height: 650 },
+  { name: "Momcafé", src: "/assets/referencias/momcafe.png", width: 200, height: 193 },
+  { name: "Peslac", src: "/assets/referencias/peslac.png", width: 192, height: 196 },
+  { name: "Esencias del Jardín", src: "/assets/referencias/esencias-del-jardin.png", width: 325, height: 315, treatment: "silhouette" },
+  { name: "Ovinos El Cayado", src: "/assets/referencias/el-cayado.png", width: 225, height: 195 },
+  { name: "Cervecería Ciudad Perdida", src: "/assets/referencias/ciudad-perdida.png", width: 188, height: 167 },
+  { name: "Impacta Comercializadora", src: "/assets/referencias/impacta.png", width: 269, height: 360, treatment: "silhouette" },
+];
+
 export default function ClientLogos() {
+  const [paused, setPaused] = useState(false);
+
   return (
-    <section className={"home-logos_component"}>
-      <div className={"home-container"}>
-        <div className={"home-logos_header"}>
-          <p className={"home-logos_label"}>
-            {"Confían en nosotros"}
-          </p>
-          <p className={"home-logos_caption"}>
-            {"Joko, Sifflet, Gigi y unos cuantos más."}
-          </p>
+    <section id="clientes" className="sb-clients" aria-labelledby="clientes-titulo">
+      <div className="sb-clients-inner">
+        <div className="sb-clients-heading">
+          <h2 id="clientes-titulo">Marcas</h2>
+          <button
+            type="button"
+            className="sb-clients-control"
+            aria-controls="clientes-cinta"
+            aria-label={paused ? "Reanudar cinta de marcas" : "Pausar cinta de marcas"}
+            onClick={() => setPaused((previous) => !previous)}
+          >
+            {paused ? "Reanudar" : "Pausar"}
+          </button>
         </div>
-        <div className={"home-logos_list w-dyn-list"}>
-          <div role={"list"} className={"home-logos_grid w-dyn-items"}>
-            <div role={"listitem"} className={"home-logos_cell w-dyn-item"}>
-              <div className={"home-logos_mark"}></div>
-              <img src={"/assets/6af60d915ff14eaf687b9b6b_6af60caf9666c2c5bdc2f335_cms-logotype.avif"} loading={"lazy"} alt={"Joko"} className={"home-logos_logo"} />
-            </div>
-            <div role={"listitem"} className={"home-logos_cell w-dyn-item"}>
-              <div className={"home-logos_mark"}></div>
-              <img src={"/assets/6af60d915ff14eaf687b9b6f_6af60caf8d47776f889fe709_cms-group-208.avif"} loading={"lazy"} alt={"Sifflet Data"} className={"home-logos_logo"} />
-            </div>
-            <div role={"listitem"} className={"home-logos_cell w-dyn-item"}>
-              <div className={"home-logos_mark"}></div>
-              <img src={"/assets/6af60d905ff14eaf687b9b57_6af60cb09666c2c5bdc2f367_cms-image-8.avif"} loading={"lazy"} alt={"Université de Lille"} className={"home-logos_logo"} />
-            </div>
-            <div role={"listitem"} className={"home-logos_cell w-dyn-item"}>
-              <div className={"home-logos_mark"}></div>
-              <img src={"/assets/6af60d915ff14eaf687b9b7e_6af60cae0558494a14cb5476_cms-supplyos_horizontal_blacklogo-classique.avif"} loading={"lazy"} alt={"Supply OS"} className={"home-logos_logo"} />
-            </div>
-            <div role={"listitem"} className={"home-logos_cell w-dyn-item"}>
-              <div className={"home-logos_mark"}></div>
-              <img src={"/assets/6af60d905ff14eaf687b9b65_6af60caf0c1b7dac08c7f020_cms-group-1000003046.avif"} loading={"lazy"} alt={"Gigi"} className={"home-logos_logo"} />
-            </div>
-            <div role={"listitem"} className={"home-logos_cell w-dyn-item"}>
-              <div className={"home-logos_mark"}></div>
-              <img src={"/assets/6af60d905ff14eaf687b9b5d_6af60cb09666c2c5bdc2f353_cms-image-7.avif"} loading={"lazy"} alt={"Kimple"} className={"home-logos_logo"} />
-            </div>
-            <div role={"listitem"} className={"home-logos_cell w-dyn-item"}>
-              <div className={"home-logos_mark"}></div>
-              <img src={"/assets/6af60d915ff14eaf687b9b73_6af60cae844597257dfd7a87_cms-logo-smart-couleur-1.avif"} loading={"lazy"} alt={"smart prospective"} className={"home-logos_logo"} />
-            </div>
-            <div role={"listitem"} className={"home-logos_cell w-dyn-item"}>
-              <div className={"home-logos_mark"}></div>
-              <img src={"/assets/6af60d905ff14eaf687b9b5a_6af60cb074894db4d28c437e_cms-frame-2147229698.avif"} loading={"lazy"} alt={"Tortilla"} className={"home-logos_logo"} />
-            </div>
-            <div role={"listitem"} className={"home-logos_cell w-dyn-item"}>
-              <div className={"home-logos_mark"}></div>
-              <img src={"/assets/6af60d915ff14eaf687b9b9e_6af60caf82fd90e26ac9582e_cms-mask-group-3.avif"} loading={"lazy"} alt={"ileo"} className={"home-logos_logo"} />
-            </div>
-            <div role={"listitem"} className={"home-logos_cell w-dyn-item"}>
-              <div className={"home-logos_mark"}></div>
-              <img src={"/assets/6af6540ae588bb6f471dd422_Logo%20HelloAssoB.png"} loading={"lazy"} alt={"HelloAsso"} sizes={"100vw"} srcSet={"/assets/6af6540ae588bb6f471dd422_Logo%20HelloAssoB-p-500.png 500w, /assets/6af6540ae588bb6f471dd422_Logo%20HelloAssoB-p-800.png 800w, /assets/6af6540ae588bb6f471dd422_Logo%20HelloAssoB-p-1080.png 1080w, /assets/6af6540ae588bb6f471dd422_Logo%20HelloAssoB.png 1262w"} className={"home-logos_logo"} />
-            </div>
-            <div role={"listitem"} className={"home-logos_cell w-dyn-item"}>
-              <div className={"home-logos_mark"}></div>
-              <img src={"/assets/6af60d905ff14eaf687b9b54_6af60cb0515969a1c8eee07c_cms-rectangle.avif"} loading={"lazy"} alt={"CMA Grand EST"} className={"home-logos_logo"} />
-            </div>
-            <div role={"listitem"} className={"home-logos_cell w-dyn-item"}>
-              <div className={"home-logos_mark"}></div>
-              <img src={"/assets/6af60d915ff14eaf687b9b7a_6af60cae82fd90e26ac957d9_cms-mask-group-1.avif"} loading={"lazy"} alt={"poke me"} className={"home-logos_logo"} />
-            </div>
+        <div className="sb-clients-viewport" id="clientes-cinta">
+          <div className="sb-clients-track" data-paused={paused}>
+            {[false, true].map((duplicate) => (
+              <ul
+                key={duplicate ? "duplicate" : "brands"}
+                className="sb-clients-sequence"
+                role="list"
+                aria-hidden={duplicate || undefined}
+              >
+                {logos.map(({ name, src, width, height, treatment }) => (
+                  <li key={name}>
+                    <Image
+                      src={src}
+                      alt={duplicate ? "" : name}
+                      width={width}
+                      height={height}
+                      sizes="(max-width: 480px) 102px, 140px"
+                      loading="eager"
+                      data-treatment={treatment}
+                    />
+                  </li>
+                ))}
+              </ul>
+            ))}
           </div>
         </div>
       </div>

@@ -1,32 +1,29 @@
 import SiteHeader from "@/components/SiteHeader/SiteHeader";
-import SiteRuntime from "@/components/SiteRuntime/SiteRuntime";
-import "@/styles/reference/offres.css";
+import SiteFooter from "@/components/SiteFooter/SiteFooter";
 import OffersHero from "./components/OffersHero/OffersHero";
 import ServiceCatalog from "./components/ServiceCatalog/ServiceCatalog";
 import QualityCharter from "./components/QualityCharter/QualityCharter";
-import Testimonials from "./components/Testimonials/Testimonials";
-import Booking from "./components/Booking/Booking";
-import OffersFaq from "./components/OffersFaq/OffersFaq";
 import OffersProjects from "./components/OffersProjects/OffersProjects";
-import OffersFooter from "./components/OffersFooter/OffersFooter";
+import OffersFaq from "./components/OffersFaq/OffersFaq";
+import "./Offers.scss";
 
-export const metadata = {"title": "Servicios y precios · Askane, estudio de diseño aumentado", "description": "Identidad de marca, sitios web, UX y animación para empresas emergentes B2B. Servicios con precios iniciales claros, compromiso con la IA y reserva en 15 minutos."};
+export const metadata = {
+  title: "Servicios de desarrollo de software",
+  description: "Desarrollo web y móvil, software a la medida, integraciones con IA, infraestructura, analítica y mantenimiento desde Boyacá, Colombia.",
+};
 
 export default function Page() {
   return (
-    <div className={"page-wrapper"}>
+    <div className="page-wrapper">
       <SiteHeader active="offers" />
-      <main className={"main-wrapper"}>
+      <main className="sb-offers">
         <OffersHero />
         <ServiceCatalog />
         <QualityCharter />
-        <Testimonials />
-        <Booking />
-        <OffersFaq />
         <OffersProjects />
-        <OffersFooter />
+        <OffersFaq />
       </main>
-      <SiteRuntime page="offers" pageId="6aea0c381d98234e51f4831b" />
+      <SiteFooter page="offers" />
     </div>
   );
 }

@@ -1,33 +1,20 @@
-// Estructura JSX recuperada de la referencia; recursos locales y comportamiento en SiteRuntime.
 export default function OffersProjects() {
   return (
-    <section data-offres-pr={""} className={"offres-pr_section"}>
-      <div data-end-in={""} className={"offres-pr_card"}>
-        <div className={"offres-pr_text"}>
-          <h2 className={"offres-pr_title"}>
-            <span className={"offres-pr_line"}>
-              {"Recomiéndanos un cliente,"}
-            </span>
-            <span className={"offres-pr_line-accent"}>
-              {"y te damos el"}
-              <span className={"offres-pr_accent"}>
-                <span className={"span-h2-script"}>
-                  {"10 %."}
-                </span>
-              </span>
-            </span>
-          </h2>
-          <p className={"offres-pr_para"}>
-            {"Por cada persona que nos recomiendes y se convierta en cliente."}
-          </p>
-        </div>
-        <a href={"#rdv"} className={"offres-pr_btn w-inline-block"}>
+    <section id="rdv" className="sb-offers-section" aria-labelledby="continuidad-titulo">
+      <div className="sb-shell">
+        <div className="sb-offers-continuity">
           <div>
-            {"Quiero recomendar a alguien"}
+            <h2 id="continuidad-titulo">Acompañamiento después del lanzamiento</h2>
+            <p>
+              Si tu software necesita atención continua, podemos definir un plan de soporte
+              mensual con monitoreo, respaldos y una lista de mejoras priorizada con tu equipo.
+            </p>
           </div>
-          <div className={"offres-cta_sep"}></div>
-          <div className={"offres-cta_icon"}></div>
-        </a>
+          <div className="sb-offers-actions">
+            <a className="sb-button sb-button--primary" href="/#contact">Hablemos de tu proyecto <span aria-hidden="true">↗</span></a>
+            <a className="sb-button" href="/projets">Ver soluciones <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
       </div>
     </section>
   );
