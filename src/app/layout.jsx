@@ -1,11 +1,11 @@
 import "@/styles/globals.scss";
-import { siteName, siteOrigin } from "./site-metadata";
+import { siteLogo, siteName, siteOrigin } from "./site-metadata";
 
 export const metadata = {
   metadataBase: new URL(siteOrigin),
   title: siteName,
   applicationName: siteName,
-  icons: { icon: "/assets/software-boyaca-icon.png" },
+  icons: { icon: { url: siteLogo, type: "image/png" } },
   twitter: { card: "summary_large_image" },
 };
 

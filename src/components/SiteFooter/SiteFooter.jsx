@@ -1,4 +1,4 @@
-import "../SiteHeader/SiteHeader.scss";
+import SiteBrand from "../SiteBrand/SiteBrand";
 import "./SiteFooter.scss";
 
 const footerGroups = [
@@ -30,10 +30,7 @@ export default function SiteFooter({ home = false }) {
       <div className="sb-shell">
         <div className="sb-footer_main">
           <div className="sb-footer_intro">
-            <a className="sb-brand" href="/">
-              <span className="sb-brand_mark" aria-hidden="true"><span /></span>
-              <span>Software <strong>Boyacá</strong></span>
-            </a>
+            <SiteBrand />
             <p>Desarrollamos aplicaciones y sistemas para empresas de Duitama, Sogamoso, Tunja y otros municipios de Boyacá.</p>
             {!home && (
               <a className="sb-button sb-button--primary" href="/#contact">

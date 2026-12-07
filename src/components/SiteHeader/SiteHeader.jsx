@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
+import SiteBrand from "../SiteBrand/SiteBrand";
 import "./SiteHeader.scss";
 
 const navigation = [
@@ -22,10 +23,7 @@ export default function SiteHeader({ active = "home" }) {
   return (
     <header className="sb-header" id="inicio" onKeyDown={handleEscape}>
       <div className="sb-header_inner">
-        <a className="sb-brand" href="/" aria-current={active === "home" ? "page" : undefined}>
-          <span className="sb-brand_mark" aria-hidden="true"><span /></span>
-          <span>Software <strong>Boyacá</strong></span>
-        </a>
+        <SiteBrand current={active === "home"} />
         <button
           ref={menuButton}
           type="button"

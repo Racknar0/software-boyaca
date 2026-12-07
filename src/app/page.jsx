@@ -11,7 +11,7 @@ import Method from "./components/Method/Method";
 import Operations from "./components/Team/Team";
 import Questions from "./components/Reviews/Reviews";
 import Contact from "./components/Contact/Contact";
-import { pageMetadata, serviceArea, siteName, siteUrl } from "./site-metadata";
+import { pageMetadata, serviceArea, siteLogo, siteName, siteUrl } from "./site-metadata";
 
 export const metadata = pageMetadata({
   path: "/",
@@ -29,6 +29,7 @@ const structuredData = {
       "@id": organizationId,
       name: siteName,
       url: siteUrlRoot,
+      logo: siteUrl(siteLogo),
       description: metadata.description,
       areaServed: [
         { "@type": "City", name: "Duitama" },

@@ -2,19 +2,19 @@ import "./Method.scss";
 
 const phases = [
   {
-    title: "Entendemos tu operación",
-    description: "Revisamos qué necesita tu equipo, cómo realiza el trabajo hoy y dónde se pierde tiempo. Priorizamos los flujos que conviene resolver primero y acordamos cómo validar el resultado.",
-    deliverable: "Alcance, prioridades y plan de entregas.",
+    title: "Definimos el alcance",
+    description: "Identificamos qué debe resolver el software y qué va primero.",
+    deliverable: "Alcance y plan de entregas.",
   },
   {
     title: "Diseñamos y desarrollamos",
-    description: "Prototipamos los flujos principales cuando el proyecto lo requiere. Implementamos por etapas y te mostramos avances para que tu equipo pueda probarlos antes de la entrega final.",
-    deliverable: "Demostraciones y una versión para pruebas.",
+    description: "Desarrollamos por etapas para que tu equipo pruebe los avances.",
+    deliverable: "Versión para pruebas.",
   },
   {
     title: "Publicamos y te acompañamos",
-    description: "Verificamos los flujos críticos, preparamos la salida a producción y documentamos lo necesario para operar la solución. Acordamos el soporte posterior según el proyecto.",
-    deliverable: "Solución en producción y documentación acordada.",
+    description: "Validamos los flujos clave, publicamos y acordamos el soporte.",
+    deliverable: "Solución en producción y documentación.",
   },
 ];
 
@@ -24,7 +24,7 @@ export default function Method() {
       <div className="sb-method-inner">
         <header className="sb-method-header">
           <h2 id="metodo-titulo">Así trabajamos</h2>
-          <p>Tu equipo participa desde que definimos el alcance hasta que prueba la solución en su operación.</p>
+          <p>Tu equipo participa desde la definición hasta la entrega.</p>
         </header>
         <ol className="sb-method-steps" role="list">
           {phases.map((phase, index) => (

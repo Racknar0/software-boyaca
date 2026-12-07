@@ -6,7 +6,7 @@ import { services } from "@/app/offres/services";
 import "./Services.scss";
 
 function serviceImage(id) {
-  return `/assets/servicios/${id}.webp`;
+  return `/assets/servicios/fotos/${id}.webp`;
 }
 
 function limitCenter(position, viewport, radius) {
